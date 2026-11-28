@@ -44,14 +44,16 @@
     "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf": "5a2067bfeb60d356ef9af0363065e2a0bd6106c9380fa6370050e4b5a7f12682"
   },
   "race_strategy": {
-    "reviewed_at": "2026-11-28T19:34:25Z",
+    "reviewed_at": "2026-11-28T21:50:03Z",
     "sources": [
       "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-qatar-grand-prix.7Ayey9W9IVQ1yNkR8F6zEI",
       "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
       "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-qatar-grand-prix.7JllCRweDY5sW1N9LzdkLm",
       "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe",
-      "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf"
+      "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf",
+      "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
+      "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV"
     ],
-    "basis": "Post-qualifying review of accessible official Formula1.com, Pirelli and FIA material and public inventory feeds. Current confirmed constraints are C1/C2/C3, a 27-lap maximum per set and at least two stops over 57 laps. No post-qualifying strategy revision or complete remaining-set graphic was found in the checked feeds. Formula1.com’s two published allocation tables still conflict (2/3/8 plus a separate Q3 Soft versus 2/4/7); no driver-specific set inventory or strategy is inferred."
+    "basis": "Post-qualifying review of official Formula1.com, Pirelli and FIA material and public inventory feeds. Confirmed constraints remain C1/C2/C3, a 27-lap maximum per set and at least two stops over 57 laps. The 21:50 UTC Formula1.com and Coffee Corner feed retry yielded no complete remaining-set graphic. Reviewed and represented Antonelli's Q3 run-order question and Norris's relative-pace assessment as context, not evidence of available sets or team-specific routes. Formula1.com's allocation reports still conflict (2/3/8 plus a separate Q3 Soft versus 2/4/7); no driver-specific inventory or strategy is inferred."
   }
 }

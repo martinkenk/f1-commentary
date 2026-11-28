@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-11-28T21:03:00Z",
+  "reviewed_at": "2026-11-28T22:02:00Z",
   "expires_at": "2026-11-29T11:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "93da8eabc92d30051af50b6067068fdce43ba481f146ba9aa693abf3cb46a669",
+  "feed_fingerprint": "5c13f6040e3e849c1c95d40ce21658f2c74166a2816e352a2aa327250b93738d",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Russell takes Qatar pole as the official grid is published",
       "date": "2026-11-28",
-      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s now-published official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty.",
-      "why_it_matters": "The official Formula1.com Starting Grid is now available and matches all 22 positions in FIA Document 39, including Camara P18 and Perez P22.",
+      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s now-published official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. Antonelli later said he wanted the final Q3 run and asked Mercedes to review its run order; he identified Sector 2 as where he lost time. The Race's qualifying analysis describes that sector weakness as a repeated issue, separate from the run-order complaint.",
+      "why_it_matters": "The Formula1.com Starting Grid is now available and confirms all 22 positions. Antonelli also asked Mercedes to review its Q3 run order; Sunday's result remains unknown.",
       "sources": [
         {
           "label": "Formula1.com qualifying report, 28 November",
@@ -34,6 +34,14 @@
         {
           "label": "Formula1.com report on Camara’s grid penalty",
           "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz"
+        },
+        {
+          "label": "Formula1.com on Antonelli's Q3 run-order concern",
+          "url": "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM"
+        },
+        {
+          "label": "The Race analysis of Antonelli's repeated qualifying weakness",
+          "url": "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/"
         }
       ]
     },
@@ -57,7 +65,7 @@
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
         },
         {
-          "label": "Official Starting Grid endpoint (table not yet published)",
+          "label": "Formula1.com official Starting Grid",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
         }
       ]
@@ -113,6 +121,35 @@
         {
           "label": "Formula1.com Qatar tyre allocation preview, 25 November",
           "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-qatar-grand-prix.7JllCRweDY5sW1N9LzdkLm"
+        }
+      ]
+    },
+    {
+      "topic": "Team pace",
+      "title": "McLaren, Red Bull and Ferrari leave qualifying with different questions",
+      "date": "2026-11-28",
+      "summary": "Norris and Piastri qualified third and fourth; Norris said Mercedes were four to five tenths quicker and doubted a fight for victory. Verstappen qualified sixth and said Red Bull had not solved its balance and pace issues. Leclerc was seventh and Hamilton ninth; Leclerc linked Ferrari's deficit partly to Lusail's smooth surface and told The Race it is a weakness to address before 2027. These are driver assessments, not a Sunday result.",
+      "why_it_matters": "The three chasing teams describe different qualifying problems. Keep their comments separate from verified tyre allocations and the still-unknown race outcome.",
+      "sources": [
+        {
+          "label": "Formula1.com official Qatar qualifying results",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying"
+        },
+        {
+          "label": "Formula1.com on Norris and Piastri after qualifying",
+          "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV"
+        },
+        {
+          "label": "Formula1.com on Verstappen's qualifying reaction",
+          "url": "https://www.formula1.com/en/latest/article/were-not-quick-enough-verstappen-laments-red-bulls-lack-of-pace-in-qatar-gp-qualifying.4MXc5z8aK8D4Mn5MG1a2ix"
+        },
+        {
+          "label": "Formula1.com on Leclerc's qualifying reaction",
+          "url": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB"
+        },
+        {
+          "label": "The Race on Ferrari's smooth-surface weakness and 2027",
+          "url": "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/"
         }
       ]
     }

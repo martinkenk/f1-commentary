@@ -476,7 +476,7 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Qualifying")
-        self.assertEqual(len(briefing["items"]), 4)
+        self.assertEqual(len(briefing["items"]), 5)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
         self.assertIn("1:21.695", session["summary"])
@@ -493,6 +493,14 @@ class GPParityTests(unittest.TestCase):
                       {s["url"] for s in session["sources"]})
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
                       {s["url"] for s in session["sources"]})
+        self.assertIn("Antonelli later said", session["summary"])
+        self.assertIn(content_qatar.QATAR_ANTONELLI_QUALIFYING,
+                      {s["url"] for s in session["sources"]})
+        self.assertIn("separate from the run-order complaint", session["summary"])
+        self.assertIn(
+            "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
+            {s["url"] for s in session["sources"]},
+        )
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
@@ -522,6 +530,18 @@ class GPParityTests(unittest.TestCase):
             "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
             {s["url"] for s in tyres["sources"]},
         )
+        team_pace = stories["Team pace"]
+        self.assertIn("Norris and Piastri qualified third and fourth", team_pace["summary"])
+        self.assertIn("Leclerc linked Ferrari's deficit", team_pace["summary"])
+        self.assertIn("address before 2027", team_pace["summary"])
+        self.assertIn(content_qatar.QATAR_NORRIS_QUALIFYING,
+                      {s["url"] for s in team_pace["sources"]})
+        self.assertIn(
+            "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/",
+            {s["url"] for s in team_pace["sources"]},
+        )
+        self.assertIn(content_qatar.QATAR_ANTONELLI_QUALIFYING,
+                      pages["tyres"]["body"])
         self.assertNotIn(
             "official FP2 result table currently says no results",
             " ".join(item["why_it_matters"] for item in briefing["items"]),

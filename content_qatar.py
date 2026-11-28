@@ -102,6 +102,16 @@ QATAR_QUALIFYING_REPORT = (
     "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
     "35eDWSp6CLyv0Nmq5zxhXi"
 )
+QATAR_ANTONELLI_QUALIFYING = (
+    "https://www.formula1.com/en/latest/article/"
+    "why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar."
+    "pxEMGQt1I1x0JFWI7YEhM"
+)
+QATAR_NORRIS_QUALIFYING = (
+    "https://www.formula1.com/en/latest/article/"
+    "theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar."
+    "3YW7bpNm078EAB3lslCjiV"
+)
 FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_final_qualifying_classification.pdf"
@@ -358,7 +368,7 @@ def build_pages(ctx, env):
 100% wear indicators in the most-abused front-left areas after 15 laps of
 high-fuel running. On 28 November, PlanetF1 reported that Friday's tyre
 analysis led to no immediate change to pressures or the 27-lap limit, with
-another review after Saturday's running. The FIA index checked at 19:30 UTC
+another review after Saturday's running. The FIA index checked at 21:50 UTC
 still listed Document 13 V2 as the latest pressure and lap-limit note; no
 subsequent FIA revision was listed.
 <a href="{QATAR_TYRE_WEAR_REPORT}">The Race, 27 November</a> ·
@@ -1024,7 +1034,7 @@ laps of high-fuel running. PlanetF1 reported on 28 November that analysis
 after Friday brought no immediate change to pressures or the 27-lap limit,
 with another evaluation after Saturday. The latest reviewed FIA Document 13 V2
 specifies 29.0 psi minimum front slick starting pressure and 27 laps per set;
-the FIA index checked at 19:30 UTC listed no later pressure or lap-limit
+the FIA index checked at 21:50 UTC listed no later pressure or lap-limit
 amendment. A localized indicator reading is not a claim that the whole tyre
 was worn through.
 <a href="{QATAR_TYRE_WEAR_REPORT}">The Race, 27 November</a> ·
@@ -1059,17 +1069,20 @@ information before applying either example.
 <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V2, page 7</a> ·
 <a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a> ·
 <a href="{QATAR_TYRE_LIMIT}">Pirelli engineer on remaining laps</a>.</p>"""
-    post_qualifying_strategy = f"""    <p><strong>Post-qualifying strategy check (28 November, 19:30 UTC):</strong>
-The public Formula1.com and Coffee Corner feeds checked after qualifying had
-no complete remaining-set graphic, and no publicly accessible post-qualifying
-    strategy update was found. FIA Document 13 V2 still sets a 27-lap maximum;
-    Pirelli says the scheduled 57-lap race requires at least two stops.
-    Driver-specific plans or available sets cannot be verified while the two
-    Formula1.com allocation reports conflict; the examples above are arithmetic,
-    not predictions.
+    post_qualifying_strategy = f"""    <p><strong>Post-qualifying strategy check (28 November, 21:50 UTC):</strong>
+The Formula1.com and Coffee Corner public feeds were checked again at 21:50 UTC
+and yielded no complete remaining-set graphic. The latest linked official
+sources still support a 27-lap maximum and at least two stops over 57 laps.
+Antonelli's Q3 run-order question and Norris's relative-pace assessment add
+context to the grid, but disclose no available sets or team-specific routes.
+Driver-specific plans or
+remaining sets cannot be verified while the two Formula1.com allocation reports
+conflict; the examples above are arithmetic, not predictions.
 <a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com Qatar guide</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli Qatar briefing</a> ·
-<a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a>.</p>"""
+<a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
+<a href="{QATAR_ANTONELLI_QUALIFYING}">Antonelli's post-qualifying comments</a> ·
+<a href="{QATAR_NORRIS_QUALIFYING}">Norris and Piastri after qualifying</a>.</p>"""
     tyre_preview = f"""<figure class="circuit-fig">
 <img class="circuit-img tyre-preview-img" src="../assets/{QATAR_TYRE_PREVIEW}"
 alt="Qatar 2026 tyre selection: C1 Hard, C2 Medium and C3 Soft; C3 is mandatory for qualifying and C1 and C2 are mandatory for the race."
