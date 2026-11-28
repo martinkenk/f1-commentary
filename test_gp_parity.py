@@ -451,26 +451,31 @@ class GPParityTests(unittest.TestCase):
         briefing = json.loads(
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
-        self.assertEqual(briefing["through_session"], "Practice 3")
+        self.assertEqual(briefing["through_session"], "Qualifying")
         self.assertEqual(len(briefing["items"]), 3)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
-        self.assertIn("1:22.400", session["summary"])
-        self.assertIn("George Russell by 0.249s", session["summary"])
-        self.assertIn("not a qualifying prediction", session["why_it_matters"])
+        self.assertIn("1:21.695", session["summary"])
+        self.assertIn("0.128s ahead of Kimi Antonelli", session["summary"])
+        self.assertIn("Lando Norris was third, 0.480s back", session["summary"])
+        self.assertIn("starting grid remains unpublished", session["why_it_matters"])
+        self.assertIn("provisional", session["why_it_matters"])
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
-            "fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar."
-            "1mqTYzM7bK8pChk9n7szdO",
+            "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
+            "35eDWSp6CLyv0Nmq5zxhXi",
             {s["url"] for s in session["sources"]},
         )
         decisions = stories["FIA decisions"]
-        self.assertIn("ten listed lap times", decisions["summary"])
-        self.assertIn("no additional penalty", decisions["summary"])
+        self.assertIn("Albon's 1:27.224 lap", decisions["summary"])
+        self.assertIn("Sainz's 1:24.913 lap", decisions["summary"])
+        self.assertIn("Document 35", decisions["summary"])
+        self.assertIn("takes no further action", decisions["summary"])
+        self.assertIn("summonses in Documents 31 and 32", decisions["why_it_matters"])
         tyres = stories["Tyres"]
         self.assertIn("2 C1 / 3 C2 / 8 C3", tyres["summary"])
         self.assertIn("2 / 4 / 7", tyres["summary"])
-        self.assertIn("driver-by-driver inventory", tyres["why_it_matters"])
+        self.assertIn("driver-specific plans", tyres["why_it_matters"])
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(
@@ -699,6 +704,106 @@ class GPParityTests(unittest.TestCase):
             self.assertIn("€30,000, with €20,000 suspended for 12 months", body)
             self.assertIn("22 minutes late", body)
             self.assertIn(content_qatar.FIA_QATAR_FP1_DELETED_LAP_TIMES, body)
+
+    def test_qatar_qualifying_summons_have_hash_bound_readers_in_their_rows(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_qatar.build_pages(ctx, self.env)
+        penalties = pages["penalties"]["body"]
+        notes = " ".join(pages["notes"]["body"].split())
+        review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )
+        media = json.loads(
+            (Path(__file__).parent / "data/qatar/fia_media.json").read_text()
+        )
+        hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
+        expected = (
+            (
+                "Qatar Doc 31",
+                "Rafael Câmara",
+                content_qatar.FIA_QATAR_CAMARA_SUMMONS,
+                "fia-qatar-83f8b557b590-500f489f24cb86b6-p1.png",
+                "500f489f24cb86b6a74c5060b18d9220cf49a97e9f07505e1a687fecbf2f7e3b",
+            ),
+            (
+                "Qatar Doc 32",
+                "Gabriel Bortoleto",
+                content_qatar.FIA_QATAR_BORTOLETO_SUMMONS,
+                "fia-qatar-845db1f1e9fe-889d1baf8dc1cb62-p1.png",
+                "889d1baf8dc1cb62a8b2e2946d9c03a936acfdcd2e1679fcd013b283481b1f89",
+            ),
+        )
+        for document, driver, source, asset, digest in expected:
+            row = next(
+                match.group(1)
+                for match in re.finditer(r"<tr>(.*?)</tr>", penalties, re.S)
+                if f">{document}</a>" in match.group(1)
+            )
+            self.assertIn(driver, row)
+            self.assertIn("alleged impeding", row.lower())
+            self.assertIn("not a finding or penalty", row)
+            self.assertIn(source, row)
+            self.assertIn('<details class="penalty-document"', row)
+            self.assertIn("data-document-reader", row)
+            self.assertIn(asset, row)
+            self.assertIn(source, notes)
+            self.assertEqual(hashes[source], digest)
+            self.assertEqual(review["fia_sha256"].get(source), digest)
+
+    def test_qatar_provisional_qualifying_matches_fia_and_formula1_sources(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_qatar.build_pages(ctx, self.env)
+        notes = " ".join(pages["notes"]["body"].split())
+        overview = " ".join(pages["overview"]["body"].split())
+        tyres = " ".join(pages["tyres"]["body"].split())
+        penalties = pages["penalties"]["body"]
+        review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )
+        media = json.loads(
+            (Path(__file__).parent / "data/qatar/fia_media.json").read_text()
+        )
+        hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
+        for body in (notes, overview):
+            self.assertIn("George Russell set 1:21.695", body)
+            self.assertIn("Kimi Antonelli", body)
+            self.assertIn("Lando Norris", body)
+            self.assertIn(content_qatar.QATAR_QUALIFYING_RESULTS, body)
+            self.assertIn(content_qatar.FIA_QATAR_QUALIFYING_CLASSIFICATION, body)
+        self.assertIn("Alexander Albon's 1:27.224 lap", notes)
+        self.assertIn("Carlos Sainz's 1:24.913 lap", notes)
+        self.assertIn("Pierre Gasly and Franco Colapinto", notes)
+        self.assertIn("21:10:44 and 21:10:53 local", notes)
+        self.assertIn("no further action", notes.lower())
+        self.assertIn("no complete remaining-set graphic", tyres)
+        doc35_row = next(
+            match.group(1)
+            for match in re.finditer(r"<tr>(.*?)</tr>", penalties, re.S)
+            if "Qatar Doc 35" in match.group(1)
+        )
+        self.assertIn("Pierre Gasly; Franco Colapinto", doc35_row)
+        self.assertIn("no further action", doc35_row.lower())
+        self.assertIn(content_qatar.FIA_QATAR_DOC35, doc35_row)
+        self.assertIn('<details class="penalty-document"', doc35_row)
+        self.assertIn("fia-qatar-127cacbfabeb-fd550887cdac8d97-p2.png", doc35_row)
+        for source, digest in (
+            (
+                content_qatar.FIA_QATAR_QUALIFYING_CLASSIFICATION,
+                "356e75dded35a02bd071349c3dcf10b3efc7bbc30868d4611b11bd033c8b35b6",
+            ),
+            (
+                content_qatar.FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES,
+                "dfd03c8360cfa98ab9324d0f61f1df5911fec26611b49baa8c9477f32957fd59",
+            ),
+            (
+                content_qatar.FIA_QATAR_DOC35,
+                "fd550887cdac8d97d3c4e4f7b9448be23f8d0610b925f98e65cb1dfaeb960f05",
+            ),
+        ):
+            self.assertEqual(hashes[source], digest)
+            self.assertEqual(review["fia_sha256"].get(source), digest)
 
     def test_qatar_fp2_power_loss_is_cause_limited_on_reliability_page(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")

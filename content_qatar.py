@@ -95,6 +95,20 @@ FIA_QATAR_FP3_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_free_practice_3_classification.pdf"
 )
+QATAR_QUALIFYING_RESULTS = "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying"
+QATAR_QUALIFYING_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
+    "35eDWSp6CLyv0Nmq5zxhXi"
+)
+FIA_QATAR_QUALIFYING_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf"
+)
+FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf"
+)
 QATAR_FP2_RESULTS = "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/2"
 QATAR_FP2_REPORT = (
     "https://www.formula1.com/en/latest/article/"
@@ -116,6 +130,10 @@ FIA_QATAR_DOC22 = (
 FIA_QATAR_DOC23 = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_race_director_notes_-_sc2_-_sc1_times.pdf"
+)
+FIA_QATAR_DOC35 = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf"
 )
 FIA_QATAR_FP1_FP2_SCRUTINEERING = (
     "https://www.fia.com/system/files/decision-document/"
@@ -255,6 +273,14 @@ FIA_QATAR_FP3_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf"
 )
+FIA_QATAR_BORTOLETO_SUMMONS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf"
+)
+FIA_QATAR_CAMARA_SUMMONS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf"
+)
 FIA_QATAR_HADJAR_DECISION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_car_6_-_unsafe_act.pdf"
@@ -319,7 +345,9 @@ def build_pages(ctx, env):
 100% wear indicators in the most-abused front-left areas after 15 laps of
 high-fuel running. On 28 November, PlanetF1 reported that Friday's tyre
 analysis led to no immediate change to pressures or the 27-lap limit, with
-another review after Saturday's running. Check the FIA for any later amendment.
+another review after Saturday's running. The FIA index checked at 19:30 UTC
+still listed Document 13 V2 as the latest pressure and lap-limit note; no
+subsequent FIA revision was listed.
 <a href="{QATAR_TYRE_WEAR_REPORT}">The Race, 27 November</a> ·
 <a href="{QATAR_TYRE_REVIEW_UPDATE}">PlanetF1, 28 November</a>.""",
             1,
@@ -384,10 +412,14 @@ track-limits infringement invalidates that lap and the immediately following
 lap. <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=2">Document 14 V2, page 2</a> ·
 <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=6">track limits, page 6</a> ·
 <a href="{FIA_QATAR_DOC23}">Document 23</a>.</div>"""
-    qatar_sc_time_note = f"""<div class="callout"><strong>FIA Race Director's Document 23, 27 November:</strong>
-the maximum time between the Safety Car lines is 1:41.0 on laps during or
-after qualifying and on race-reconnaissance laps when pit exit is open.
-<a href="{FIA_QATAR_DOC23}">Original FIA Document 23</a>.</div>"""
+    qatar_sc_time_note = f"""<div class="callout"><strong>Qatar qualifying Safety Car-line timing:</strong>
+Document 23 set a 1:41.0 maximum between the Safety Car lines. Document 35
+records Pierre Gasly and Franco Colapinto above that interval on Q1 Lap 4 at
+21:10:44 and 21:10:53 local, respectively, but the Stewards found they took
+appropriate steps to let others pass and took no
+further action. This is not a penalty or a finding of unnecessary slow driving.
+<a href="{FIA_QATAR_DOC23}">FIA Document 23</a> ·
+<a href="{FIA_QATAR_DOC35}#page=2">FIA Document 35, page 2</a>.</div>"""
     pages["circuit"]["body"] += circuit
     pages["circuit"]["body"] += qatar_race_director_note
     powerunit = f"""<h2 class="sec">Qatar FIA power-and-energy map</h2>
@@ -554,6 +586,32 @@ penalty. The per-entry times and decision pages remain together in the
 collapsed FIA reader on the matching table row.
 <a href="{FIA_QATAR_FP3_DELETED_LAP_TIMES}#page=2">Original FIA Document 29, pages 2–3</a>.</p>"""
     fia_decisions_summary += fp3_deleted_laps
+    qualifying_summonses = f"""<p><strong>Qualifying summonses — FIA Documents 31 and 32:</strong>
+Document 31 summons Car 51 / Rafael Câmara for allegedly impeding Car 5 at
+Turn 16 at 21:32; Document 32 summons Car 5 / Gabriel Bortoleto for the
+reciprocal alleged impeding of Car 51 at the same time and corner. Both drivers
+and team representatives were required to report to the Stewards at 22:30
+local. The 19:35 UTC FIA refresh added a separate timing decision, Document 35,
+but no ruling on these summonses; they remain allegations, not findings or
+penalties.
+<a href="{FIA_QATAR_CAMARA_SUMMONS}#page=1">Document 31, page 1</a> ·
+<a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 32, page 1</a>.</p>"""
+    fia_decisions_summary += qualifying_summonses
+    qualifying_deleted_laps = f"""<p><strong>FIA Document 34, Qualifying:</strong>
+the Stewards deleted Alexander Albon's 1:27.224 lap at Turn 4 and Carlos
+Sainz's 1:24.913 lap at Turn 16 for not using the track. These are lap-time
+deletions under Article 12.4.1.e, not grid penalties.
+<a href="{FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES}#page=2">Original FIA Document 34, page 2</a>.</p>"""
+    fia_decisions_summary += qualifying_deleted_laps
+    sc_time_decision = f"""<p><strong>FIA Document 35, Qualifying:</strong>
+Pierre Gasly and Franco Colapinto exceeded the 1:41.0 Safety Car-line interval
+on Q1 Lap 4 at 21:10:44 and 21:10:53 local, respectively. After reviewing
+timing, positioning, onboard and CCTV evidence,
+the Stewards found they took appropriate steps to let other drivers pass and
+took no further action. This is separate from the unresolved impeding
+summonses in Documents 31 and 32.
+<a href="{FIA_QATAR_DOC35}#page=2">Original FIA Document 35, page 2</a>.</p>"""
+    fia_decisions_summary += sc_time_decision
     pages["penalties"] = dict(
         kicker="Confirmed carry-over sanction",
         title="Penalties & Stewards",
@@ -597,6 +655,60 @@ collapsed FIA reader on the matching table row.
                     ),
                     kind="note",
                     source_url=FIA_QATAR_PEREZ_SUMMONS,
+                ),
+                dict(
+                    doc="Qatar Doc 31",
+                    source_event="qatar",
+                    no="51",
+                    driver="Rafael Câmara",
+                    team="TGR Haas F1 Team",
+                    session="Qatar Grand Prix — Qualifying",
+                    fact=(
+                        "Alleged impeding of Car 5 by Car 51 at Turn 16 at 21:32."
+                    ),
+                    outcome=(
+                        "The driver and team representative were required to report "
+                        "to the Stewards at 22:30 local. This is an allegation, not "
+                        "a finding or penalty."
+                    ),
+                    kind="note",
+                    source_url=FIA_QATAR_CAMARA_SUMMONS,
+                ),
+                dict(
+                    doc="Qatar Doc 32",
+                    source_event="qatar",
+                    no="5",
+                    driver="Gabriel Bortoleto",
+                    team="Audi Revolut F1 Team",
+                    session="Qatar Grand Prix — Qualifying",
+                    fact=(
+                        "Alleged impeding of Car 51 by Car 5 at Turn 16 at 21:32."
+                    ),
+                    outcome=(
+                        "The driver and team representative were required to report "
+                        "to the Stewards at 22:30 local. This is an allegation, not "
+                        "a finding or penalty."
+                    ),
+                    kind="note",
+                    source_url=FIA_QATAR_BORTOLETO_SUMMONS,
+                ),
+                dict(
+                    doc="Qatar Doc 35",
+                    source_event="qatar",
+                    no="10; 43",
+                    driver="Pierre Gasly; Franco Colapinto",
+                    team="BWT Alpine F1 Team",
+                    session="Qatar Grand Prix — Qualifying",
+                    fact=(
+                        "Exceeded the 1:41.0 Safety Car-line interval on Q1 Lap 4 "
+                        "at 21:10:44 and 21:10:53 local."
+                    ),
+                    outcome=(
+                        "The Stewards found the drivers took appropriate steps to "
+                        "let others pass and took no further action. No penalty was imposed."
+                    ),
+                    kind="note",
+                    source_url=FIA_QATAR_DOC35,
                 ),
                 dict(
                     doc="Las Vegas Doc 61",
@@ -889,8 +1001,9 @@ laps of high-fuel running. PlanetF1 reported on 28 November that analysis
 after Friday brought no immediate change to pressures or the 27-lap limit,
 with another evaluation after Saturday. The latest reviewed FIA Document 13 V2
 specifies 29.0 psi minimum front slick starting pressure and 27 laps per set;
-check the FIA for later amendments. A localized indicator reading is not a
-claim that the whole tyre was worn through.
+the FIA index checked at 19:30 UTC listed no later pressure or lap-limit
+amendment. A localized indicator reading is not a claim that the whole tyre
+was worn through.
 <a href="{QATAR_TYRE_WEAR_REPORT}">The Race, 27 November</a> ·
 <a href="{QATAR_TYRE_REVIEW_UPDATE}">PlanetF1, 28 November</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli's current event briefing</a> ·
@@ -923,6 +1036,17 @@ information before applying either example.
 <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V2, page 7</a> ·
 <a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a> ·
 <a href="{QATAR_TYRE_LIMIT}">Pirelli engineer on remaining laps</a>.</p>"""
+    post_qualifying_strategy = f"""    <p><strong>Post-qualifying strategy check (28 November, 19:30 UTC):</strong>
+The public Formula1.com and Coffee Corner feeds checked after qualifying had
+no complete remaining-set graphic, and no publicly accessible post-qualifying
+    strategy update was found. FIA Document 13 V2 still sets a 27-lap maximum;
+    Pirelli says the scheduled 57-lap race requires at least two stops.
+    Driver-specific plans or available sets cannot be verified while the two
+    Formula1.com allocation reports conflict; the examples above are arithmetic,
+    not predictions.
+<a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com Qatar guide</a> ·
+<a href="{PIRELLI_TYRE_LIMIT}">Pirelli Qatar briefing</a> ·
+<a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a>.</p>"""
     tyre_preview = f"""<figure class="circuit-fig">
 <img class="circuit-img tyre-preview-img" src="../assets/{QATAR_TYRE_PREVIEW}"
 alt="Qatar 2026 tyre selection: C1 Hard, C2 Medium and C3 Soft; C3 is mandatory for qualifying and C1 and C2 are mandatory for the race."
@@ -942,7 +1066,7 @@ or a driver-by-driver remaining-set inventory.
         nomination,
         "bi-record-circle",
         "accent",
-    ) + strategy + card(
+    ) + strategy + post_qualifying_strategy + card(
         "Known Qatar Grand Prix punctures",
         f"""<p>Selected documented race incidents at Lusail, not a complete
 inventory. These had different reported causes and should not be treated as
@@ -1105,11 +1229,22 @@ established here.
     fp3_summary = f"""<p><strong>Practice 3:</strong> Kimi Antonelli completed
 the fastest-time sweep with 1:22.400, 0.249 seconds ahead of George Russell;
 Max Verstappen was third at +0.510s. Russell ran wide at Turn 5 and asked the
-team to check the floor; the report does not establish damage. The result is a
-practice benchmark, not a qualifying prediction.
+team to check the floor; the report does not establish damage. This remains a
+practice-session result; the later qualifying classification is linked below.
 <a href="{QATAR_FP3_RESULTS}">Formula1.com classification</a> ·
 <a href="{QATAR_FP3_REPORT}">Formula1.com FP3 report</a> ·
 <a href="{FIA_QATAR_FP3_CLASSIFICATION}#page=2">FIA Document 28, page 2</a>.</p>"""
+    qualifying_summary = f"""<p><strong>Qualifying:</strong> FIA Document 33's
+provisional classification matches Formula1.com's 22-driver result. George
+Russell set 1:21.695, 0.128 seconds ahead of Kimi Antonelli; Lando Norris was
+third at +0.480s. The FIA starting grid remains unpublished. Documents 31 and
+32 are summonses, not findings; no ruling on those allegations was listed at
+the latest FIA check. A separate Document 35 review of Gasly and Colapinto's
+Q1 Safety Car-line times concluded with no further action.
+<a href="{QATAR_QUALIFYING_RESULTS}">Formula1.com classification</a> ·
+<a href="{QATAR_QUALIFYING_REPORT}">Formula1.com qualifying report</a> ·
+<a href="{FIA_QATAR_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 33, page 2</a> ·
+<a href="{FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES}#page=2">FIA Document 34, page 2</a>.</p>"""
     fp2_procedure = f"""<p><strong>After FP2:</strong> FIA Document 22 moved
 the Drivers' Meeting to 22:43 local on Friday; cars used in FP2 were due
 covered and ready for FIA seals by 00:13 Saturday, with Restricted Period
@@ -1141,9 +1276,10 @@ do not label this a confirmed power-unit failure.
     pages["overview"]["body"] += fp1_summary
     pages["overview"]["body"] += fp2_summary
     pages["overview"]["body"] += fp3_summary
+    pages["overview"]["body"] += qualifying_summary
     pages["notes"]["body"] = (
-        fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
-        + fp2_procedure + alonso_fp2 + hamilton_fp2 + pages["notes"]["body"]
+        qualifying_summary + fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
+        + fp2_procedure + qatar_sc_time_note + alonso_fp2 + hamilton_fp2 + pages["notes"]["body"]
     )
     pages["powerunit"]["body"] += scrutineering_report
     pages["notes"]["body"] = scrutineering_report + pages["notes"]["body"]
