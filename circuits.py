@@ -540,7 +540,14 @@ CIRCUITS = {
             "banked corners; still fundamentally a traction-and-braking circuit."
         ),
         "key_corners": [
-            ("Turns 5–6", "End of the first long straight — the strongest overtaking opportunity."),
+            (
+                "Turns 5–6",
+                '<a href="https://www.formula1.com/en/latest/article/'
+                'what-makes-the-abu-dhabi-grand-prix-special-and-why-you-should-see-it.'
+                '2SPlcsPWUwX6RgS752fMKh">Formula1.com’s Abu Dhabi guide</a> describes '
+                "the 1.2km straight to Turn 6 as the lap’s best chance to overtake; "
+                "slow corners frame either end.",
+            ),
             ("Turns 9 and the banked left", "Faster, flowing sequence introduced in the 2021 reprofile."),
             ("Final sector", "Tight, walled, low-speed section where traction and kerb use decide the lap."),
         ],
@@ -591,10 +598,17 @@ CIRCUITS = {
             },
         ],
         "drs": 2,
-        "lap_record": "1:26.103 — Max Verstappen, 2021",
+        "lap_record": "1:25.637 — Kevin Magnussen, 2024",
         "notes": [
             "First Grand Prix: 2009.",
             "The day-to-night transition is the defining feature: qualifying conditions match the start of the race, not the end.",
+            '<a href="https://www.formula1.com/en/results/2024/races/1252/abudhabi/fastest-laps">'
+            "Formula1.com’s 2024 fastest-laps table records Kevin Magnussen’s "
+            "1:25.637 on lap 57</a>; the "
+            '<a href="https://www.formula1.com/en/latest/article/'
+            'what-makes-the-abu-dhabi-grand-prix-special-and-why-you-should-see-it.'
+            '2SPlcsPWUwX6RgS752fMKh">2026 Yas Marina guide</a> identifies it as '
+            "the current race lap record.",
             "Both 2026 titles are settled before this finale; check the current standings for any remaining-place battles.",
             '<a href="https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj">Haas confirmed Rafael Camara</a> for the final two 2026 Grands Prix, including Abu Dhabi; this does not confirm an FP1 rookie outing.',
             '<a href="https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season/">Pirelli selected C3/C4/C5</a>; its Abu Dhabi graphic marks C5 for Qualifying and C3/C4 for the Race.',

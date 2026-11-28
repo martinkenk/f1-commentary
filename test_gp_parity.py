@@ -175,6 +175,20 @@ class GPParityTests(unittest.TestCase):
             moments,
         )
         self.assertNotIn("A curated moments list", moments)
+        circuit = pages["circuit"]["body"]
+        abu_dhabi_guide = (
+            "https://www.formula1.com/en/latest/article/"
+            "what-makes-the-abu-dhabi-grand-prix-special-and-why-you-should-see-it."
+            "2SPlcsPWUwX6RgS752fMKh"
+        )
+        self.assertIn("1.2km straight to Turn 6", circuit)
+        self.assertIn(abu_dhabi_guide, circuit)
+        self.assertIn(abu_dhabi_guide, pages["notes"]["body"])
+        self.assertIn("1:25.637 — Kevin Magnussen, 2024", circuit)
+        self.assertIn(
+            "https://www.formula1.com/en/results/2024/races/1252/abudhabi/fastest-laps",
+            circuit,
+        )
 
     def test_las_vegas_moments_cite_a_historic_race(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "las-vegas")
