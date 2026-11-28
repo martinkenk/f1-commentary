@@ -15,6 +15,9 @@ from upgrade_render import render_submissions
 
 PIRELLI_NOMINATION = "https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season/"
 PIRELLI_TYRE_LIMIT = "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/"
+QATAR_PIRELLI_QUALIFYING_STRATEGY = (
+    "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
+)
 QATAR_TYRE_LIMIT = (
     "https://www.motorsport.com/f1/news/pirelli-introduces-stint-limit-for-f1-qatar-gp-but-increases-total-from-2025/10875950/"
 )
@@ -366,13 +369,13 @@ def build_pages(ctx, env):
             tyre_pending_copy,
             f"""<strong>Friday tyre-wear review:</strong> The Race reports localized
 100% wear indicators in the most-abused front-left areas after 15 laps of
-high-fuel running. On 28 November, PlanetF1 reported that Friday's tyre
-analysis led to no immediate change to pressures or the 27-lap limit, with
-another review after Saturday's running. The FIA index checked at 21:50 UTC
-still listed Document 13 V2 as the latest pressure and lap-limit note; no
-subsequent FIA revision was listed.
+high-fuel running. Pirelli's 28 November post-qualifying report says its
+overnight analysis and laboratory checks found no structural issue requiring
+changes to prescribed pressures or the 27-lap maximum; both remain unchanged.
+This confirms the cap and pressure status, not a driver-by-driver tyre inventory.
 <a href="{QATAR_TYRE_WEAR_REPORT}">The Race, 27 November</a> ·
-<a href="{QATAR_TYRE_REVIEW_UPDATE}">PlanetF1, 28 November</a>.""",
+<a href="{QATAR_TYRE_REVIEW_UPDATE}">PlanetF1, 28 November</a> ·
+<a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli's post-qualifying report, 28 November</a>.""",
             1,
         )
     elif ctx.get("status") != "past":
@@ -1031,14 +1034,14 @@ be used as a remaining-set inventory.
 <p><strong>Friday tyre-wear review:</strong> The Race reports that localized
 wear indicators on the most-abused front-left tyres reached 100% after 15
 laps of high-fuel running. PlanetF1 reported on 28 November that analysis
-after Friday brought no immediate change to pressures or the 27-lap limit,
-with another evaluation after Saturday. The latest reviewed FIA Document 13 V2
-specifies 29.0 psi minimum front slick starting pressure and 27 laps per set;
-the FIA index checked at 21:50 UTC listed no later pressure or lap-limit
-amendment. A localized indicator reading is not a claim that the whole tyre
-was worn through.
+after Friday brought no immediate change. Pirelli's post-qualifying report
+says overnight analysis and laboratory checks found no structural issue
+requiring changes to prescribed pressures or the 27-lap limit; neither changed.
+FIA Document 13 V2 remains the latest numerical pressure prescription. A
+localized indicator reading is not a claim that the whole tyre was worn through.
 <a href="{QATAR_TYRE_WEAR_REPORT}">The Race, 27 November</a> ·
 <a href="{QATAR_TYRE_REVIEW_UPDATE}">PlanetF1, 28 November</a> ·
+<a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli's post-qualifying report, 28 November</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli's current event briefing</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a>.</p>
 <p>Pirelli F1 chief engineer Simone Berra's earlier Motorsport.com interview
@@ -1049,36 +1052,38 @@ Coffee Corner Motorsport's independent 24 November preview says practice and
 qualifying laps consume each set's allowance. <a href="{QATAR_TYRE_STRATEGY}">Coffee
 Corner Motorsport, Qatar tyre preview</a> ·
 <a href="{PIRELLI_NOMINATION}">Pirelli compound selection and graphic, 13 November</a>.</p>"""
-    strategy = f"""<h2 class="sec">Two-stop examples — not a prediction</h2>
-<p>For a full 57-lap dry race, a fresh Medium / fresh Hard / fresh Medium
-could stop after laps 19 and 38: three 19-lap race stints. An early Safety
-Car stop after lap 7 could instead be followed by a stop after lap 34:
-7 / 27 / 23 laps, if each set has enough allowance left. These are arithmetic
-examples, not measured optimum windows or a claim that those sets remain
-available. A shortened race, Safety Car, rain, tyre wear or a changed rule
-can alter the plan; a dry race also requires two different slick compounds.</p>
-<p>Each set's earlier session use reduces its remaining allowance. FIA
+    strategy = f"""<h2 class="sec">Pirelli's post-qualifying strategy guidance</h2>
+<p>In its 28 November post-qualifying report, Pirelli says the most competitive
+simulation on paper uses two stints on C1 Hard and one on C2 Medium. It says
+starting on C2 can offer more early-Safety-Car flexibility than starting on
+the Soft; teams without two new C1 sets may use Medium for their second stint,
+at a potential time cost from graining. Another option is to use C3 at the
+start or near the end, but Pirelli warns its initial grip may be offset by
+having to replace it soon after its peak. These are general alternatives,
+not team-specific plans. The report gives no stint order or lap windows, so
+none are inferred here.
+<a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli's post-qualifying report, 28 November</a>.</p>
+<p>The 27-lap maximum across a 57-lap race requires at least two stops. Prior
+practice and qualifying use reduces each set's remaining allowance. FIA
 Documents 13 and 14 V2 clarify that post-session laps to return to the pits
 and practice-start laps count against the cap, while reconnaissance and
 formation laps before the race start do not. If pit entry closure causes a
 set to exceed the cap, it must be changed at the earliest safe opportunity
-after pit entry reopens. Use the official post-Saturday remaining-lap
-information before applying either example.
+after pit entry reopens. These constraints do not identify which sets a driver
+has left or prescribe lap windows.
 <a href="{QATAR_TYRE_LIMIT_EXPLAINER}">Formula1.com counting-rule explainer</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
 <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V2, page 7</a> ·
-<a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a> ·
-<a href="{QATAR_TYRE_LIMIT}">Pirelli engineer on remaining laps</a>.</p>"""
-    post_qualifying_strategy = f"""    <p><strong>Post-qualifying strategy check (28 November, 21:50 UTC):</strong>
-The Formula1.com and Coffee Corner public feeds were checked again at 21:50 UTC
-and yielded no complete remaining-set graphic. The latest linked official
-sources still support a 27-lap maximum and at least two stops over 57 laps.
-Antonelli's Q3 run-order question and Norris's relative-pace assessment add
-context to the grid, but disclose no available sets or team-specific routes.
-Driver-specific plans or
-remaining sets cannot be verified while the two Formula1.com allocation reports
-conflict; the examples above are arithmetic, not predictions.
+<a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a>.</p>"""
+    post_qualifying_strategy = f"""    <p><strong>Post-qualifying set-inventory check:</strong>
+The race-set collector checked the public feeds at 22:20 UTC and found no
+complete remaining-set chart. Pirelli's Saturday graphic is a qualifying
+results summary, not a tyre-set inventory. Its report confirms the 27-lap cap
+and gives general strategy options, but no driver-specific allocations or lap
+windows. Formula1.com's two pre-weekend set-allocation reports still conflict,
+so neither is treated as an inventory and no driver-specific plan is inferred.
 <a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com Qatar guide</a> ·
+<a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli Saturday report</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli Qatar briefing</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
 <a href="{QATAR_ANTONELLI_QUALIFYING}">Antonelli's post-qualifying comments</a> ·

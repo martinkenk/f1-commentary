@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-11-28T22:02:00Z",
+  "reviewed_at": "2026-11-28T22:37:00Z",
   "expires_at": "2026-11-29T11:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "5c13f6040e3e849c1c95d40ce21658f2c74166a2816e352a2aa327250b93738d",
+  "feed_fingerprint": "0269243e79faf76ce7070fc94b7801111bff64ad0f8ec42b9abd3323e7ebde91",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Russell takes Qatar pole as the official grid is published",
       "date": "2026-11-28",
-      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s now-published official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. Antonelli later said he wanted the final Q3 run and asked Mercedes to review its run order; he identified Sector 2 as where he lost time. The Race's qualifying analysis describes that sector weakness as a repeated issue, separate from the run-order complaint.",
-      "why_it_matters": "The Formula1.com Starting Grid is now available and confirms all 22 positions. Antonelli also asked Mercedes to review its Q3 run order; Sunday's result remains unknown.",
+      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. Antonelli had asked Mercedes to send him out later for his final Q3 run. In a new post-qualifying interview, Toto Wolff said the team instead sent him first for safety, acknowledged the call ran counter to Antonelli's request, and said Russell merited pole. Antonelli also identified Sector 2 as where he lost time; The Race's qualifying analysis describes that weakness as repeated, separate from the run-order complaint.",
+      "why_it_matters": "The official Starting Grid confirms all 22 positions. Wolff says Mercedes chose the run order despite Antonelli's request and backs Russell's pole; Sunday's result remains unknown.",
       "sources": [
         {
           "label": "Formula1.com qualifying report, 28 November",
@@ -42,6 +42,10 @@
         {
           "label": "The Race analysis of Antonelli's repeated qualifying weakness",
           "url": "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/"
+        },
+        {
+          "label": "Formula1.com: Wolff on Antonelli's run-order complaint and Russell's pole, 28 November",
+          "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20"
         }
       ]
     },
@@ -99,8 +103,8 @@
       "topic": "Tyres",
       "title": "Pirelli reviews Qatar tyre wear; set totals still conflict",
       "date": "2026-11-28",
-      "summary": "The Race reports localized front-left wear indicators at 100% after 15 practice laps and says Pirelli was assessing further precautions or a shorter stint cap. Reviewed FIA/Pirelli sources still show the 27-lap maximum and two-stop minimum. Formula1.com's allocation reports conflict (2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7), and no complete remaining-set chart was found.",
-      "why_it_matters": "The 100% figure is a localized wear-indicator reading, not whole-tyre failure. No revised cap, driver inventory or strategy is inferred without an official update.",
+      "summary": "The Race reports localized front-left wear indicators at 100% after 15 practice laps. Pirelli's post-qualifying report says overnight analysis and laboratory checks found no structural issue requiring a pressure or 27-lap-cap change. Its strongest simulation on paper uses two C1 Hard stints and one C2 Medium; it also discusses other general options but gives no stint windows or driver inventories. Formula1.com's allocation reports still conflict (2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7), and the public feeds yielded no complete remaining-set chart.",
+      "why_it_matters": "The 100% figure is a localized wear-indicator reading, not whole-tyre failure. Pirelli's latest check leaves the cap and pressures unchanged, but does not resolve the set-allocation conflict or verify any driver's remaining inventory.",
       "sources": [
         {
           "label": "The Race report, 27 November (reporting Pirelli's assessment)",
@@ -109,6 +113,10 @@
         {
           "label": "Pirelli Qatar race-week release, 24 November",
           "url": "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/"
+        },
+        {
+          "label": "Pirelli post-qualifying strategy and wear report, 28 November",
+          "url": "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
         },
         {
           "label": "FIA Qatar Pirelli Preview V2, page 2",

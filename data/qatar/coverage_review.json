@@ -44,7 +44,7 @@
     "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf": "5a2067bfeb60d356ef9af0363065e2a0bd6106c9380fa6370050e4b5a7f12682"
   },
   "race_strategy": {
-    "reviewed_at": "2026-11-28T21:50:03Z",
+    "reviewed_at": "2026-11-28T22:46:25Z",
     "sources": [
       "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-qatar-grand-prix.7Ayey9W9IVQ1yNkR8F6zEI",
       "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
@@ -52,8 +52,9 @@
       "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe",
       "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf",
       "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
-      "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV"
+      "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
+      "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
     ],
-    "basis": "Post-qualifying review of official Formula1.com, Pirelli and FIA material and public inventory feeds. Confirmed constraints remain C1/C2/C3, a 27-lap maximum per set and at least two stops over 57 laps. The 21:50 UTC Formula1.com and Coffee Corner feed retry yielded no complete remaining-set graphic. Reviewed and represented Antonelli's Q3 run-order question and Norris's relative-pace assessment as context, not evidence of available sets or team-specific routes. Formula1.com's allocation reports still conflict (2/3/8 plus a separate Q3 Soft versus 2/4/7); no driver-specific inventory or strategy is inferred."
+    "basis": "Post-qualifying review of current Formula1.com, Pirelli and FIA material. Pirelli’s 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium; it discusses early-Safety-Car flexibility and other compound options but gives no stint order or lap windows. Pirelli reports no structural issue requiring changes to prescribed pressures or the 27-lap cap. FIA Documents 13 and 14 V2 retain the reviewed pressure and lap-counting requirements; at 57 laps, the cap requires at least two stops. The race-set collector checked Formula1.com and Coffee Corner public feeds at 22:20 UTC and found zero candidate articles; this is a limited feed result, not a driver inventory. The two Formula1.com pre-weekend allocation reports conflict (2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7), so no driver-level sets or routes are asserted. The Pirelli Saturday graphic was visually checked and is a qualifying-results summary, not a remaining-set chart."
   }
 }

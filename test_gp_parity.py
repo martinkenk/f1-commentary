@@ -54,8 +54,12 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_italy.FIA_TSUNODA_APPEAL_URL, notes)
         self.assertIn("not a Qatar penalty", notes)
         self.assertIn(content_qatar.QATAR_TYRE_REVIEW_UPDATE, tyres)
-        self.assertIn("no immediate change to pressures or the 27-lap limit", tyres)
-        self.assertIn("another evaluation after Saturday", tyres)
+        self.assertIn(
+            "no structural issue requiring changes to prescribed pressures or the 27-lap maximum",
+            tyres,
+        )
+        self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY, tyres)
+        self.assertNotIn("another evaluation after Saturday", tyres)
         self.assertNotIn("Pirelli is still inspecting the returned tyres", tyres)
         schedule = " ".join(pages["schedule"]["body"].split())
         self.assertIn("Crawford drove Fernando Alonso's car in FP1", schedule)
@@ -278,14 +282,7 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn(ctx["ref"]["tyre_preview_source"], pages["tyres"]["body"])
         self.assertEqual(preview_asset, "pirelli-qatar-2026-full-preview.webp")
-        self.assertEqual(
-            ctx["ref"]["tyre_preview_source"], content_qatar.QATAR_TYRE_ALLOCATION
-        )
-        self.assertIn("Formula1.com / Pirelli", pages["tyres"]["body"])
-        self.assertIn(
-            "Document 13 V2 remains the latest numerical FIA prescription",
-            " ".join(pages["tyres"]["body"].split()),
-        )
+
         self.assertIn(
             "Document 37 says the P3 and qualifying starting-pressure checks were compliant",
             " ".join(pages["tyres"]["body"].split()),
@@ -482,9 +479,9 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("1:21.695", session["summary"])
         self.assertIn("0.128s ahead of Kimi Antonelli", session["summary"])
         self.assertIn("Lando Norris was third, 0.480s back", session["summary"])
-        self.assertIn("now-published official Starting Grid", session["summary"])
+        self.assertIn("official Starting Grid agree on all 22 positions", session["summary"])
         self.assertIn("all 22 positions", session["summary"])
-        self.assertIn("Formula1.com Starting Grid is now available",
+        self.assertIn("The official Starting Grid confirms all 22 positions.",
                       session["why_it_matters"])
         self.assertNotIn("has not been published", session["why_it_matters"])
         self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION + "#page=2",
@@ -493,7 +490,7 @@ class GPParityTests(unittest.TestCase):
                       {s["url"] for s in session["sources"]})
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
                       {s["url"] for s in session["sources"]})
-        self.assertIn("Antonelli later said", session["summary"])
+        self.assertIn("Antonelli had asked Mercedes to send him out later", session["summary"])
         self.assertIn(content_qatar.QATAR_ANTONELLI_QUALIFYING,
                       {s["url"] for s in session["sources"]})
         self.assertIn("separate from the run-order complaint", session["summary"])
@@ -521,7 +518,12 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("100% after 15 practice laps", tyres["summary"])
         self.assertIn("2 C1 / 3 C2 / 8 C3", tyres["summary"])
         self.assertIn("2 / 4 / 7", tyres["summary"])
-        self.assertIn("No revised cap", tyres["why_it_matters"])
+        self.assertIn(
+            "Pirelli's latest check leaves the cap and pressures unchanged",
+            tyres["why_it_matters"],
+        )
+        self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY,
+                      {s["url"] for s in tyres["sources"]})
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT,
@@ -585,6 +587,31 @@ class GPParityTests(unittest.TestCase):
             "not the event prescription",
             " ".join(item["summary"] for item in briefing["items"]),
         )
+
+    def test_qatar_post_qualifying_strategy_uses_current_pirelli_guidance(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_qatar.build_pages(ctx, self.env)
+        for slug in ("tyres", "notes"):
+            body = " ".join(pages[slug]["body"].split())
+            self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY, body)
+            self.assertIn("two stints on C1 Hard and one on C2 Medium", body)
+            self.assertIn("no stint order or lap windows", body)
+        self.assertIn(
+            "no complete remaining-set chart",
+            " ".join(pages["tyres"]["body"].split()),
+        )
+        self.assertNotIn("could stop after laps 19 and 38", pages["tyres"]["body"])
+        self.assertIn("Formula1.com / Pirelli", pages["tyres"]["body"])
+        self.assertIn(
+            "FIA Document 13 V2 remains the latest numerical pressure prescription",
+            " ".join(pages["tyres"]["body"].split()),
+        )
+        review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )["race_strategy"]
+        self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY, review["sources"])
+        self.assertIn("two C1 Hard stints and one C2 Medium", review["basis"])
 
     def test_qatar_curfew_report_is_no_action_not_a_driver_penalty(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
@@ -858,7 +885,7 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Pierre Gasly and Franco Colapinto", notes)
         self.assertIn("21:10:44 and 21:10:53 local", notes)
         self.assertIn("no further action", notes.lower())
-        self.assertIn("no complete remaining-set graphic", tyres)
+        self.assertIn("no complete remaining-set chart", tyres)
         doc35_row = next(
             match.group(1)
             for match in re.finditer(r"<tr>(.*?)</tr>", penalties, re.S)
@@ -1003,9 +1030,11 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Pirelli Preview V2", review["basis"])
         self.assertIn("Document 14 V2", review["basis"])
         for slug in ("tyres", "notes"):
-            self.assertIn("7 / 27 / 23 laps", pages[slug]["body"])
-            self.assertIn("earlier session use reduces", pages[slug]["body"])
-            self.assertIn("not a prediction", pages[slug]["body"])
+            body = " ".join(pages[slug]["body"].split())
+            self.assertIn("two stints on C1 Hard and one on C2 Medium", body)
+            self.assertIn("no stint order or lap windows", body)
+            self.assertIn("Prior practice and qualifying use reduces", body)
+            self.assertNotIn("could stop after laps 19 and 38", body)
             self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER, pages[slug]["body"])
             self.assertIn(content_qatar.QATAR_TYRE_COUNTING, pages[slug]["body"])
         self.assertIn("F2 qualifying follows FP1", pages["schedule"]["body"])
