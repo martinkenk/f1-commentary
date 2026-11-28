@@ -5,7 +5,7 @@
     "results_slug": "qatar",
     "gp": "qatar"
   },
-  "checked_at": "2026-11-28T15:33:03+00:00",
+  "checked_at": "2026-11-28T15:53:25+00:00",
   "sessions": [
     {
       "label": "Practice 1",
@@ -196,7 +196,7 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/1",
-      "fetched_at": "2026-11-28T15:33:03+00:00",
+      "fetched_at": "2026-11-28T15:53:25+00:00",
       "session_start": "2026-11-27T16:30:00+03:00",
       "retained": false
     },
@@ -389,8 +389,201 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/2",
-      "fetched_at": "2026-11-28T15:33:03+00:00",
+      "fetched_at": "2026-11-28T15:53:25+00:00",
       "session_start": "2026-11-27T20:00:00+03:00",
+      "retained": false
+    },
+    {
+      "label": "Practice 3",
+      "headers": [
+        "Pos.",
+        "No.",
+        "Driver",
+        "Team",
+        "Time / Gap",
+        "Laps"
+      ],
+      "rows": [
+        [
+          "1",
+          "12",
+          "Kimi Antonelli ANT",
+          "Mercedes",
+          "1:22.400",
+          "14"
+        ],
+        [
+          "2",
+          "63",
+          "George Russell RUS",
+          "Mercedes",
+          "+0.249s",
+          "16"
+        ],
+        [
+          "3",
+          "3",
+          "Max Verstappen VER",
+          "Red Bull Racing",
+          "+0.510s",
+          "14"
+        ],
+        [
+          "4",
+          "6",
+          "Isack Hadjar HAD",
+          "Red Bull Racing",
+          "+0.687s",
+          "15"
+        ],
+        [
+          "5",
+          "16",
+          "Charles Leclerc LEC",
+          "Ferrari",
+          "+0.808s",
+          "22"
+        ],
+        [
+          "6",
+          "1",
+          "Lando Norris NOR",
+          "McLaren",
+          "+0.868s",
+          "14"
+        ],
+        [
+          "7",
+          "81",
+          "Oscar Piastri PIA",
+          "McLaren",
+          "+0.889s",
+          "16"
+        ],
+        [
+          "8",
+          "41",
+          "Arvid Lindblad LIN",
+          "Racing Bulls",
+          "+1.251s",
+          "23"
+        ],
+        [
+          "9",
+          "44",
+          "Lewis Hamilton HAM",
+          "Ferrari",
+          "+1.376s",
+          "20"
+        ],
+        [
+          "10",
+          "30",
+          "Liam Lawson LAW",
+          "Racing Bulls",
+          "+1.659s",
+          "22"
+        ],
+        [
+          "11",
+          "27",
+          "Nico Hulkenberg HUL",
+          "Audi",
+          "+1.797s",
+          "14"
+        ],
+        [
+          "12",
+          "5",
+          "Gabriel Bortoleto BOR",
+          "Audi",
+          "+1.831s",
+          "14"
+        ],
+        [
+          "13",
+          "87",
+          "Oliver Bearman BEA",
+          "Haas F1 Team",
+          "+1.943s",
+          "18"
+        ],
+        [
+          "14",
+          "10",
+          "Pierre Gasly GAS",
+          "Alpine",
+          "+1.981s",
+          "26"
+        ],
+        [
+          "15",
+          "51",
+          "Rafael Camara CAM",
+          "Haas F1 Team",
+          "+2.230s",
+          "17"
+        ],
+        [
+          "16",
+          "43",
+          "Franco Colapinto COL",
+          "Alpine",
+          "+2.238s",
+          "22"
+        ],
+        [
+          "17",
+          "14",
+          "Fernando Alonso ALO",
+          "Aston Martin",
+          "+2.696s",
+          "17"
+        ],
+        [
+          "18",
+          "55",
+          "Carlos Sainz SAI",
+          "Williams",
+          "+2.777s",
+          "20"
+        ],
+        [
+          "19",
+          "23",
+          "Alexander Albon ALB",
+          "Williams",
+          "+2.921s",
+          "15"
+        ],
+        [
+          "20",
+          "18",
+          "Lance Stroll STR",
+          "Aston Martin",
+          "+3.365s",
+          "19"
+        ],
+        [
+          "21",
+          "77",
+          "Valtteri Bottas BOT",
+          "Cadillac",
+          "+3.857s",
+          "20"
+        ],
+        [
+          "22",
+          "11",
+          "Sergio Perez PER",
+          "Cadillac",
+          "+4.506s",
+          "17"
+        ]
+      ],
+      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3",
+      "fetched_at": "2026-11-28T15:53:25+00:00",
+      "session_start": "2026-11-28T17:30:00+03:00",
       "retained": false
     }
   ],
@@ -407,10 +600,8 @@
     },
     {
       "label": "Practice 3",
-      "state": "unavailable",
-      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3",
-      "error": "Official classification table is not published",
-      "retained": false
+      "state": "available",
+      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3"
     }
   ]
 }

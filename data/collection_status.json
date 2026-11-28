@@ -20,13 +20,13 @@
     "checked_at": "2026-11-28T15:33:10.345733+00:00"
   },
   "session_results": {
-    "outcome": "failure",
-    "gp": "",
-    "checked_at": "2026-11-28T15:33:10.345733+00:00"
+    "outcome": "success",
+    "gp": "qatar",
+    "checked_at": "2026-11-28T15:53:26.228679+00:00"
   },
   "standings": {
     "outcome": "success",
-    "gp": "",
-    "checked_at": "2026-11-28T15:33:10.345733+00:00"
+    "gp": "qatar",
+    "checked_at": "2026-11-28T15:53:26.228679+00:00"
   }
 }
