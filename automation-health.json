@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T19:05:59.195677+00:00",
-  "run_id": "46179018091",
-  "refresh_key": "20261128T190200Z",
-  "refresh_mode": "pre-session",
-  "collection_gp": "",
+  "generated_at": "2026-11-28T19:21:13.232973+00:00",
+  "run_id": "46180440519",
+  "refresh_key": "20261128T191800Z",
+  "refresh_mode": "results",
+  "collection_gp": "qatar",
   "collection": {
-    "calendar": "success",
-    "enrichment": "failure",
-    "fia_media": "failure",
-    "race_tyres": "success",
-    "session_results": "failure",
+    "calendar": "skipped",
+    "enrichment": "skipped",
+    "fia_media": "skipped",
+    "race_tyres": "skipped",
+    "session_results": "success",
     "standings": "success"
   },
   "last_collection_checks": {
@@ -34,14 +34,14 @@
       "checked_at": "2026-11-28T19:04:00.269824+00:00"
     },
     "session_results": {
-      "outcome": "failure",
-      "gp": "",
-      "checked_at": "2026-11-28T19:04:00.269824+00:00"
+      "outcome": "success",
+      "gp": "qatar",
+      "checked_at": "2026-11-28T19:19:35.618800+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-11-28T19:04:00.269824+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-11-28T19:19:35.618800+00:00"
     }
   },
   "events": {
@@ -470,21 +470,26 @@
       "sessions": {
         "Practice 1": {
           "digest": "cfc1c6690caf6ecc4e788bc0e4d7b543da03bee6178ff997fe89a4f17cf3aa9f",
-          "fetched_at": "2026-11-28T19:03:53+00:00",
+          "fetched_at": "2026-11-28T19:19:35+00:00",
           "retained": false
         },
         "Practice 2": {
           "digest": "f89af34956c9f6fb62506006a06232c7b7dd13e24d9d7a5d1a6c33a7ef2520c3",
-          "fetched_at": "2026-11-28T19:03:53+00:00",
+          "fetched_at": "2026-11-28T19:19:35+00:00",
           "retained": false
         },
         "Practice 3": {
           "digest": "278a499291503b806b8123f457828f6bb9501185e6fdff047efe9d9db22a2071",
-          "fetched_at": "2026-11-28T19:03:53+00:00",
+          "fetched_at": "2026-11-28T19:19:35+00:00",
+          "retained": false
+        },
+        "Qualifying": {
+          "digest": "ac0b04b2c265813b416cdcefb735d49b057394f4284c9dccfb5d1603319820c6",
+          "fetched_at": "2026-11-28T19:19:35+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-11-28T19:03:53+00:00"
+      "results_checked_at": "2026-11-28T19:19:35+00:00"
     },
     "united-arab-emirates": {
       "sessions": {},
@@ -494,8 +499,8 @@
   "findings": [
     {
       "gp": "qatar",
-      "kind": "source_error",
-      "message": "Qualifying: Official classification table is not published"
+      "kind": "results",
+      "message": "Starting Grid overdue since 2026-11-28T22:15:00+03:00"
     },
     {
       "gp": "qatar",
@@ -531,11 +536,6 @@
       "gp": "collection",
       "kind": "source_error",
       "message": "fia_media collector failed; retained data is not fresh"
-    },
-    {
-      "gp": "collection",
-      "kind": "source_error",
-      "message": "session_results collector failed; retained data is not fresh"
     }
   ]
 }
