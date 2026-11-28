@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-28T12:46:41Z",
-  "expires_at": "2026-11-28T17:00:00Z",
+  "reviewed_at": "2026-11-28T17:47:27Z",
+  "expires_at": "2026-11-29T12:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "5873896f79a53cffa6eb93f3747253a66ab6b5d4ca30bb3209274a9e62327b79",
   "items": [
@@ -8,12 +8,16 @@
       "topic": "Race result",
       "title": "Verstappen wins in Las Vegas as Norris and Piastri complete the podium",
       "date": "2026-11-21",
-      "summary": "Max Verstappen won the 50-lap Las Vegas Grand Prix in 1:27:39.624, 0.639 seconds ahead of Lando Norris; Oscar Piastri was third, 1.529 seconds back. The official classification records the completed result.",
-      "why_it_matters": "Use the final classification, not a pre-race prediction, as the weekend baseline; McLaren placed both drivers on the podium while Verstappen took the win.",
+      "summary": "Max Verstappen completed 50 laps in 1:27:39.624, 0.639 seconds ahead of Lando Norris; Oscar Piastri finished third, 1.529 seconds back. Pirelli reports that all three podium finishers started on Softs and switched to Mediums during the lap-19 Safety Car. Its graphic records race stints and stops, not remaining tyre sets.",
+      "why_it_matters": "Use the official classification for the result and keep Pirelli's race-strategy evidence separate from any remaining-set inventory.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Las Vegas Grand Prix race result",
           "url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result"
+        },
+        {
+          "label": "Pirelli race report and strategy graphics, 22 November",
+          "url": "https://press.pirelli.com/verstappen-wins-overtaking-spectacle-on-the-strip/"
         }
       ]
     },
@@ -21,8 +25,8 @@
       "topic": "Ferrari collision",
       "title": "Leclerc and Hamilton say Ferrari must resolve their latest on-track clash",
       "date": "2026-11-26",
-      "summary": "After the Turn 7 collision, Leclerc accepted responsibility; the final classification put him P10 and Hamilton P7. Formula1.com's reports differ on whether it was Lap 37 or Lap 38, so no lap number is given. At Qatar media day on 26 November the drivers said they were working toward a solution; Hamilton said they remain free to race and discussions about process belong over winter. No new rule was announced.",
-      "why_it_matters": "Preserve the published lap-number discrepancy rather than choosing one account. Separate Leclerc's final-result penalty from Hamilton's served penalty, and report ongoing discussions as such—not as a new Ferrari rule.",
+      "summary": "After the Turn 7 contact, Leclerc accepted responsibility and Vasseur called it unacceptable. Formula1.com's reports differ on whether it was Lap 37 or Lap 38, so no lap number is given. The final classification places Leclerc tenth after his 10-second penalty and Hamilton seventh after serving a separate 10-second penalty. At Qatar media day, Hamilton said they remain free to race and would discuss process and communication over winter; no new rule was announced.",
+      "why_it_matters": "Preserve the published lap-number discrepancy rather than choosing one account. Keep the two penalties distinct and report ongoing discussions as such—not as a new Ferrari rule.",
       "sources": [
         {
           "label": "Formula1.com: Vasseur addresses the Las Vegas clash, 22 November",
@@ -52,6 +56,23 @@
         {
           "label": "Formula1.com: Lindblad reflects on Las Vegas spin, 26 November",
           "url": "https://www.formula1.com/en/latest/article/lindblad-left-trying-to-hold-back-tears-after-las-vegas-spin-as-he-reflects-on-emotional-social-media-post.6eGFigwGZhsbeR31PHHf4j"
+        }
+      ]
+    },
+    {
+      "topic": "Mercedes late-race energy",
+      "title": "Mercedes adds a software safety feature after Antonelli's Las Vegas battery loss",
+      "date": "2026-11-26",
+      "summary": "Mercedes introduced a safety feature for Qatar after Antonelli's energy-management error in Las Vegas left him without battery on the final lap, The Race reported. Antonelli said the team wanted the system to be more robust; Wolff separately described how the battery was depleted. Attribute the change to the team's account, not independent telemetry or an FIA rules revision.",
+      "why_it_matters": "This gives context for Qatar without implying a change to FIA energy limits or a demonstrated effect at the event.",
+      "sources": [
+        {
+          "label": "Formula1.com, Wolff on Mercedes' Las Vegas finish",
+          "url": "https://www.formula1.com/en/latest/article/wolff-explains-how-the-mercedes-challenge-fell-apart-in-the-closing-laps-in-las-vegas.4Zf0W1yuHxigFi72cspCj"
+        },
+        {
+          "label": "The Race, day-one Qatar report quoting Antonelli, 26 November",
+          "url": "https://www.the-race.com/formula-1/everything-we-learned-on-day-one-of-f1s-2026-qatar-grand-prix/"
         }
       ]
     }
