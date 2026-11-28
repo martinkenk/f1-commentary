@@ -1075,13 +1075,12 @@ has left or prescribe lap windows.
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
 <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V2, page 7</a> ·
 <a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a>.</p>"""
-    post_qualifying_strategy = f"""    <p><strong>Post-qualifying set-inventory check:</strong>
-The race-set collector checked the public feeds at 22:20 UTC and found no
-complete remaining-set chart. Pirelli's Saturday graphic is a qualifying
-results summary, not a tyre-set inventory. Its report confirms the 27-lap cap
-and gives general strategy options, but no driver-specific allocations or lap
-windows. Formula1.com's two pre-weekend set-allocation reports still conflict,
-so neither is treated as an inventory and no driver-specific plan is inferred.
+    post_qualifying_strategy = f"""    <p><strong>Set-count caution:</strong>
+Formula1.com's pre-weekend allocation reports conflict; neither is a
+remaining-set inventory. Pirelli's Saturday graphic is a qualifying-results
+summary, not a tyre-set inventory. No driver-specific sets or lap windows are
+inferred from those sources. The latest public-feed status and access
+restrictions are shown in the race-tyre source notice above.
 <a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com Qatar guide</a> ·
 <a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli Saturday report</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli Qatar briefing</a> ·

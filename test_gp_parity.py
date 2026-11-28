@@ -598,7 +598,12 @@ class GPParityTests(unittest.TestCase):
             self.assertIn("two stints on C1 Hard and one on C2 Medium", body)
             self.assertIn("no stint order or lap windows", body)
         self.assertIn(
-            "no complete remaining-set chart",
+            "Formula1.com's pre-weekend allocation reports conflict; neither is a remaining-set inventory",
+            " ".join(pages["tyres"]["body"].split()),
+        )
+        self.assertNotIn("22:20 UTC", pages["tyres"]["body"])
+        self.assertIn(
+            "latest public-feed status and access restrictions are shown",
             " ".join(pages["tyres"]["body"].split()),
         )
         self.assertNotIn("could stop after laps 19 and 38", pages["tyres"]["body"])
@@ -885,7 +890,7 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Pierre Gasly and Franco Colapinto", notes)
         self.assertIn("21:10:44 and 21:10:53 local", notes)
         self.assertIn("no further action", notes.lower())
-        self.assertIn("no complete remaining-set chart", tyres)
+        self.assertIn("latest public-feed status and access restrictions are shown", tyres.lower())
         doc35_row = next(
             match.group(1)
             for match in re.finditer(r"<tr>(.*?)</tr>", penalties, re.S)

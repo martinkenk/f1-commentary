@@ -1,8 +1,8 @@
 {
-  "reviewed_at": "2026-11-28T22:37:00Z",
+  "reviewed_at": "2026-11-28T22:57:10Z",
   "expires_at": "2026-11-29T11:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "0269243e79faf76ce7070fc94b7801111bff64ad0f8ec42b9abd3323e7ebde91",
+  "feed_fingerprint": "d3d2e6f15e3417884bb6db24fe26af7ccb470486a8593dd5789f7203ff054a2b",
   "items": [
     {
       "topic": "Session outcome",
@@ -30,6 +30,10 @@
         {
           "label": "Formula1.com official Starting Grid",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
+        },
+        {
+          "label": "The Race Qatar grid after penalties, 28 November",
+          "url": "https://www.the-race.com/formula-1/f1-2026-qatar-gp-starting-grid-after-two-penalties/"
         },
         {
           "label": "Formula1.com report on Camara’s grid penalty",
@@ -136,8 +140,8 @@
       "topic": "Team pace",
       "title": "McLaren, Red Bull and Ferrari leave qualifying with different questions",
       "date": "2026-11-28",
-      "summary": "Norris and Piastri qualified third and fourth; Norris said Mercedes were four to five tenths quicker and doubted a fight for victory. Verstappen qualified sixth and said Red Bull had not solved its balance and pace issues. Leclerc was seventh and Hamilton ninth; Leclerc linked Ferrari's deficit partly to Lusail's smooth surface and told The Race it is a weakness to address before 2027. These are driver assessments, not a Sunday result.",
-      "why_it_matters": "The three chasing teams describe different qualifying problems. Keep their comments separate from verified tyre allocations and the still-unknown race outcome.",
+      "summary": "Norris and Piastri qualified third and fourth; Norris said Mercedes were four to five tenths quicker and doubted a fight for victory. Verstappen qualified sixth and said Red Bull had not solved its balance and pace issues. Leclerc was seventh and Hamilton ninth; Leclerc linked Ferrari's deficit partly to Lusail's smooth surface and told The Race it is a weakness to address before 2027. Formula1.com's public opening section of its F1 Unlocked race preview described Mercedes as a step ahead after Antonelli topped practice; its locked remaining sections were not assessed. These are assessments, not a Sunday result.",
+      "why_it_matters": "The three chasing teams describe different qualifying problems. The public watch-preview section also flags Mercedes' pace, but the article's locked analysis is not used. Keep these assessments separate from verified tyre allocations and the still-unknown race outcome.",
       "sources": [
         {
           "label": "Formula1.com official Qatar qualifying results",
@@ -158,6 +162,10 @@
         {
           "label": "The Race on Ferrari's smooth-surface weakness and 2027",
           "url": "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/"
+        },
+        {
+          "label": "Formula1.com Qatar watch preview, public opening only; F1 Unlocked remainder not accessed, 28 November",
+          "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE"
         }
       ]
     }
