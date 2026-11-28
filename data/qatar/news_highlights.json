@@ -1,31 +1,39 @@
 {
-  "reviewed_at": "2026-11-28T20:23:44Z",
+  "reviewed_at": "2026-11-28T21:03:00Z",
   "expires_at": "2026-11-29T11:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "11a09709e0310995dbb770bc1d674b28218b93d5f5f3a9f9a3d7d359607b8886",
+  "feed_fingerprint": "93da8eabc92d30051af50b6067068fdce43ba481f146ba9aa693abf3cb46a669",
   "items": [
     {
       "topic": "Session outcome",
-      "title": "Russell leads provisional Qatar qualifying classification",
+      "title": "Russell takes Qatar pole as the official grid is published",
       "date": "2026-11-28",
-      "summary": "FIA Document 33's provisional classification matches Formula1.com's 22-driver result. George Russell set 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back.",
-      "why_it_matters": "The starting grid remains unpublished. The qualifying classification is provisional; treat it and subsequently reported penalties separately rather than presenting a confirmed grid order.",
+      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s now-published official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty.",
+      "why_it_matters": "The official Formula1.com Starting Grid is now available and matches all 22 positions in FIA Document 39, including Camara P18 and Perez P22.",
       "sources": [
         {
-          "label": "Formula1.com Qatar qualifying report",
+          "label": "Formula1.com qualifying report, 28 November",
           "url": "https://www.formula1.com/en/latest/article/russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris.35eDWSp6CLyv0Nmq5zxhXi"
         },
         {
-          "label": "Formula1.com qualifying classification",
+          "label": "Formula1.com official qualifying results",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying"
         },
         {
-          "label": "FIA provisional classification, Document 33 page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf#page=2"
+          "label": "FIA Document 38 final qualifying classification, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_qualifying_classification.pdf#page=2"
         },
         {
-          "label": "Official Starting Grid endpoint (table not yet published)",
+          "label": "FIA Document 39 provisional starting grid, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com official Starting Grid",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
+        },
+        {
+          "label": "Formula1.com report on Camara’s grid penalty",
+          "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz"
         }
       ]
     },
@@ -34,7 +42,7 @@
       "title": "FIA gives Camara a three-place grid drop after Qatar qualifying",
       "date": "2026-11-28",
       "summary": "Document 36 finds Car 51 unnecessarily impeded Car 5 at Turn 16 and imposes a three-place drop for the next race. Formula1.com reports Camara moving from P15 to P18; the latest FIA index has no separate ruling on Bortoleto's Document 32 summons.",
-      "why_it_matters": "The decision is confirmed, but the official Starting Grid table remains unpublished; do not infer final grid slots from the penalty alone.",
+      "why_it_matters": "The official Starting Grid now confirms Camara P18, matching FIA Document 39; the separate reciprocal Document 32 allegation remains unruled.",
       "sources": [
         {
           "label": "FIA Document 36, page 1",

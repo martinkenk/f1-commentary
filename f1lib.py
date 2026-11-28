@@ -665,13 +665,14 @@ def render_results(ctx):
     if issues:
         details = "; ".join(
             (f'{html.escape(status["label"])}: {html.escape(status["error"])}'
-             if status["state"] == "conflict" and status.get("error")
+             if status["state"] in ("conflict", "provisional") and status.get("error")
              else f'{html.escape(status["label"])}: '
              f'{"last-good classification retained" if status.get("retained") else "official table pending or unavailable"}')
             for status in issues)
         missing_note = (
             " A missing table does not mean the session has not run."
-            if any(status["state"] != "conflict" for status in issues) else ""
+            if any(status["state"] not in ("conflict", "provisional") for status in issues)
+            else ""
         )
         warning += (
             f'<div class="callout watch"><strong>Results source status:</strong> '
@@ -713,6 +714,12 @@ def render_results(ctx):
                           f'{html.escape(b.get("source_label", "Official Formula1.com classification"))}</a> · retrieved '
                           f'{html.escape(b["fetched_at"])}'
                           f'{" · last-good snapshot retained after source check" if b.get("retained") else ""}</p>')
+        if b.get("provisional"):
+            provenance += (
+                '<p class="src"><strong>Provisional grid:</strong> the FIA '
+                'document applies its listed grid penalties; the official '
+                'Formula1.com Starting Grid table has not yet been published.</p>'
+            )
         if b["label"] in ("Practice 1", "Practice 2", "Practice 3", "Qualifying", "Sprint Qualifying"):
             provenance += ('<p class="src">Tyres: FastF1 compound for the matching best lap '
                            '(per knockout segment in qualifying). Unknown means timing or '

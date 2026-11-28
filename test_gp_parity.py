@@ -482,8 +482,17 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("1:21.695", session["summary"])
         self.assertIn("0.128s ahead of Kimi Antonelli", session["summary"])
         self.assertIn("Lando Norris was third, 0.480s back", session["summary"])
-        self.assertIn("starting grid remains unpublished", session["why_it_matters"])
-        self.assertIn("provisional", session["why_it_matters"])
+        self.assertIn("now-published official Starting Grid", session["summary"])
+        self.assertIn("all 22 positions", session["summary"])
+        self.assertIn("Formula1.com Starting Grid is now available",
+                      session["why_it_matters"])
+        self.assertNotIn("has not been published", session["why_it_matters"])
+        self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION + "#page=2",
+                      {s["url"] for s in session["sources"]})
+        self.assertIn(content_qatar.FIA_QATAR_PROVISIONAL_STARTING_GRID + "#page=2",
+                      {s["url"] for s in session["sources"]})
+        self.assertIn(content_qatar.QATAR_STARTING_GRID,
+                      {s["url"] for s in session["sources"]})
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
@@ -785,7 +794,7 @@ class GPParityTests(unittest.TestCase):
             self.assertEqual(hashes[source], digest)
             self.assertEqual(review["fia_sha256"].get(source), digest)
 
-    def test_qatar_provisional_qualifying_matches_fia_and_formula1_sources(self):
+    def test_qatar_qualifying_and_starting_grid_match_sources(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
         ctx.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         pages = content_qatar.build_pages(ctx, self.env)
@@ -796,16 +805,34 @@ class GPParityTests(unittest.TestCase):
         review = json.loads(
             (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
         )
+        session_results = json.loads(
+            (Path(__file__).parent / "data/qatar/session_results.json").read_text()
+        )
         media = json.loads(
             (Path(__file__).parent / "data/qatar/fia_media.json").read_text()
         )
         hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
+        grid = next(
+            block for block in session_results["sessions"]
+            if block["label"] == "Starting Grid"
+        )
+        grid_status = next(
+            status for status in session_results["statuses"]
+            if status["label"] == "Starting Grid"
+        )
+        self.assertEqual(grid["source_url"], content_qatar.QATAR_STARTING_GRID)
+        self.assertEqual(len(grid["rows"]), 22)
+        self.assertFalse(grid.get("provisional", False))
+        self.assertEqual(grid_status["state"], "available")
         for body in (notes, overview):
             self.assertIn("George Russell set 1:21.695", body)
             self.assertIn("Kimi Antonelli", body)
             self.assertIn("Lando Norris", body)
             self.assertIn(content_qatar.QATAR_QUALIFYING_RESULTS, body)
-            self.assertIn(content_qatar.FIA_QATAR_QUALIFYING_CLASSIFICATION, body)
+            self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION, body)
+            self.assertIn(content_qatar.QATAR_STARTING_GRID, body)
+            self.assertIn("all 22 positions match Document 39", body)
+            self.assertNotIn("Starting Grid endpoint still has no table", body)
         self.assertIn("Alexander Albon's 1:27.224 lap", notes)
         self.assertIn("Carlos Sainz's 1:24.913 lap", notes)
         self.assertIn("Pierre Gasly and Franco Colapinto", notes)
@@ -824,8 +851,12 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("fia-qatar-127cacbfabeb-fd550887cdac8d97-p2.png", doc35_row)
         for source, digest in (
             (
-                content_qatar.FIA_QATAR_QUALIFYING_CLASSIFICATION,
-                "356e75dded35a02bd071349c3dcf10b3efc7bbc30868d4611b11bd033c8b35b6",
+                content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION,
+                "c58f6f451e31507d677acc014ad576b25e4f5a96346a03b8972712f02dfa6631",
+            ),
+            (
+                content_qatar.FIA_QATAR_PROVISIONAL_STARTING_GRID,
+                "5a2067bfeb60d356ef9af0363065e2a0bd6106c9380fa6370050e4b5a7f12682",
             ),
             (
                 content_qatar.FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES,

@@ -345,6 +345,77 @@ class ResultsTests(unittest.TestCase):
         self.assertIn(results.FIA_FINAL_GRID_URL, rendered)
         self.assertNotIn("A missing table does not mean the session has not run", rendered)
 
+    def test_hash_reviewed_fia_provisional_grid_is_shown_until_formula1_publishes(self):
+        ctx = copy.deepcopy(CTX)
+        url = ("https://www.fia.com/system/files/decision-document/"
+               "2026_test_grand_prix_-_provisional_starting_grid.pdf")
+        filename = url.rsplit("/", 1)[-1]
+        source_hash = "a" * 64
+        source_label = "FIA Document 39 — Provisional Starting Grid"
+        headers = ["Pos.", "No.", "Driver", "Team"]
+        rows = [[str(i + 1), str(i + 1), f"Driver {i} AA{chr(65 + i)}",
+                 f"Team {i // 2}"] for i in range(22)]
+        grid = {
+            "label": "Starting Grid", "headers": headers, "rows": rows,
+            "source_url": url, "source_sha256": source_hash,
+            "source_label": source_label,
+            "fetched_at": NOW.isoformat(timespec="seconds"),
+            "session_start": results.session_start(ctx, "Starting Grid").isoformat(),
+            "retained": False, "provisional": True,
+        }
+        with tempfile.TemporaryDirectory() as directory:
+            event_dir = Path(directory) / "test"
+            event_dir.mkdir()
+            (event_dir / "fia_documents.json").write_text(json.dumps({
+                "documents": [{"url": url, "filename": filename}],
+            }))
+            (event_dir / "fia_media.json").write_text(json.dumps({
+                "documents": [{"url": url, "filename": filename, "sha256": source_hash,
+                               "pages": [{"page": 2, "asset": "grid.png"}]}],
+            }))
+            review_path = event_dir / "coverage_review.json"
+            review_path.write_text(json.dumps({"fia_sha256": {url: source_hash}}))
+            record = {"event": results.identity(ctx), "checked_at": NOW.isoformat(),
+                      "sessions": [grid], "statuses": []}
+            (event_dir / "session_results.json").write_text(json.dumps(record))
+
+            with patch.object(f1lib, "DATA_DIR", directory):
+                self.assertEqual(len(results.load(ctx)["sessions"]), 1)
+
+                review_path.write_text(json.dumps({"fia_sha256": {url: "b" * 64}}))
+                with self.assertRaisesRegex(ValueError, "source/session mismatch"):
+                    results.load(ctx)
+                review_path.write_text(json.dumps({"fia_sha256": {url: source_hash}}))
+
+                def response_for(request, timeout):
+                    body = ("<html>No results available</html>"
+                            if request.full_url.endswith("/starting-grid")
+                            else page())
+                    response = Response(body)
+                    response.url = request.full_url
+                    return response
+
+                with patch.object(results, "load", return_value=record), patch.object(
+                        results.urllib.request, "urlopen", side_effect=response_for):
+                    refreshed = results.refresh(
+                        copy.deepcopy(ctx), now=NOW.replace(hour=17), persist=False)
+
+        retained = next(
+            block for block in refreshed["sessions"] if block["label"] == "Starting Grid"
+        )
+        status = next(
+            item for item in refreshed["statuses"] if item["label"] == "Starting Grid"
+        )
+        self.assertEqual(status["state"], "provisional")
+        self.assertTrue(retained["retained"])
+        self.assertEqual(retained["source_url"], url)
+        rendered = f1lib.render_results({
+            "results": [retained], "results_status": [status],
+        })
+        self.assertIn("reviewed FIA provisional grid is shown", rendered)
+        self.assertIn("FIA Document 39", rendered)
+        self.assertIn(url, rendered)
+
     def test_collector_precedes_persistence_and_build_in_deployment(self):
         workflow = Path(__file__).with_name(".github").joinpath("workflows/deploy.yml").read_text()
         self.assertLess(workflow.index("python3 session_results.py"),

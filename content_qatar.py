@@ -96,14 +96,19 @@ FIA_QATAR_FP3_CLASSIFICATION = (
     "2026_qatar_grand_prix_-_free_practice_3_classification.pdf"
 )
 QATAR_QUALIFYING_RESULTS = "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying"
+QATAR_STARTING_GRID = "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
 QATAR_QUALIFYING_REPORT = (
     "https://www.formula1.com/en/latest/article/"
     "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
     "35eDWSp6CLyv0Nmq5zxhXi"
 )
-FIA_QATAR_QUALIFYING_CLASSIFICATION = (
+FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
-    "2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf"
+    "2026_qatar_grand_prix_-_final_qualifying_classification.pdf"
+)
+FIA_QATAR_PROVISIONAL_STARTING_GRID = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_provisional_starting_grid.pdf"
 )
 FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
@@ -601,12 +606,16 @@ reciprocal alleged impeding of Car 51 at the same time and corner. Both drivers
 and team representatives were required to report to the Stewards at 22:30
 local. Document 36 subsequently finds that Car 51 unnecessarily impeded Car 5
 in Turn 16 and imposes a three-place grid drop for the next race under Article
-B4.1.1. Formula1.com reports Camara moving from P15 to P18, but the official
-Starting Grid table remains unpublished. The latest FIA listing has no separate
-ruling on Document 32; that reciprocal allegation remains unresolved.
+B4.1.1. Formula1.com reports Camara moving from P15 to P18. FIA Document 39
+lists him P18 on its provisional grid; Formula1.com has now published its
+official Starting Grid, and all 22 positions match Document 39. The latest FIA
+listing has no separate ruling on Document 32; that reciprocal allegation
+remains unresolved.
 <a href="{FIA_QATAR_CAMARA_SUMMONS}#page=1">Document 31, page 1</a> ·
 <a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 32, page 1</a> ·
-<a href="{FIA_QATAR_CAMARA_DECISION}#page=1">Document 36, page 1</a>.</p>"""
+<a href="{FIA_QATAR_CAMARA_DECISION}#page=1">Document 36, page 1</a> ·
+<a href="{FIA_QATAR_PROVISIONAL_STARTING_GRID}#page=2">Document 39, page 2</a> ·
+<a href="{QATAR_STARTING_GRID}">Formula1.com official Starting Grid</a>.</p>"""
     fia_decisions_summary += qualifying_summonses
     qualifying_deleted_laps = f"""<p><strong>FIA Document 34, Qualifying:</strong>
 the Stewards deleted Alexander Albon's 1:27.224 lap at Turn 4 and Carlos
@@ -1248,16 +1257,21 @@ practice-session result; the later qualifying classification is linked below.
 <a href="{QATAR_FP3_RESULTS}">Formula1.com classification</a> ·
 <a href="{QATAR_FP3_REPORT}">Formula1.com FP3 report</a> ·
 <a href="{FIA_QATAR_FP3_CLASSIFICATION}#page=2">FIA Document 28, page 2</a>.</p>"""
-    qualifying_summary = f"""<p><strong>Qualifying:</strong> FIA Document 33's
-provisional classification matches Formula1.com's 22-driver result. George
-Russell set 1:21.695, 0.128 seconds ahead of Kimi Antonelli; Lando Norris was
-third at +0.480s. The FIA starting grid remains unpublished. Documents 31 and
-32 are summonses, not findings; no ruling on those allegations was listed at
-the latest FIA check. A separate Document 35 review of Gasly and Colapinto's
-Q1 Safety Car-line times concluded with no further action.
+    qualifying_summary = f"""<p><strong>Qualifying:</strong> FIA Document 38's
+final classification matches Formula1.com's 22-driver result. George Russell
+set 1:21.695, 0.128 seconds ahead of Kimi Antonelli; Lando Norris was third at
++0.480s. FIA Document 39's provisional grid places Camara P18 after his
+three-place penalty and Perez P22 after his separate five-place carry-over.
+Formula1.com has now published its official Starting Grid, and all 22
+positions match Document 39. Documents 31 and 32 are summonses, not findings;
+no separate ruling on Document 32 was listed at the latest FIA check. A
+separate Document 35 review of Gasly and Colapinto's Q1 Safety Car-line times
+concluded with no further action.
 <a href="{QATAR_QUALIFYING_RESULTS}">Formula1.com classification</a> ·
+<a href="{QATAR_STARTING_GRID}">Formula1.com official Starting Grid</a> ·
 <a href="{QATAR_QUALIFYING_REPORT}">Formula1.com qualifying report</a> ·
-<a href="{FIA_QATAR_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 33, page 2</a> ·
+<a href="{FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 38, page 2</a> ·
+<a href="{FIA_QATAR_PROVISIONAL_STARTING_GRID}#page=2">FIA Document 39, page 2</a> ·
 <a href="{FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES}#page=2">FIA Document 34, page 2</a>.</p>"""
     fp2_procedure = f"""<p><strong>After FP2:</strong> FIA Document 22 moved
 the Drivers' Meeting to 22:43 local on Friday; cars used in FP2 were due

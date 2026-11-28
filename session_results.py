@@ -9,6 +9,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+from urllib.parse import urlparse
 import urllib.request
 
 import f1lib
@@ -19,6 +20,47 @@ FIA_FINAL_GRID_URL = (
     "2026_sao_paulo_grand_prix_-_final_starting_grid.pdf"
 )
 FIA_FINAL_GRID_SHA256 = "daabad4b35602f1a82251d490254d6cca849f092664656b9a087bde5b0e0897e"
+
+
+def reviewed_fia_grid_kind(ctx, block, data_dir=None):
+    """Return the reviewed FIA grid kind only when all source hashes agree."""
+    if block.get("label") != "Starting Grid":
+        return None
+    url = block.get("source_url", "")
+    if url == FIA_FINAL_GRID_URL:
+        return None
+    filename = Path(urlparse(url).path).name
+    if (not url.startswith("https://www.fia.com/system/files/decision-document/")
+            or not filename.startswith(f"{ctx['year']}_")
+            or not re.search(r"_(provisional|final)_starting_grid\.pdf$", filename)):
+        return None
+    kind = "provisional" if "_provisional_" in filename else "final"
+    source_hash = block.get("source_sha256", "")
+    label = block.get("source_label", "")
+    if (not re.fullmatch(r"[0-9a-f]{64}", source_hash)
+            or not re.match(r"FIA Document \d+\b", label)
+            or f"{kind} starting grid" not in label.casefold()):
+        return None
+
+    directory = Path(data_dir or f1lib.DATA_DIR) / ctx["dir"]
+    documents = json.loads((directory / "fia_documents.json").read_text(
+        encoding="utf-8"))["documents"]
+    listed = next((doc for doc in documents
+                   if doc.get("url") == url and doc.get("filename") == filename), None)
+    if listed is None:
+        return None
+    media = json.loads((directory / "fia_media.json").read_text(
+        encoding="utf-8"))["documents"]
+    rendered = next((doc for doc in media
+                     if doc.get("url") == url and doc.get("filename") == filename), None)
+    if (not rendered or rendered.get("sha256") != source_hash
+            or not rendered.get("pages")):
+        return None
+    review = json.loads((directory / "coverage_review.json").read_text(
+        encoding="utf-8"))
+    if review.get("fia_sha256", {}).get(url) != source_hash:
+        return None
+    return kind
 
 
 def identity(ctx):
@@ -126,10 +168,15 @@ def load(ctx):
             and block.get("source_sha256") == FIA_FINAL_GRID_SHA256
             and block.get("source_label") == "FIA Document 59 final Starting Grid"
         )
+        fia_grid_kind = ("final" if fia_final_grid else
+                         reviewed_fia_grid_kind(ctx, block))
         if (not endpoint or (
-                block["source_url"] != source_url(ctx, endpoint) and not fia_final_grid)
+                block["source_url"] != source_url(ctx, endpoint) and not fia_grid_kind)
                 or start is None or block["session_start"] != start.isoformat()):
             raise ValueError("Session-results snapshot source/session mismatch")
+        if (fia_grid_kind == "provisional" and block.get("provisional") is not True
+                or fia_grid_kind == "final" and block.get("provisional", False)):
+            raise ValueError("FIA Starting Grid status does not match its reviewed source")
         validate_table(block["headers"], block["rows"])
     return record
 
@@ -198,11 +245,21 @@ def refresh(ctx, now=None, persist=True):
                 and old.get("source_url") == FIA_FINAL_GRID_URL
                 and "conflicts with the verified FIA Document 59" in str(error)
             )
+            reviewed_grid = reviewed_fia_grid_kind(ctx, old) if old else None
             hours = 2 if label == "Race" else 0.5 if label == "Sprint" else 1
-            state = ("conflict" if conflict else "unavailable"
+            state = ("conflict" if conflict else "provisional"
+                     if reviewed_grid == "provisional" else "unavailable"
                      if old or now >= start + datetime.timedelta(hours=hours) else "pending")
-            statuses.append({"label": label, "state": state, "source_url": url,
-                             "error": str(error), "retained": bool(old)})
+            status = {"label": label, "state": state, "source_url": url,
+                      "error": str(error), "retained": bool(old)}
+            if reviewed_grid == "provisional":
+                status.update(
+                    source_url=old["source_url"],
+                    formula1_url=url,
+                    error=("Formula1.com Starting Grid is not published; the "
+                           "reviewed FIA provisional grid is shown."),
+                )
+            statuses.append(status)
             if old:
                 blocks.append(dict(old, retained=True))
             print(f"  ! {ctx['dir']} {label}: {error}; "
