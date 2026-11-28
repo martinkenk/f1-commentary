@@ -379,6 +379,14 @@ class GPParityTests(unittest.TestCase):
             pages["notes"]["body"],
         )
         self.assertNotIn("Pirelli's compound allocation: awaiting", pages["tyres"]["body"])
+        self.assertIn("1:22.400", pages["overview"]["body"])
+        self.assertIn(content_qatar.FIA_QATAR_FP3_CLASSIFICATION, pages["overview"]["body"])
+        self.assertIn("FIA Document 29, Free Practice 3", pages["penalties"]["body"])
+        self.assertIn("ten lap times across nine drivers", pages["penalties"]["body"])
+        self.assertIn("270 km/h higher-speed threshold at T8–T9",
+                      pages["powerunit"]["body"])
+        self.assertIn("4,450 m to 4,500 m", pages["powerunit"]["body"])
+        self.assertIn(content_qatar.FIA_QATAR_POWER_UNIT, pages["powerunit"]["body"])
         self.assertIn(content_qatar.CAMARA_QATAR_ANNOUNCEMENT, pages["rookies"]["body"])
         self.assertIn("22 race drivers", pages["rookies"]["body"])
         self.assertIn(
@@ -443,52 +451,36 @@ class GPParityTests(unittest.TestCase):
         briefing = json.loads(
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
-        self.assertEqual(briefing["through_session"], "Practice 2")
-        self.assertEqual(len(briefing["items"]), 4)
+        self.assertEqual(briefing["through_session"], "Practice 3")
+        self.assertEqual(len(briefing["items"]), 3)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
-        self.assertIn("1:23.077", session["summary"])
-        self.assertIn("Two red flags", session["summary"])
-        self.assertIn("Gasly’s spin", session["summary"])
-        self.assertIn("Gasly’s explanation is his account", session["why_it_matters"])
+        self.assertIn("1:22.400", session["summary"])
+        self.assertIn("George Russell by 0.249s", session["summary"])
+        self.assertIn("not a qualifying prediction", session["why_it_matters"])
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
-            "its-never-nice-gasly-explains-dramatic-high-speed-spin-during-qatar-practice."
-            "11hIcFNT6zuvEG0mwAggDn",
+            "fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar."
+            "1mqTYzM7bK8pChk9n7szdO",
             {s["url"] for s in session["sources"]},
         )
-        ferrari = stories["Ferrari reliability"]
-        self.assertIn("Virtual Safety Car", ferrari["summary"])
-        self.assertIn("does not establish a cause", ferrari["summary"])
-        pace = stories["Friday team outlook"]
-        self.assertIn("0.6–0.7 seconds per lap", pace["summary"])
-        self.assertIn("0.810 seconds per lap", pace["summary"])
-        self.assertIn("not a qualifying prediction", pace["why_it_matters"])
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "i-dont-think-weve-been-further-off-norris-worried-by-mclarens-deficit-to-mercedes-in-qatar."
-            "6mwnUPpxnOsIv6YJ7O6Lgm",
-            {s["url"] for s in pace["sources"]},
-        )
-        self.assertIn(
-            "https://www.the-race.com/formula-1/"
-            "mercedes-early-qatar-advantage-is-even-scarier-than-it-looks/",
-            {s["url"] for s in pace["sources"]},
-        )
-        tyres = stories["Tyre wear and allocation"]
-        self.assertIn("localized 100% wear indicators", tyres["summary"])
-        self.assertIn("15 laps", tyres["summary"])
-        self.assertIn("no immediate pressure or 27-lap-limit change", tyres["summary"])
-        self.assertIn("pending official confirmation", tyres["why_it_matters"])
+        decisions = stories["FIA decisions"]
+        self.assertIn("ten listed lap times", decisions["summary"])
+        self.assertIn("no additional penalty", decisions["summary"])
+        tyres = stories["Tyres"]
         self.assertIn("2 C1 / 3 C2 / 8 C3", tyres["summary"])
         self.assertIn("2 / 4 / 7", tyres["summary"])
-        self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER, {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT, {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.QATAR_TYRE_REVIEW_UPDATE, {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.FIA_QATAR_TYRE_NOTES + "#page=2",
+        self.assertIn("driver-by-driver inventory", tyres["why_it_matters"])
+        self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
                       {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.FIA_QATAR_EVENT_INDEX,
-                      {s["url"] for s in tyres["sources"]})
+        self.assertIn(
+            "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
+            {s["url"] for s in tyres["sources"]},
+        )
+        self.assertNotIn(
+            "official FP2 result table currently says no results",
+            " ".join(item["why_it_matters"] for item in briefing["items"]),
+        )
         self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT, pages["tyres"]["body"])
         self.assertIn("Document 25", pages["tyres"]["body"])
         self.assertNotIn("through Document 23", pages["tyres"]["body"])

@@ -85,6 +85,16 @@ FIA_QATAR_FP1_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_free_practice_1_classification.pdf"
 )
+QATAR_FP3_RESULTS = "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3"
+QATAR_FP3_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "fp3-antonelli-and-mercedes-sweep-fastest-practice-times-in-qatar."
+    "1mqTYzM7bK8pChk9n7szdO"
+)
+FIA_QATAR_FP3_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_free_practice_3_classification.pdf"
+)
 QATAR_FP2_RESULTS = "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/2"
 QATAR_FP2_REPORT = (
     "https://www.formula1.com/en/latest/article/"
@@ -157,7 +167,7 @@ HAAS_BEARMAN_ANNOUNCEMENT = (
     "tgr-haas-f1-team-confirms-ollie-bearman-2027-fia-formula-1-world-championship"
 )
 FIA_QATAR_VISA = "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_visa.pdf"
-FIA_QATAR_POWER_UNIT = "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information.pdf"
+FIA_QATAR_POWER_UNIT = "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_power_unit_information_v2.pdf"
 FIA_QATAR_PU_USAGE = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
@@ -240,6 +250,10 @@ FIA_QATAR_HADJAR_SUMMONS = (
 FIA_QATAR_FP1_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
+)
+FIA_QATAR_FP3_DELETED_LAP_TIMES = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf"
 )
 FIA_QATAR_HADJAR_DECISION = (
     "https://www.fia.com/system/files/decision-document/"
@@ -343,7 +357,7 @@ labels and lap distances are alternate references for Overtake; they are not
 Straight Mode zones. The map shows no separate low-grip-specific Overtake
 points.
 <a href="{FIA_QATAR_F1_CIRCUIT_MAP}#page=2">FIA Formula 1 circuit map, page 2</a> ·
-<a href="{FIA_QATAR_POWER_UNIT}#page=2">FIA Power Unit Information, page 2</a> ·
+<a href="{FIA_QATAR_POWER_UNIT}#page=2">FIA Document 30 V2, page 2</a> ·
 <a href="{QATAR_TRACK_MAP}">Formula1.com 2026 circuit map</a>.</p>"""
     circuit += f"""<figure class="circuit-fig">
 <img class="circuit-img" src="../assets/{FIA_QATAR_F1_CIRCUIT_MAP_IMAGE}"
@@ -398,14 +412,20 @@ the bracketed Exit T16 window is 4,900–5,300 m. The sheet marks bracketed
 windows for Sprint Qualifying and Qualifying; Qatar is a standard-format
 weekend, so they do not add a Sprint session.</p>
 <p>Reset windows under C5.12.5 are Exit T12 (3,750–4,050 m), Exit T14
-(4,150–4,300 m), Exit T15 (4,450–4,650 m) and bracketed Exit T16
+(4,150–4,300 m), Exit T15 (4,500–4,650 m) and bracketed Exit T16
 (5,050–5,400 m). The higher-speed threshold under C5.12.7 is
 <strong>310 km/h</strong> at T12–T14 (3,650–4,200 m). Overtake uses a
 <strong>1.0-second</strong> detection gap, with detection at
 <strong>5,020 m / L24</strong> and activation at
 <strong>5,078 m / L25/SC1</strong>. Distances are lap metres; loop labels are
 not turn numbers. See the complete map in the FIA source reader below.
-<a href="{FIA_QATAR_POWER_UNIT}#page=2">Original FIA document, page 2</a>.</p>"""
+<a href="{FIA_QATAR_POWER_UNIT}#page=2">FIA Document 30 V2, page 2</a>.</p>
+<p><strong>Revision check, 28 November:</strong> Compared with Document 3,
+Document 30 V2 adds a 270 km/h higher-speed threshold at T8–T9
+(2,835–3,010 m) and moves the Exit T15 power-reset window start from
+4,450 m to 4,500 m. The other transcribed limits above match the earlier
+map.
+<a href="{FIA_QATAR_POWER_UNIT}#page=2">Original FIA Document 30 V2, page 2</a>.</p>"""
     pending_powerunit = content_generic.pending(
         "The FIA power-unit and energy-map document for this event",
         "with the event documents in the race week",
@@ -526,6 +546,14 @@ FP2; the fine is against the competitor, not the driver.
 <a href="{FIA_QATAR_HADJAR_DECISION}">FIA Document 18</a> ·
 <a href="{FIA_QATAR_PEREZ_DECISION}">FIA Document 19</a> ·
 <a href="{FIA_QATAR_DOC20}">FIA Document 20</a>.</p>"""
+    fp3_deleted_laps = f"""<p><strong>FIA Document 29, Free Practice 3:</strong>
+the Stewards deleted ten lap times across nine drivers (Bortoleto appears
+twice) after the cars did not use the track at Turns 1, 2, 4, 5, 14 and 15.
+The decision records deletion under Article 12.4.1.e and no additional
+penalty. The per-entry times and decision pages remain together in the
+collapsed FIA reader on the matching table row.
+<a href="{FIA_QATAR_FP3_DELETED_LAP_TIMES}#page=2">Original FIA Document 29, pages 2–3</a>.</p>"""
+    fia_decisions_summary += fp3_deleted_laps
     pages["penalties"] = dict(
         kicker="Confirmed carry-over sanction",
         title="Penalties & Stewards",
@@ -1074,6 +1102,14 @@ established here.
 <a href="{QATAR_FP2_RESULTS}">Formula1.com classification</a> ·
 <a href="{QATAR_FP2_REPORT}">Formula1.com FP2 report</a> ·
 <a href="{FIA_QATAR_FP2_CLASSIFICATION}#page=2">FIA Document 21, page 2</a>.</p>"""
+    fp3_summary = f"""<p><strong>Practice 3:</strong> Kimi Antonelli completed
+the fastest-time sweep with 1:22.400, 0.249 seconds ahead of George Russell;
+Max Verstappen was third at +0.510s. Russell ran wide at Turn 5 and asked the
+team to check the floor; the report does not establish damage. The result is a
+practice benchmark, not a qualifying prediction.
+<a href="{QATAR_FP3_RESULTS}">Formula1.com classification</a> ·
+<a href="{QATAR_FP3_REPORT}">Formula1.com FP3 report</a> ·
+<a href="{FIA_QATAR_FP3_CLASSIFICATION}#page=2">FIA Document 28, page 2</a>.</p>"""
     fp2_procedure = f"""<p><strong>After FP2:</strong> FIA Document 22 moved
 the Drivers' Meeting to 22:43 local on Friday; cars used in FP2 were due
 covered and ready for FIA seals by 00:13 Saturday, with Restricted Period
@@ -1104,8 +1140,9 @@ do not label this a confirmed power-unit failure.
 <a href="{QATAR_FP2_REPORT}">Formula1.com FP2 report</a>.</p>"""
     pages["overview"]["body"] += fp1_summary
     pages["overview"]["body"] += fp2_summary
+    pages["overview"]["body"] += fp3_summary
     pages["notes"]["body"] = (
-        fia_decisions_summary + hadjar_summons + fp2_summary + fp1_summary
+        fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
         + fp2_procedure + alonso_fp2 + hamilton_fp2 + pages["notes"]["body"]
     )
     pages["powerunit"]["body"] += scrutineering_report
