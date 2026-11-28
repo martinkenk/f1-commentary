@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T20:55:16.411567+00:00",
-  "run_id": "46188615518",
-  "refresh_key": "20261128T205200Z",
+  "generated_at": "2026-11-28T21:03:33.880583+00:00",
+  "run_id": "46189273587",
+  "refresh_key": "20261128T210000Z",
   "refresh_mode": "results",
   "collection_gp": "qatar",
   "collection": {
@@ -36,12 +36,12 @@
     "session_results": {
       "outcome": "failure",
       "gp": "qatar",
-      "checked_at": "2026-11-28T20:53:22.205707+00:00"
+      "checked_at": "2026-11-28T21:01:31.063858+00:00"
     },
     "standings": {
       "outcome": "success",
       "gp": "qatar",
-      "checked_at": "2026-11-28T20:53:22.205707+00:00"
+      "checked_at": "2026-11-28T21:01:31.063858+00:00"
     }
   },
   "events": {
@@ -470,26 +470,26 @@
       "sessions": {
         "Practice 1": {
           "digest": "cfc1c6690caf6ecc4e788bc0e4d7b543da03bee6178ff997fe89a4f17cf3aa9f",
-          "fetched_at": "2026-11-28T20:53:21+00:00",
+          "fetched_at": "2026-11-28T21:01:30+00:00",
           "retained": false
         },
         "Practice 2": {
           "digest": "f89af34956c9f6fb62506006a06232c7b7dd13e24d9d7a5d1a6c33a7ef2520c3",
-          "fetched_at": "2026-11-28T20:53:21+00:00",
+          "fetched_at": "2026-11-28T21:01:30+00:00",
           "retained": false
         },
         "Practice 3": {
           "digest": "278a499291503b806b8123f457828f6bb9501185e6fdff047efe9d9db22a2071",
-          "fetched_at": "2026-11-28T20:53:21+00:00",
+          "fetched_at": "2026-11-28T21:01:30+00:00",
           "retained": false
         },
         "Qualifying": {
           "digest": "ac0b04b2c265813b416cdcefb735d49b057394f4284c9dccfb5d1603319820c6",
-          "fetched_at": "2026-11-28T20:53:21+00:00",
+          "fetched_at": "2026-11-28T21:01:30+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-11-28T20:53:21+00:00"
+      "results_checked_at": "2026-11-28T21:01:30+00:00"
     },
     "united-arab-emirates": {
       "sessions": {},
