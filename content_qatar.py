@@ -281,6 +281,10 @@ FIA_QATAR_CAMARA_SUMMONS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf"
 )
+FIA_QATAR_CAMARA_DECISION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf"
+)
 FIA_QATAR_HADJAR_DECISION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_car_6_-_unsafe_act.pdf"
@@ -586,16 +590,19 @@ penalty. The per-entry times and decision pages remain together in the
 collapsed FIA reader on the matching table row.
 <a href="{FIA_QATAR_FP3_DELETED_LAP_TIMES}#page=2">Original FIA Document 29, pages 2–3</a>.</p>"""
     fia_decisions_summary += fp3_deleted_laps
-    qualifying_summonses = f"""<p><strong>Qualifying summonses — FIA Documents 31 and 32:</strong>
+    qualifying_summonses = f"""<p><strong>Qualifying stewards' decisions — FIA Documents 31, 32 and 36:</strong>
 Document 31 summons Car 51 / Rafael Câmara for allegedly impeding Car 5 at
 Turn 16 at 21:32; Document 32 summons Car 5 / Gabriel Bortoleto for the
 reciprocal alleged impeding of Car 51 at the same time and corner. Both drivers
 and team representatives were required to report to the Stewards at 22:30
-local. The 19:35 UTC FIA refresh added a separate timing decision, Document 35,
-but no ruling on these summonses; they remain allegations, not findings or
-penalties.
+local. Document 36 subsequently finds that Car 51 unnecessarily impeded Car 5
+in Turn 16 and imposes a three-place grid drop for the next race under Article
+B4.1.1. Formula1.com reports Camara moving from P15 to P18, but the official
+Starting Grid table remains unpublished. The latest FIA listing has no separate
+ruling on Document 32; that reciprocal allegation remains unresolved.
 <a href="{FIA_QATAR_CAMARA_SUMMONS}#page=1">Document 31, page 1</a> ·
-<a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 32, page 1</a>.</p>"""
+<a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 32, page 1</a> ·
+<a href="{FIA_QATAR_CAMARA_DECISION}#page=1">Document 36, page 1</a>.</p>"""
     fia_decisions_summary += qualifying_summonses
     qualifying_deleted_laps = f"""<p><strong>FIA Document 34, Qualifying:</strong>
 the Stewards deleted Alexander Albon's 1:27.224 lap at Turn 4 and Carlos

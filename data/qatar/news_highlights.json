@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-11-28T19:39:30Z",
-  "expires_at": "2026-11-29T15:55:00Z",
+  "reviewed_at": "2026-11-28T20:23:44Z",
+  "expires_at": "2026-11-29T11:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "241339f4e4c880454a2f6ca36717a924e4ca3ea39c671199358f4e159993dd3d",
+  "feed_fingerprint": "11a09709e0310995dbb770bc1d674b28218b93d5f5f3a9f9a3d7d359607b8886",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Russell leads provisional Qatar qualifying classification",
       "date": "2026-11-28",
       "summary": "FIA Document 33's provisional classification matches Formula1.com's 22-driver result. George Russell set 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back.",
-      "why_it_matters": "The FIA starting grid remains unpublished. Treat the classification as provisional rather than a confirmed grid order.",
+      "why_it_matters": "The starting grid remains unpublished. The qualifying classification is provisional; treat it and subsequently reported penalties separately rather than presenting a confirmed grid order.",
       "sources": [
         {
           "label": "Formula1.com Qatar qualifying report",
@@ -22,15 +22,44 @@
         {
           "label": "FIA provisional classification, Document 33 page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_qualifying_classification.pdf#page=2"
+        },
+        {
+          "label": "Official Starting Grid endpoint (table not yet published)",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
+        }
+      ]
+    },
+    {
+      "topic": "Stewards and grid",
+      "title": "FIA gives Camara a three-place grid drop after Qatar qualifying",
+      "date": "2026-11-28",
+      "summary": "Document 36 finds Car 51 unnecessarily impeded Car 5 at Turn 16 and imposes a three-place drop for the next race. Formula1.com reports Camara moving from P15 to P18; the latest FIA index has no separate ruling on Bortoleto's Document 32 summons.",
+      "why_it_matters": "The decision is confirmed, but the official Starting Grid table remains unpublished; do not infer final grid slots from the penalty alone.",
+      "sources": [
+        {
+          "label": "FIA Document 36, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf#page=1"
+        },
+        {
+          "label": "Formula1.com ruling report",
+          "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz"
+        },
+        {
+          "label": "FIA Document 32 summons, page 1 (no later ruling listed)",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
+        },
+        {
+          "label": "Official Starting Grid endpoint (table not yet published)",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
         }
       ]
     },
     {
       "topic": "FIA decisions",
-      "title": "FIA deletes two Qatar qualifying laps; impeding summonses unresolved",
+      "title": "Qatar qualifying lap deletions are separate from Camara's grid penalty",
       "date": "2026-11-28",
-      "summary": "Document 34 deletes Alexander Albon's 1:27.224 lap at Turn 4 and Carlos Sainz's 1:24.913 lap at Turn 16. Document 35 records Gasly and Colapinto above the 1:41.0 Q1 limit but takes no further action.",
-      "why_it_matters": "Document 35 is separate from the reciprocal impeding summonses in Documents 31 and 32. The 19:38 UTC FIA refresh listed no ruling on those allegations and no starting grid.",
+      "summary": "Document 34 deletes Albon's 1:27.224 lap at Turn 4 and Sainz's 1:24.913 lap at Turn 16. Document 35 takes no further action on Gasly and Colapinto's Q1 Safety Car-line times. Document 36 separately penalizes Camara; the reciprocal Document 32 summons still has no separate ruling in the latest FIA listing.",
+      "why_it_matters": "Do not confuse lap-time deletions or Document 35's no-action decision with the Document 36 grid penalty or the unresolved reciprocal summons.",
       "sources": [
         {
           "label": "FIA Document 34, page 2",
@@ -41,33 +70,25 @@
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf#page=2"
         },
         {
-          "label": "FIA Document 31 summons, page 1",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf#page=1"
+          "label": "FIA Document 36, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf#page=1"
         },
         {
           "label": "FIA Document 32 summons, page 1",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
-        },
-        {
-          "label": "FIA Qatar event document index",
-          "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Qatar%20Grand%20Prix"
         }
       ]
     },
     {
       "topic": "Tyres",
-      "title": "Qatar strategy remains bounded by the 27-lap cap; set totals conflict",
+      "title": "Pirelli reviews Qatar tyre wear; set totals still conflict",
       "date": "2026-11-28",
-      "summary": "Pirelli's race-week release confirms the 27-lap limit and minimum two stops. Formula1.com's reports still conflict: 2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7. Post-qualifying public chart discovery found no verified complete remaining-set graphic.",
-      "why_it_matters": "Do not infer remaining sets or driver-specific plans. The checked public feeds contain no chart; absence is not zero or proof of non-publication.",
+      "summary": "The Race reports localized front-left wear indicators at 100% after 15 practice laps and says Pirelli was assessing further precautions or a shorter stint cap. Reviewed FIA/Pirelli sources still show the 27-lap maximum and two-stop minimum. Formula1.com's allocation reports conflict (2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7), and no complete remaining-set chart was found.",
+      "why_it_matters": "The 100% figure is a localized wear-indicator reading, not whole-tyre failure. No revised cap, driver inventory or strategy is inferred without an official update.",
       "sources": [
         {
-          "label": "Formula1.com tyre preview, 25 November",
-          "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-qatar-grand-prix.7JllCRweDY5sW1N9LzdkLm"
-        },
-        {
-          "label": "Formula1.com 27-lap explainer, 25 November",
-          "url": "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe"
+          "label": "The Race report, 27 November (reporting Pirelli's assessment)",
+          "url": "https://www.the-race.com/formula-1/100-wear-in-15-laps-qatar-tyre-issue-has-got-even-worse/"
         },
         {
           "label": "Pirelli Qatar race-week release, 24 November",
@@ -76,6 +97,14 @@
         {
           "label": "FIA Qatar Pirelli Preview V2, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com 27-lap explainer, 25 November",
+          "url": "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe"
+        },
+        {
+          "label": "Formula1.com Qatar tyre allocation preview, 25 November",
+          "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-qatar-grand-prix.7JllCRweDY5sW1N9LzdkLm"
         }
       ]
     }

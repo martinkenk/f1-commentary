@@ -452,7 +452,7 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Qualifying")
-        self.assertEqual(len(briefing["items"]), 3)
+        self.assertEqual(len(briefing["items"]), 4)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
         self.assertIn("1:21.695", session["summary"])
@@ -466,17 +466,24 @@ class GPParityTests(unittest.TestCase):
             "35eDWSp6CLyv0Nmq5zxhXi",
             {s["url"] for s in session["sources"]},
         )
+        stewards = stories["Stewards and grid"]
+        self.assertIn("Document 36", stewards["summary"])
+        self.assertIn("three-place drop", stewards["summary"])
+        self.assertIn("P15 to P18", stewards["summary"])
         decisions = stories["FIA decisions"]
         self.assertIn("Albon's 1:27.224 lap", decisions["summary"])
         self.assertIn("Sainz's 1:24.913 lap", decisions["summary"])
         self.assertIn("Document 35", decisions["summary"])
         self.assertIn("takes no further action", decisions["summary"])
-        self.assertIn("summonses in Documents 31 and 32", decisions["why_it_matters"])
+        self.assertIn("Document 36", decisions["summary"])
         tyres = stories["Tyres"]
+        self.assertIn("100% after 15 practice laps", tyres["summary"])
         self.assertIn("2 C1 / 3 C2 / 8 C3", tyres["summary"])
         self.assertIn("2 / 4 / 7", tyres["summary"])
-        self.assertIn("driver-specific plans", tyres["why_it_matters"])
+        self.assertIn("No revised cap", tyres["why_it_matters"])
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
+                      {s["url"] for s in tyres["sources"]})
+        self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(
             "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
