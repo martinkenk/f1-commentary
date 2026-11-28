@@ -213,11 +213,31 @@ class GPParityTests(unittest.TestCase):
         ctx.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         pages = content_qatar.build_pages(ctx, self.env)
         for slug in ("powerunit", "notes"):
-            body = pages[slug]["body"]
+            body = " ".join(pages[slug]["body"].split())
             self.assertIn(content_qatar.FIA_QATAR_FP1_FP2_SCRUTINEERING, body)
+            self.assertIn(content_qatar.FIA_QATAR_P3_QUALIFYING_SCRUTINEERING, body)
             self.assertIn("found compliant with the 2026 Technical Regulations", body)
             self.assertIn("Car 12 was weighed after", body)
             self.assertIn("no mass or separate finding about that weighing", body)
+            self.assertIn("Documents 25 and 37", body)
+            self.assertIn("pressure measurements or car weights", body)
+        powerunit = " ".join(pages["powerunit"]["body"].split())
+        for team, version in (
+            ("McLaren Mastercard F1 Team", "SR1844"),
+            ("Mercedes-AMG PETRONAS Formula One Team", "SR1844"),
+            ("Oracle Red Bull Racing", "SR1843"),
+            ("Scuderia Ferrari HP", "SR1843"),
+            ("Atlassian Williams Racing", "SR1844"),
+            ("VISA Cash App Racing Bulls Formula One Team", "SR1844"),
+            ("Aston Martin Aramco Formula One Team", "SR1843"),
+            ("TGR Haas F1 Team", "SR1843"),
+            ("Audi Revolut F1 Team", "SR1843"),
+            ("BWT Alpine Formula One Team", "SR1844"),
+            ("Cadillac Formula 1 Team", "SR1843"),
+        ):
+            self.assertIn(team, powerunit)
+            self.assertIn(version, powerunit)
+        self.assertIn("not a PU element change or performance claim", powerunit)
 
     def test_qatar_nomination_and_history_are_source_scoped(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
@@ -263,7 +283,11 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn("Formula1.com / Pirelli", pages["tyres"]["body"])
         self.assertIn(
-            "Document 13 V2 therefore remains the latest FIA prescription, not a post-FP2 reaffirmation",
+            "Document 13 V2 remains the latest numerical FIA prescription",
+            " ".join(pages["tyres"]["body"].split()),
+        )
+        self.assertIn(
+            "Document 37 says the P3 and qualifying starting-pressure checks were compliant",
             " ".join(pages["tyres"]["body"].split()),
         )
         self.assertIn(
@@ -495,6 +519,9 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT, pages["tyres"]["body"])
         self.assertIn("Document 25", pages["tyres"]["body"])
+        self.assertIn("Documents 25 and", pages["tyres"]["body"])
+        self.assertIn("FIA Document 37, page 3", pages["tyres"]["body"])
+        self.assertNotIn("not a post-FP2 reaffirmation", pages["tyres"]["body"])
         self.assertNotIn("through Document 23", pages["tyres"]["body"])
         self.assertIn("Friday tyre-wear review", pages["tyres"]["body"])
         self.assertNotIn(

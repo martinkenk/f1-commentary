@@ -139,6 +139,10 @@ FIA_QATAR_FP1_FP2_SCRUTINEERING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_fp1_and_fp2_scrutineering.pdf"
 )
+FIA_QATAR_P3_QUALIFYING_SCRUTINEERING = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_p3_and_qualifying_scrutineering.pdf"
+)
 QATAR_RACE_WEEK_STORYLINES = (
     "https://www.formula1.com/en/latest/article/"
     "its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-qatar-grand-prix."
@@ -984,10 +988,10 @@ Pirelli's separate 24 November event infographic prints expected stabilized
 pressures as &gt;30.0 psi front and &gt;28.5 psi rear; FIA Document 13 V2 /
 Issue B uses &gt;=30.0 and &gt;=28.5 psi. Preserve the source-specific
 inequalities instead of silently normalizing them. Pirelli marks its figures
-subject to change after FP2. The FIA event index, rechecked after FP2, now
-includes Document 25. Its report says that listed checks, including starting
-pressures, were compliant but gives no revised pressure table; Document 13 V2
-therefore remains the latest FIA prescription, not a post-FP2 reaffirmation.
+subject to change after FP2. The FIA event index now includes Documents 25 and
+37. Document 37 says the P3 and qualifying starting-pressure checks were
+compliant, but publishes neither measured pressures nor a revised pressure
+table; Document 13 V2 remains the latest numerical FIA prescription.
 Pirelli's graphic lists 26.5 seconds average pit-stop time loss, while
 <a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com's 26 November guide</a>
 reports 26.17 seconds. The sources do not state a shared method, so retain
@@ -1001,7 +1005,10 @@ be used as a remaining-set inventory.
 <a href="{QATAR_TYRE_LIMIT_EXPLAINER}">Formula1.com 27-lap explainer, 10:43 UTC</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli's official Qatar tyre briefing, 24 November</a> ·
 <a href="{FIA_QATAR_EVENT_INDEX}">Current FIA Qatar event index</a> ·
-<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=4">FIA Document 25, page 4</a>.</p>
+<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=4">FIA Document 25, page 4</a> ·
+<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=1">FIA Document 37, page 1</a> ·
+<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=3">FIA Document 37, page 3</a> ·
+<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=4">FIA Document 37, page 4</a>.</p>
 <p><strong>Friday tyre-wear review:</strong> The Race reports that localized
 wear indicators on the most-abused front-left tyres reached 100% after 15
 laps of high-fuel running. PlanetF1 reported on 28 November that analysis
@@ -1259,16 +1266,41 @@ Three beginning at 01:13 Saturday. Document 23 sets a 1:41.0 maximum between
 the Safety Car lines for qualifying and race-reconnaissance laps as specified.
 <a href="{FIA_QATAR_DOC22}">FIA Document 22</a> ·
 <a href="{FIA_QATAR_DOC23}">FIA Document 23</a>.</p>"""
-    scrutineering_report = f"""<p><strong>FIA Technical Delegate's Report,
-Document 25 (27 November, 22:42 local):</strong> The report lists checks
-covering both Friday practices, including tyre starting pressures and power-unit,
-fuel-flow, energy-flow and control-system items. It says all listed items were
-found compliant with the 2026 Technical Regulations. Car 12 was weighed after
-FP2, but the report gives no mass or separate finding about that weighing; it
-records no infringement or penalty.
-<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=1">Original report, page 1</a> ·
-<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=3">page 3</a> ·
-<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=4">page 4</a>.</p>"""
+    scrutineering_report = f"""<p><strong>FIA Technical Delegate reports,
+Documents 25 and 37:</strong> Document 25 covers FP1/FP2 checks, including
+tyre starting pressures and power-unit, fuel-flow and control-system items;
+the listed items were found compliant with the 2026 Technical Regulations.
+Car 12 was weighed after FP2, but the report gives no mass or separate finding
+about that weighing. Document 37 covers P3 and qualifying checks, including tyre
+pressures, fuel/energy flow and control systems, and says all listed items
+complied with the 2026 FIA Formula One Technical Regulations. It publishes no
+pressure measurements or car weights and records no non-compliance finding.
+Its FIA Standard ECU system-version table is an inventory, not a PU element
+change or performance claim.
+<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=1">Document 25, page 1</a> ·
+<a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=4">page 4</a> ·
+<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=1">Document 37, page 1</a> ·
+<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=4">page 4</a>.</p>"""
+    ecu_version_table = f"""<h3>FIA Standard ECU system versions</h3>
+<p>Document 37 lists the versions used during qualifying. These identifiers
+describe standard ECU software, not power-unit element counts.</p>
+<div class="table-wrap"><table class="data compact">
+<thead><tr><th>Team</th><th>FIA Standard ECU system version</th></tr></thead>
+<tbody>
+<tr><td>McLaren Mastercard F1 Team</td><td>SR1844</td></tr>
+<tr><td>Mercedes-AMG PETRONAS Formula One Team</td><td>SR1844</td></tr>
+<tr><td>Oracle Red Bull Racing</td><td>SR1843</td></tr>
+<tr><td>Scuderia Ferrari HP</td><td>SR1843</td></tr>
+<tr><td>Atlassian Williams Racing</td><td>SR1844</td></tr>
+<tr><td>VISA Cash App Racing Bulls Formula One Team</td><td>SR1844</td></tr>
+<tr><td>Aston Martin Aramco Formula One Team</td><td>SR1843</td></tr>
+<tr><td>TGR Haas F1 Team</td><td>SR1843</td></tr>
+<tr><td>Audi Revolut F1 Team</td><td>SR1843</td></tr>
+<tr><td>BWT Alpine Formula One Team</td><td>SR1844</td></tr>
+<tr><td>Cadillac Formula 1 Team</td><td>SR1843</td></tr>
+</tbody></table></div>
+<p><a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=4">
+FIA Document 37, page 4</a>.</p>"""
     alonso_fp2 = f"""<p><strong>Fernando Alonso returned for FP2:</strong>
 Formula1.com reports that he missed Thursday media day while recovering from
 a virus, then handed his Aston Martin to Jak Crawford for FP1 before driving
@@ -1288,7 +1320,7 @@ do not label this a confirmed power-unit failure.
         qualifying_summary + fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
         + fp2_procedure + qatar_sc_time_note + alonso_fp2 + hamilton_fp2 + pages["notes"]["body"]
     )
-    pages["powerunit"]["body"] += scrutineering_report
+    pages["powerunit"]["body"] += scrutineering_report + ecu_version_table
     pages["notes"]["body"] = scrutineering_report + pages["notes"]["body"]
     pages["notes"]["body"] = car_display + pages["notes"]["body"]
     pages["notes"]["body"] = upgrade_summary + pages["notes"]["body"]
