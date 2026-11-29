@@ -1,0 +1,38 @@
+{
+  "year": 2026,
+  "gp": "qatar",
+  "race_date": "2026-11-29",
+  "source_sha256": "cbe580c64cf56ba8f1fb58121f041b2ae7bc9fdb53955fb419f6e886bd2aa02c",
+  "reviewed_at": "2026-11-29T12:13:17Z",
+  "review_method": "Visually checked all 22 rows and all six new/used cells on the complete 1600x900 Pirelli Motorsport Lusail RACE SETS graphic reproduced by Coffee Corner Motorsport. Dashes mean zero; counts are ordered soft new/used, medium new/used, hard new/used. Cross-checked the 22 entrant codes against the official Formula1.com Qatar starting grid.",
+  "entrants": 22,
+  "compounds": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "drivers": {
+    "PIA": [0, 3, 2, 0, 1, 0],
+    "NOR": [0, 3, 2, 0, 1, 0],
+    "RUS": [0, 3, 1, 0, 2, 0],
+    "ANT": [0, 3, 1, 0, 2, 0],
+    "VER": [0, 3, 1, 0, 2, 0],
+    "HAD": [0, 3, 1, 0, 2, 0],
+    "LEC": [0, 3, 1, 0, 2, 0],
+    "HAM": [0, 3, 1, 0, 2, 0],
+    "ALB": [1, 3, 1, 0, 2, 0],
+    "SAI": [1, 3, 1, 0, 2, 0],
+    "LIN": [0, 3, 1, 0, 2, 0],
+    "LAW": [0, 3, 1, 0, 2, 0],
+    "STR": [1, 3, 2, 0, 1, 0],
+    "ALO": [1, 3, 2, 0, 1, 0],
+    "CAM": [1, 3, 2, 0, 1, 0],
+    "BEA": [1, 3, 2, 0, 1, 0],
+    "HUL": [1, 3, 2, 0, 1, 0],
+    "BOR": [1, 3, 2, 0, 1, 0],
+    "GAS": [1, 3, 1, 0, 2, 0],
+    "COL": [1, 3, 1, 0, 2, 0],
+    "PER": [1, 3, 1, 0, 2, 0],
+    "BOT": [1, 3, 1, 0, 2, 0]
+  }
+}
