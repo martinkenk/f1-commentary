@@ -83,6 +83,9 @@ class GPParityTests(unittest.TestCase):
         pages = content_las_vegas.build_pages(ctx, self.env)
         for slug in ("teams", "upgrades", "notes"):
             self.assertIn(content_las_vegas.MCLAREN_VEGAS_URL, pages[slug]["body"])
+        for slug in ("rookies", "teams", "notes"):
+            self.assertIn(content_las_vegas.HAAS_LINEUP_URL, pages[slug]["body"])
+            self.assertIn("Rafael Camara", pages[slug]["body"])
         self.assertNotIn(
             "Team-by-team weekend storylines: awaiting", pages["teams"]["body"]
         )
@@ -414,7 +417,7 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("post-session laps to return to the pits and practice-start laps", tyre_text)
         self.assertIn("earliest safe opportunity after it reopens", tyre_text)
         self.assertIn("Virtual Safety Car", pages["tyres"]["body"].replace("\n", " "))
-        self.assertIn("Document 14 V2, page 7", pages["tyres"]["body"])
+        self.assertIn("Document 14 V3, page 7", pages["tyres"]["body"])
         self.assertIn(content_qatar.QATAR_TYRE_ALLOCATION, pages["tyres"]["body"])
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT, pages["tyres"]["body"])
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER, pages["notes"]["body"])
@@ -1037,6 +1040,7 @@ class GPParityTests(unittest.TestCase):
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
         pages = content_qatar.build_pages(ctx, self.env)
         circuit = pages["circuit"]["body"]
+        circuit_text = " ".join(circuit.split())
         self.assertIn('4</div><div class="stat-lbl">Straight Mode zones', circuit)
         self.assertIn('1</div><div class="stat-lbl">Overtake activation zones', circuit)
         self.assertIn(content_qatar.QATAR_TRACK_MAP, circuit)
@@ -1044,7 +1048,10 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("A3", circuit)
         self.assertIn("N/A (low grip)", " ".join(circuit.split()))
         self.assertIn("40 m after Turn 16", circuit)
-        self.assertIn("Document 14 V2", circuit)
+        self.assertIn("Document 14 V3", circuit)
+        self.assertIn("Trackside Light Panel 16 was moved to before Turn 14", circuit)
+        self.assertIn("V2-specific permission", circuit_text)
+        self.assertIn("B5.14.2g and B5.10.9b", circuit_text)
         self.assertIn(content_qatar.FIA_QATAR_RACE_DIRECTOR_NOTES, circuit)
         self.assertIn("5,020 m / L24", circuit)
         self.assertIn("5,078 m / L25/SC1", circuit)
@@ -1089,6 +1096,7 @@ class GPParityTests(unittest.TestCase):
             self.assertEqual(review["fia_sha256"].get(source), media_hashes[source])
         self.assertIn("Pirelli Preview V2", review["basis"])
         self.assertIn("Document 14 V2", review["basis"])
+        self.assertIn("competition notes V3", review["basis"])
         for slug in ("tyres", "notes"):
             body = " ".join(pages[slug]["body"].split())
             self.assertIn("two stints on C1 Hard and one on C2 Medium", body)

@@ -264,7 +264,7 @@ FIA_QATAR_F1_CIRCUIT_MAP_IMAGE = (
 )
 FIA_QATAR_RACE_DIRECTOR_NOTES = (
     "https://www.fia.com/system/files/decision-document/"
-    "2026_qatar_grand_prix_-_race_directors_competition_notes_v2.pdf"
+    "2026_qatar_grand_prix_-_race_directors_competition_notes_v3.pdf"
 )
 FIA_QATAR_SUPPORT_CIRCUIT_MAP = (
     "https://www.fia.com/system/files/decision-document/"
@@ -465,16 +465,25 @@ The separately discovered Lusail Event Document 5 is a Formula 2 map
 the 2026 F1 system.
 <a href="{FIA_QATAR_F1_CIRCUIT_MAP}#page=2">FIA F1 map</a> ·
 <a href="{FIA_QATAR_SUPPORT_CIRCUIT_MAP}#page=2">separate FIA support-series map</a>.</div>"""
-    qatar_race_director_note = f"""<div class="callout accent"><strong>FIA Race Director's notes, Documents 14 V2 and 23:</strong>
+    qatar_race_director_note = f"""<div class="callout accent"><strong>FIA Race Director's notes, Documents 14 V3 and 23:</strong>
 following FP2, Document 23 set a 1:41.0 maximum between the Safety Car Lines
 on laps during or after qualifying and on race-reconnaissance laps when pit
 exit is open. During the race,
 teams receive a lapping pre-warning at 3.0 s; blue panels are shown at 1.2 s,
 and the lapped driver must yield at the first opportunity. At Turn 16, a
 track-limits infringement invalidates that lap and the immediately following
-lap. <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=2">Document 14 V2, page 2</a> ·
-<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=6">track limits, page 6</a> ·
+lap. <a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=2">Document 14 V3, page 2</a> ·
+<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=4">track limits, page 4</a> ·
 <a href="{FIA_QATAR_DOC23}">Document 23</a>.</div>"""
+    qatar_v3_revision = f"""<div class="callout accent"><strong>Race Director's Notes V3 update, issued 29 November:</strong>
+Trackside Light Panel 16 was moved to before Turn 14. V3 removes the V2-specific
+permission for team personnel to enter Parc Fermé to fit cooling fans; do not
+carry that provision forward. The 27-lap tyre-set cap is unchanged, while V3
+updates the regulatory references for suspension and rolling-start lap counting
+to Articles B5.14.2g and B5.10.9b.
+<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=3">removed V2 Parc Fermé provision, page 3</a> ·
+<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=5">panel location, page 5</a> ·
+<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=6">lap-counting clauses, page 6</a>.</div>"""
     qatar_sc_time_note = f"""<div class="callout"><strong>Qatar qualifying Safety Car-line timing:</strong>
 Document 23 set a 1:41.0 maximum between the Safety Car lines. Document 35
 records Pierre Gasly and Franco Colapinto above that interval on Q1 Lap 4 at
@@ -485,6 +494,7 @@ further action. This is not a penalty or a finding of unnecessary slow driving.
 <a href="{FIA_QATAR_DOC35}#page=2">FIA Document 35, page 2</a>.</div>"""
     pages["circuit"]["body"] += circuit
     pages["circuit"]["body"] += qatar_race_director_note
+    pages["circuit"]["body"] += qatar_v3_revision
     powerunit = f"""<h2 class="sec">Qatar FIA power-and-energy map</h2>
 <p>The FIA sheet identifies a <strong>5.419 km</strong> lap, standard format
 and 27–29 November. Under Article C5.2.10, maximum recharge per lap is
@@ -1022,7 +1032,7 @@ end-of-session signal; reconnaissance and formation laps before the start and
 laps after the end signal do not count. In every other session, any lap started
 counts, including post-session laps to return to the pits and practice-start
 laps. A lap started but not completed counts in full, and a mixed set takes the
-mileage of its highest-mileage tyre. Document 14 V2 repeats this rule and
+mileage of its highest-mileage tyre. Document 14 V3 repeats this rule and
 clarifies that a set exceeding its limit because pit entry was closed must
 be changed at the earliest safe opportunity after it reopens; when both
 cars of a team exceed the limit this way, at least one must pit at that
@@ -1030,7 +1040,7 @@ opportunity. The second car may pass pit entry once before entering.
 Formula1.com's 25 November explainer describes the earlier rule.
 <a href="{QATAR_TYRE_LIMIT_EXPLAINER}">Formula1.com, 25 November explainer</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
-<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V2, page 7</a>.</p>
+<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V3, page 7</a>.</p>
 <p>The FIA's official Qatar competition notes (Document 13 V2 / Issue B,
 page 2) give the latest pressure and compound prescriptions. Minimum starting
 and expected stabilized pressures are in psi:</p>
@@ -1131,7 +1141,7 @@ after pit entry reopens. These constraints do not identify which sets a driver
 has left or prescribe lap windows.
 <a href="{QATAR_TYRE_LIMIT_EXPLAINER}">Formula1.com counting-rule explainer</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
-<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V2, page 7</a> ·
+<a href="{FIA_QATAR_RACE_DIRECTOR_NOTES}#page=7">FIA Document 14 V3, page 7</a> ·
 <a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a>.</p>"""
     post_qualifying_strategy = f"""    <p><strong>Set-count caution:</strong>
 Formula1.com's pre-weekend allocation reports conflict; neither is a
@@ -1213,7 +1223,7 @@ That is a separate safety measure, not another named puncture.
         "bi-record-circle",
     )
     pages["notes"]["body"] = (
-        qatar_fia_map_note + qatar_race_director_note + bearman_story
+        qatar_fia_map_note + qatar_race_director_note + qatar_v3_revision + bearman_story
         + qatar_fp1 + nomination + strategy + ferrari_story
         + pages["notes"]["body"]
     )

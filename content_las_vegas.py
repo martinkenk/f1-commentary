@@ -32,6 +32,11 @@ PEREZ_PENALTY = FIA_ROOT + "infringement_-_car_11_-_causing_a_collision_with_car
 FP1_REPORT = ("https://www.formula1.com/en/latest/article/"
               "fp1-wet-conditions-limit-running-in-first-practice-at-las-vegas-grand-prix."
               "7H085JgIW1k8jM3ysejVqJ")
+HAAS_LINEUP_URL = (
+    "https://www.formula1.com/en/latest/article/"
+    "haas-confirm-camara-to-race-for-the-team-in-las-vegas-as-hirakawa-returns-"
+    "for-fp1-appearance.2as7TuSF4UHgXczZlu4245"
+)
 RACE_RESULT = "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result"
 RACE_REPORT = (
     "https://www.formula1.com/en/latest/article/"
@@ -255,8 +260,20 @@ round. <a href="{RACE_RESULT}">Official race classification</a>.</p>""",
 Oliver Bearman at Haas, and Jak Crawford took Fernando Alonso's Aston Martin.
 These are practice substitutions, not changes to the race line-up. Rain limited
 the hour to installation running with no official timed laps.
-<a href="{FP1_REPORT}">Official completed-session report</a>.</p>""",
+<a href="{FP1_REPORT}">Official completed-session report</a>.</p>
+<p>Separately, Haas confirmed Rafael Camara as a race entrant alongside Bearman;
+Hirakawa replaced Bearman for FP1 only.
+<a href="{HAAS_LINEUP_URL}">Formula1.com, 16 November</a>.</p>""",
         "bi-person-badge", "accent")
+    haas_lineup = card(
+        "Haas race line-up and FP1 substitution",
+        f"""<p>Rafael Camara was confirmed to race alongside Ollie Bearman at Las
+Vegas; Ryo Hirakawa replaced Bearman for FP1 only. The practice substitution
+does not describe the race line-up.
+<a href="{HAAS_LINEUP_URL}">Formula1.com, 16 November</a>.</p>""",
+        "bi-people",
+        "accent",
+    )
     update = card(
         "McLaren's Las Vegas package is now documented",
         f"""<p>The FIA car-presentation filing lists two McLaren floor-furniture
@@ -301,7 +318,7 @@ Mercedes' title</a>.</p>""",
     )
     pages["teams"]["body"] = pages["teams"]["body"].replace(
         pending,
-        update + red_bull_update,
+        haas_lineup + update + red_bull_update,
     )
     pages["upgrades"]["body"] = render_submissions(
         UPGRADE_SUBMISSIONS, source_url=FIA_UPGRADES,
@@ -381,7 +398,9 @@ front/rear: slick −3°/−1.75°, intermediate and wet −3.25°/−2.25°.
 Maximum tyre heating: slick/intermediate 70°C, wet 60°C, at most two hours.
 These are prescriptions, not the driver-by-driver remaining race-set inventory.</p>
 {_figure("fia-las-vegas-d7c138a1cb75-e5af5f2c22303676", FIA_PIRELLI, 2, "Pirelli prescriptions V3, document version 5 Issue C")}"""
-    pages["notes"]["body"] = championships + update + pages["notes"]["body"]
+    pages["notes"]["body"] = (
+        championships + haas_lineup + update + pages["notes"]["body"]
+    )
     pages["notes"]["body"] += f"""
 <p><strong>Race control:</strong> keep below 2:00.0 between the Safety Car
 lines during and after qualifying and on race-reconnaissance laps with the pit
