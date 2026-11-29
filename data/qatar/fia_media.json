@@ -1,7 +1,23 @@
 {
-  "checked_at": "2026-11-29T17:14:39+00:00",
-  "discovery_retrieved_at": "2026-11-29T17:14:36.307323+00:00",
+  "checked_at": "2026-11-29T17:29:28+00:00",
+  "discovery_retrieved_at": "2026-11-29T17:29:05.664309+00:00",
   "documents": [
+    {
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf",
+      "filename": "2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf",
+      "categories": [
+        "stewards"
+      ],
+      "sha256": "4165542c5f40e1a43175b7b4cb042f0c5fc122a4df11a85cce74250e9c134903",
+      "fetched_at": "2026-11-29T17:29:28+00:00",
+      "pages": [
+        {
+          "page": 1,
+          "asset": "fia-qatar-06bf1ba7c13e-4165542c5f40e1a4-p1.png"
+        }
+      ],
+      "revision": 0
+    },
     {
       "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
       "filename": "2026_qatar_grand_prix_-_final_starting_grid.pdf",
@@ -193,7 +209,7 @@
         "penalties"
       ],
       "sha256": "8b581056c7baea6825da036a482c9128a194407e08b6b6012a4f2382eac01605",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 1,
@@ -209,7 +225,7 @@
         "penalties"
       ],
       "sha256": "fd550887cdac8d97d3c4e4f7b9448be23f8d0610b925f98e65cb1dfaeb960f05",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -225,7 +241,7 @@
         "penalties"
       ],
       "sha256": "dfd03c8360cfa98ab9324d0f61f1df5911fec26611b49baa8c9477f32957fd59",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -257,7 +273,7 @@
         "stewards"
       ],
       "sha256": "500f489f24cb86b6a74c5060b18d9220cf49a97e9f07505e1a687fecbf2f7e3b",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:28+00:00",
       "pages": [
         {
           "page": 1,
@@ -273,7 +289,7 @@
         "stewards"
       ],
       "sha256": "889d1baf8dc1cb62a8b2e2946d9c03a936acfdcd2e1679fcd013b283481b1f89",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:28+00:00",
       "pages": [
         {
           "page": 1,
@@ -305,7 +321,7 @@
         "penalties"
       ],
       "sha256": "b08e48eaf87ea2c3462b292bb593da771a5f6781747ebb5c99b51d021238d3f1",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -409,7 +425,7 @@
         "penalties"
       ],
       "sha256": "c6c40c82f989aad450b354ca47ce2be70c8ddc81d01e1a13528981c6dcd93643",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -477,7 +493,7 @@
         "penalties"
       ],
       "sha256": "2d3ab0aa2937c39515bec2ee9316bc3e8a6a3fa68406731559e1ef7bc1e415fc",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 1,
@@ -493,7 +509,7 @@
         "penalties"
       ],
       "sha256": "849fce9d260eb1ec551cf3bd996d33f3bd87a0ee57491129b28a88f972258fa6",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 1,
@@ -513,7 +529,7 @@
         "penalties"
       ],
       "sha256": "a7baad946483f0a9322082b5121e9694bbe9c5b3fb33d3dc72078e4494cf5781",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 1,
@@ -533,7 +549,7 @@
         "penalties"
       ],
       "sha256": "8a692e830863a4b1720198a6fe429d4f57901dd35ca73ceb26c3047653113812",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -569,7 +585,7 @@
         "stewards"
       ],
       "sha256": "005b36150dfe495ca44d1d6ab48b086849dd1d7a6002d738a92bdf7f943fd47e",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:28+00:00",
       "pages": [
         {
           "page": 1,
@@ -825,7 +841,7 @@
         "stewards"
       ],
       "sha256": "3d800b74e6cd774d76dbea8be782742d0cf2f90e0a7151a0095b351dd0e4f8b9",
-      "fetched_at": "2026-11-29T17:14:39+00:00",
+      "fetched_at": "2026-11-29T17:29:28+00:00",
       "pages": [
         {
           "page": 1,

@@ -1579,7 +1579,7 @@ def auto_reliability(ctx):
 
 
 # --------------------------------------------------------------------------
-# Penalties & Stewards — FIA decision-document tracker
+# Penalties & Stewards — FIA source-document tracker
 # --------------------------------------------------------------------------
 _PEN_KIND = {
     "penalty": ("pen-bad", "Penalty"),
@@ -1596,8 +1596,10 @@ def _penalty_reader(decision, media, index):
     label = html.escape(decision.get("doc", ""))
     url = decision.get("source_url", "")
     if not _official_fia_url(url):
-        return label, ('<p class="src">Decision screenshots unavailable: no verified '
-                       'original PDF citation is saved for this ruling.</p>')
+        return label, (
+            '<p class="src">FIA source-document screenshots unavailable: no verified '
+            'original PDF citation is saved for this ruling.</p>'
+        )
     source = html.escape(url, quote=True)
     original = f'<a href="{source}" target="_blank" rel="noopener">Original FIA PDF</a>'
     document = next((d for d in media.get("documents", []) if d.get("url") == url), {})
@@ -1630,10 +1632,10 @@ def _penalty_reader(decision, media, index):
             f'Original FIA PDF, page {number}</a></figcaption></figure>')
     if not figures:
         return (f'<a href="{source}" target="_blank" rel="noopener">{label}</a>',
-                f'<p class="src">Decision screenshots unavailable. {original}.</p>')
+                f'<p class="src">FIA source-document screenshots unavailable. {original}.</p>')
     target = f"penalty-document-{index}"
     reader = (f'<a href="#{target}" data-document-reader '
-              f'data-reader-title="{label} — FIA decision">{label}</a>')
+              f'data-reader-title="{label} — FIA source document">{label}</a>')
     status = ""
     if any(error.get("url") == url for error in media.get("errors", [])):
         status += (" Latest screenshot refresh failed; these are the last successful "
@@ -1645,7 +1647,7 @@ def _penalty_reader(decision, media, index):
     fetched = html.escape(document.get("fetched_at", ""))
     return reader, (
         f'<details class="penalty-document" id="{target}">'
-        f'<summary>View FIA decision — {len(figures)} '
+        f'<summary>View FIA source document — {len(figures)} '
         f'{"page" if len(figures) == 1 else "pages"}</summary>'
         f'<p class="src">{original}. Retrieved {fetched} (not the issue date).{status}</p>'
         f'<p>{reader.replace(label + "</a>", "Open document reader</a>")}</p>'

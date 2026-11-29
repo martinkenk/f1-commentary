@@ -547,11 +547,18 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("three-place drop", stewards["summary"])
         self.assertIn("P15 to P18", stewards["summary"])
         decisions = stories["FIA decisions"]
+        self.assertIn("FIA Document 45", decisions["summary"])
+        self.assertIn("Lance Stroll", decisions["summary"])
+        self.assertIn("not a finding or penalty", decisions["summary"])
         self.assertIn("Albon's 1:27.224 lap", decisions["summary"])
         self.assertIn("Sainz's 1:24.913 lap", decisions["summary"])
         self.assertIn("Document 35", decisions["summary"])
         self.assertIn("takes no further action", decisions["summary"])
         self.assertIn("Document 36", decisions["summary"])
+        self.assertIn(
+            content_qatar.FIA_QATAR_STROLL_SUMMONS,
+            {source["url"].split("#", 1)[0] for source in decisions["sources"]},
+        )
         tyres = stories["Tyres"]
         self.assertIn("100% after 15 practice laps", tyres["summary"])
         self.assertIn("asked Pirelli to lower the 27-lap cap", tyres["summary"])

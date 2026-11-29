@@ -318,6 +318,10 @@ FIA_QATAR_HADJAR_SUMMONS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_summons_-_car_6_-_alleged_unsafe_act.pdf"
 )
+FIA_QATAR_STROLL_SUMMONS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf"
+)
 FIA_QATAR_FP1_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
@@ -708,6 +712,26 @@ Documents 31, 32 and 36.
         body=render_penalties(
             ctx,
             decisions=[
+                dict(
+                    doc="Qatar Doc 45",
+                    source_event="qatar",
+                    no="18",
+                    driver="Lance Stroll",
+                    team="Aston Martin Aramco F1 Team",
+                    session="Qatar Grand Prix — Race",
+                    fact=(
+                        "The summons alleges a breach of Article 12.2.1.h after "
+                        "team personnel and equipment were in an unsafe situation "
+                        "in the pit lane at 19:16 local."
+                    ),
+                    outcome=(
+                        "The driver and team representative were required to report "
+                        "to the Stewards at 21:15 local. The summons is not a finding "
+                        "or penalty; a separate decision remains pending."
+                    ),
+                    kind="note",
+                    source_url=FIA_QATAR_STROLL_SUMMONS,
+                ),
                 dict(
                     doc="Qatar Doc 15",
                     source_event="qatar",
@@ -1372,6 +1396,12 @@ the Red Bull team representative after an alleged unsafe situation involving
 team personnel in the pit lane at 16:45 local during Practice 1. The report time
 was 18:15 local. This is an allegation, not a finding or driver penalty.
 <a href="{FIA_QATAR_HADJAR_SUMMONS}">Original summons</a>.</p>"""
+    stroll_summons = f"""<p><strong>FIA Document 45, Race:</strong> the
+Stewards summoned Lance Stroll and the Aston Martin team representative after
+an alleged unsafe situation involving team personnel and equipment in the pit
+lane at 19:16 local. They were required to report at 21:15 local. This is an
+allegation, not a finding or penalty.
+<a href="{FIA_QATAR_STROLL_SUMMONS}#page=1">Original summons, page 1</a>.</p>"""
     fp1_summary = f"""<p><strong>Practice 1:</strong> Kimi Antonelli set the
 fastest time at 1:23.217, 0.507 seconds ahead of George Russell; Isack Hadjar
 was third, 0.661 seconds back. The official FIA classification matches the
@@ -1483,8 +1513,10 @@ also been visually reviewed and transcribed against its image hash.
 <a href="{QATAR_RACE_STRATEGY_IMAGE}">Pirelli strategy graphic</a>.</p>"""
     pages["overview"]["body"] = strategy_briefing + pages["overview"]["body"]
     pages["notes"]["body"] = (
-        strategy_briefing + qualifying_summary + fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
-        + fp2_procedure + qatar_sc_time_note + alonso_fp2 + hamilton_fp2 + pages["notes"]["body"]
+        strategy_briefing + qualifying_summary + fia_decisions_summary
+        + hadjar_summons + stroll_summons + fp3_summary + fp2_summary + fp1_summary
+        + fp2_procedure + qatar_sc_time_note + alonso_fp2 + hamilton_fp2
+        + pages["notes"]["body"]
     )
     pages["powerunit"]["body"] += scrutineering_report + ecu_version_table
     pages["notes"]["body"] = scrutineering_report + pages["notes"]["body"]

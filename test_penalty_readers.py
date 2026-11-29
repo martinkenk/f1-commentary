@@ -124,6 +124,9 @@ class PenaltyReaderTests(unittest.TestCase):
         self.assertEqual(body.count("<figure"), 2)
         self.assertIn(URL + "#page=2", body)
         self.assertIn("data-document-reader", body)
+        self.assertIn("data-reader-title=\"Doc 19 — FIA source document\"", body)
+        self.assertIn("View FIA source document — 2 pages", body)
+        self.assertNotIn("View FIA decision", body)
         self.assertIn("loading=\"lazy\"", body)
         self.assertIn("Valtteri Bottas", body)
         self.assertEqual(body.count("<tr>"), 2)  # header + one sortable decision

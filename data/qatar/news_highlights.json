@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-11-29T17:06:25Z",
+  "reviewed_at": "2026-11-29T17:30:38Z",
   "expires_at": "2026-11-29T18:10:00Z",
   "through_session": "Qualifying",
   "feed_fingerprint": "d3d2e6f15e3417884bb6db24fe26af7ccb470486a8593dd5789f7203ff054a2b",
@@ -77,6 +77,10 @@
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
         },
         {
+          "label": "FIA Document 32 Camara summons, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf#page=1"
+        },
+        {
           "label": "Formula1.com official Starting Grid",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
         },
@@ -88,11 +92,15 @@
     },
     {
       "topic": "FIA decisions",
-      "title": "Qatar qualifying lap deletions are separate from Camara's grid penalty",
-      "date": "2026-11-28",
-      "summary": "Document 34 deletes Albon's 1:27.224 lap at Turn 4 and Sainz's 1:24.913 lap at Turn 16. Document 35 takes no further action on Gasly and Colapinto's Q1 Safety Car-line times. Document 36 separately penalizes Camara for impeding Bortoleto, the incident covered by the summonses in Documents 31 and 32.",
-      "why_it_matters": "Do not confuse lap-time deletions or Document 35's no-action decision with Camara's Document 36 grid penalty.",
+      "title": "Stroll summoned as Qatar's qualifying rulings remain distinct",
+      "date": "2026-11-29",
+      "summary": "FIA Document 45, issued at 20:05 local on 29 November, summons Lance Stroll and the Aston Martin team representative to report at 21:15 after an alleged unsafe situation involving team personnel and equipment in the pit lane at 19:16. This is a summons, not a finding or penalty. The earlier qualifying rulings remain separate: Document 34 deletes Albon's 1:27.224 lap at Turn 4 and Sainz's 1:24.913 lap at Turn 16; Document 35 takes no further action on Gasly and Colapinto's Q1 Safety Car-line times; and Document 36 separately penalizes Camara for impeding Bortoleto, the incident covered by the summonses in Documents 31 and 32.",
+      "why_it_matters": "Treat Stroll's race summons as an unresolved allegation, not a finding or penalty. Do not confuse it with qualifying lap-time deletions, Document 35's no-action decision, or Camara's separate Document 36 grid penalty.",
       "sources": [
+        {
+          "label": "FIA Document 45, summons, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf#page=1"
+        },
         {
           "label": "FIA Document 34, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf#page=2"
@@ -108,6 +116,10 @@
         {
           "label": "FIA Document 31 Bortoleto summons, page 1",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
+        },
+        {
+          "label": "FIA Qatar Grand Prix event documents",
+          "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Qatar%20Grand%20Prix"
         }
       ]
     },
