@@ -1,15 +1,36 @@
 {
-  "reviewed_at": "2026-11-29T17:30:38Z",
-  "expires_at": "2026-11-29T18:10:00Z",
+  "reviewed_at": "2026-11-29T17:46:49Z",
+  "expires_at": "2026-11-29T18:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "d3d2e6f15e3417884bb6db24fe26af7ccb470486a8593dd5789f7203ff054a2b",
+  "feed_fingerprint": "d1cf69caaa1f627662a9e3d3322adcfc5c01162a0427e56a40d7c6d5fb263179",
   "items": [
     {
       "topic": "Session outcome",
-      "title": "Russell takes Qatar pole as the official grid is published",
+      "title": "Antonelli wins Qatar as the official classification remains pending",
+      "date": "2026-11-29",
+      "summary": "Formula1.com’s race article, published at 17:38 UTC, reports Kimi Antonelli’s 10th win of the season, 31.4 seconds ahead of George Russell, with Oscar Piastri third. The official Race Result table still showed ‘No results available’ when checked at 17:42 UTC; the article itself marks results as ‘More to follow’. Do not treat this report as the final classification or update championship points from it.",
+      "why_it_matters": "The race report is current, but the official classification and post-race rulings are not yet published in the results table. Keep the Results page pending and refresh points only after the official table appears.",
+      "sources": [
+        {
+          "label": "Formula1.com Qatar race report, published 29 November at 17:38 UTC",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+        },
+        {
+          "label": "Formula1.com official Qatar Race Result table, checked at 17:42 UTC",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "Formula1.com 2026 Drivers’ standings, still unchanged before Qatar classification",
+          "url": "https://www.formula1.com/en/results/2026/drivers"
+        }
+      ]
+    },
+    {
+      "topic": "Qualifying and grid",
+      "title": "Russell took pole; Qatar’s final grid was confirmed before the race",
       "date": "2026-11-28",
-      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. FIA Document 44’s newly published Final Starting Grid confirms the same penalty-adjusted order and its footnotes identify both sanctions; it supersedes Document 39 as the final FIA grid. Antonelli had asked Mercedes to send him out later for his final Q3 run. In a post-qualifying interview, Toto Wolff said the team instead sent him first for safety, acknowledged the call ran counter to Antonelli’s request, and said Russell merited pole. Antonelli also identified Sector 2 as where he lost time; The Race’s qualifying analysis describes that weakness as repeated, separate from the run-order complaint.",
-      "why_it_matters": "The official Starting Grid confirms all 22 positions. Wolff says Mercedes chose the run order despite Antonelli’s request and backs Russell’s pole; the official Race Result had no classification available when checked.",
+      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. FIA Document 44’s newly published Final Starting Grid confirms the same penalty-adjusted order and its footnotes identify both sanctions; it supersedes Document 39 as the final FIA grid. Antonelli had asked Mercedes to send him out later for his final Q3 run. In a post-qualifying interview, Toto Wolff said the team instead sent him first for safety, acknowledged the call ran counter to Antonelli’s request, and said Russell merited pole. Antonelli also identified Sector 2 as where he lost time; The Race’s qualifying analysis describes that weakness as repeated, separate from the run-order complaint. Pre-race team-pace context: Norris and Piastri qualified third and fourth; Norris said Mercedes were four to five tenths quicker and doubted a fight for victory. Verstappen qualified sixth and said Red Bull had not solved its balance and pace issues. Leclerc was seventh and Hamilton ninth; Leclerc linked Ferrari's deficit partly to Lusail's smooth surface and told The Race it is a weakness to address before 2027. Formula1.com's public opening section of its F1 Unlocked race preview described Mercedes as a step ahead after Antonelli topped practice; its locked remaining sections were not assessed. These are assessments, not a Sunday result.",
+      "why_it_matters": "The Final Starting Grid fixes all 22 starting positions; it is not the finishing classification. Keep the qualifying run-order account and pre-race pace assessments distinct from post-race reports.",
       "sources": [
         {
           "label": "Formula1.com qualifying report, 28 November",
@@ -54,6 +75,26 @@
         {
           "label": "Formula1.com: Wolff on Antonelli's run-order complaint and Russell's pole, 28 November",
           "url": "https://www.formula1.com/en/latest/article/wolff-explains-why-antonelli-was-unhappy-after-qatar-gp-qualifying-as-russell-pole-merited.uq7afmkJsE6mxw2uAiY20"
+        },
+        {
+          "label": "Formula1.com on Norris and Piastri after qualifying",
+          "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV"
+        },
+        {
+          "label": "Formula1.com on Verstappen's qualifying reaction",
+          "url": "https://www.formula1.com/en/latest/article/were-not-quick-enough-verstappen-laments-red-bulls-lack-of-pace-in-qatar-gp-qualifying.4MXc5z8aK8D4Mn5MG1a2ix"
+        },
+        {
+          "label": "Formula1.com on Leclerc's qualifying reaction",
+          "url": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB"
+        },
+        {
+          "label": "The Race on Ferrari's smooth-surface weakness and 2027",
+          "url": "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/"
+        },
+        {
+          "label": "Formula1.com Qatar watch preview, public opening only; F1 Unlocked remainder not accessed, 28 November",
+          "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE"
         }
       ]
     },
@@ -125,10 +166,10 @@
     },
     {
       "topic": "Tyres",
-      "title": "Pirelli's Qatar graphic sets out three two-stop race strategies",
+      "title": "Pirelli’s pre-race Qatar graphic mapped possible tyre strategies",
       "date": "2026-11-29",
-      "summary": "The Race reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. Several teams asked Pirelli to lower the 27-lap cap, but after laboratory analysis Pirelli said no data justified a change. Its 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium, without order or lap windows. The complete Pirelli graphic reproduced by Coffee Corner Motorsport shows three possible routes: C2–C1–C1 with stops L15–21/L34–40; C2–C1–C2 with L16–22/L36–42; and C3–C1–C2 with L10–16/L30–36. The article calls the first route fastest and separately describes an L3 Safety Car scenario; L3 is not printed as a graphic stop window. The separate race-sets chart shows all 22 drivers in its new/used C1, C2 and C3 categories; its image-bound counts were visually reviewed and checked against the official grid. Formula1.com’s strategy guide remains access-restricted beyond its public opening; no protected access was attempted.",
-      "why_it_matters": "The 57-lap distance and 27-lap maximum require at least two stops. Pirelli's stated pressure prescription and 27-lap maximum remain unchanged. The graphic offers alternative compound routes rather than team-specific predictions. Keep the Pirelli report, the graphic’s printed windows, and the article’s Safety Car scenario distinct. The 22-driver race-set counts are verified against the unchanged chart image hash; pre-weekend Formula1.com allocation reports are not a substitute.",
+      "summary": "Pre-race context: The Race reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. Several teams asked Pirelli to lower the 27-lap cap, but after laboratory analysis Pirelli said no data justified a change. Its 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium, without order or lap windows. The complete Pirelli graphic reproduced by Coffee Corner Motorsport shows three possible routes: C2–C1–C1 with stops L15–21/L34–40; C2–C1–C2 with L16–22/L36–42; and C3–C1–C2 with L10–16/L30–36. The article calls the first route fastest and separately describes an L3 Safety Car scenario; L3 is not printed as a graphic stop window. The separate race-sets chart shows all 22 drivers in its new/used C1, C2 and C3 categories; its image-bound counts were visually reviewed and checked against the official grid. Formula1.com’s strategy guide remains access-restricted beyond its public opening; no protected access was attempted. These routes are projections, not observed race stints; no post-race Pirelli strategy report had surfaced in the checked official releases by 17:45 UTC.",
+      "why_it_matters": "The 57-lap distance and 27-lap maximum require at least two stops in the pre-race model, but the printed routes are not observed stints. The 22-driver race-set counts are verified against the unchanged chart image hash. Keep the pre-race strategy graphic and race-set inventory distinct from the completed race’s actual stints.",
       "sources": [
         {
           "label": "The Race report on localized wear and teams’ request, 27 November",
@@ -173,39 +214,6 @@
         {
           "label": "Formula1.com strategy guide public opening; remaining article restricted",
           "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT"
-        }
-      ]
-    },
-    {
-      "topic": "Team pace",
-      "title": "McLaren, Red Bull and Ferrari leave qualifying with different questions",
-      "date": "2026-11-28",
-      "summary": "Norris and Piastri qualified third and fourth; Norris said Mercedes were four to five tenths quicker and doubted a fight for victory. Verstappen qualified sixth and said Red Bull had not solved its balance and pace issues. Leclerc was seventh and Hamilton ninth; Leclerc linked Ferrari's deficit partly to Lusail's smooth surface and told The Race it is a weakness to address before 2027. Formula1.com's public opening section of its F1 Unlocked race preview described Mercedes as a step ahead after Antonelli topped practice; its locked remaining sections were not assessed. These are assessments, not a Sunday result.",
-      "why_it_matters": "The three chasing teams describe different qualifying problems. The public watch-preview section also flags Mercedes' pace, but the article's locked analysis is not used. Keep these assessments separate from verified tyre allocations and the still-unknown race outcome.",
-      "sources": [
-        {
-          "label": "Formula1.com official Qatar qualifying results",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying"
-        },
-        {
-          "label": "Formula1.com on Norris and Piastri after qualifying",
-          "url": "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV"
-        },
-        {
-          "label": "Formula1.com on Verstappen's qualifying reaction",
-          "url": "https://www.formula1.com/en/latest/article/were-not-quick-enough-verstappen-laments-red-bulls-lack-of-pace-in-qatar-gp-qualifying.4MXc5z8aK8D4Mn5MG1a2ix"
-        },
-        {
-          "label": "Formula1.com on Leclerc's qualifying reaction",
-          "url": "https://www.formula1.com/en/latest/article/there-is-something-not-working-leclerc-explains-the-problem-that-impacted-his-qatar-qualifying.3pRfCOwi1D8Incz1sqMlWB"
-        },
-        {
-          "label": "The Race on Ferrari's smooth-surface weakness and 2027",
-          "url": "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/"
-        },
-        {
-          "label": "Formula1.com Qatar watch preview, public opening only; F1 Unlocked remainder not accessed, 28 November",
-          "url": "https://www.formula1.com/en/latest/article/what-to-watch-for-in-the-qatar-grand-prix.4Y9LGig9uqFuTJv9MO8njE"
         }
       ]
     }

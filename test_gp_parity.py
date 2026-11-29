@@ -505,20 +505,36 @@ class GPParityTests(unittest.TestCase):
         self.assertEqual(len(briefing["items"]), 5)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
-        self.assertIn("1:21.695", session["summary"])
-        self.assertIn("0.128s ahead of Kimi Antonelli", session["summary"])
-        self.assertIn("Lando Norris was third, 0.480s back", session["summary"])
-        self.assertIn("official Starting Grid agree on all 22 positions", session["summary"])
-        self.assertIn("all 22 positions", session["summary"])
-        self.assertIn("The official Starting Grid confirms all 22 positions.",
-                      session["why_it_matters"])
-        self.assertNotIn("has not been published", session["why_it_matters"])
+        self.assertIn("10th win of the season", session["summary"])
+        self.assertIn("31.4 seconds ahead of George Russell", session["summary"])
+        self.assertIn("Oscar Piastri third", session["summary"])
+        self.assertIn("No results available", session["summary"])
+        self.assertIn("More to follow", session["summary"])
+        self.assertIn("Keep the Results page pending", session["why_it_matters"])
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
+            "61oCN0LccWDDdxuxJJo8nT",
+            {source["url"] for source in session["sources"]},
+        )
+        self.assertIn(
+            "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+            {source["url"] for source in session["sources"]},
+        )
+        qualifying = stories["Qualifying and grid"]
+        self.assertIn("1:21.695", qualifying["summary"])
+        self.assertIn("0.128s ahead of Kimi Antonelli", qualifying["summary"])
+        self.assertIn("Lando Norris was third, 0.480s back", qualifying["summary"])
+        self.assertIn("official Starting Grid agree on all 22 positions", qualifying["summary"])
+        self.assertIn("all 22 positions", qualifying["summary"])
+        self.assertIn("The Final Starting Grid fixes all 22 starting positions",
+                      qualifying["why_it_matters"])
         self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION + "#page=2",
-                      {s["url"] for s in session["sources"]})
+                      {s["url"] for s in qualifying["sources"]})
         self.assertIn(content_qatar.FIA_QATAR_PROVISIONAL_STARTING_GRID + "#page=2",
-                      {s["url"] for s in session["sources"]})
+                      {s["url"] for s in qualifying["sources"]})
         self.assertIn(content_qatar.FIA_QATAR_FINAL_STARTING_GRID + "#page=2",
-                      {s["url"] for s in session["sources"]})
+                      {s["url"] for s in qualifying["sources"]})
         coverage_review = json.loads(
             (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
         )
@@ -527,20 +543,21 @@ class GPParityTests(unittest.TestCase):
             "8c8a2d7dc4ac4ca46beff0e3fa6f902a75beddd6f1e3790adc6623fa05b344dc",
         )
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
-                      {s["url"] for s in session["sources"]})
-        self.assertIn("Antonelli had asked Mercedes to send him out later", session["summary"])
+                      {s["url"] for s in qualifying["sources"]})
+        self.assertIn("Antonelli had asked Mercedes to send him out later",
+                      qualifying["summary"])
         self.assertIn(content_qatar.QATAR_ANTONELLI_QUALIFYING,
-                      {s["url"] for s in session["sources"]})
-        self.assertIn("separate from the run-order complaint", session["summary"])
+                      {s["url"] for s in qualifying["sources"]})
+        self.assertIn("separate from the run-order complaint", qualifying["summary"])
         self.assertIn(
             "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
-            {s["url"] for s in session["sources"]},
+            {s["url"] for s in qualifying["sources"]},
         )
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
             "35eDWSp6CLyv0Nmq5zxhXi",
-            {s["url"] for s in session["sources"]},
+            {s["url"] for s in qualifying["sources"]},
         )
         stewards = stories["Stewards and grid"]
         self.assertIn("Document 36", stewards["summary"])
@@ -598,7 +615,7 @@ class GPParityTests(unittest.TestCase):
             "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
             {s["url"] for s in tyres["sources"]},
         )
-        team_pace = stories["Team pace"]
+        team_pace = qualifying
         self.assertIn("Norris and Piastri qualified third and fourth", team_pace["summary"])
         self.assertIn("Leclerc linked Ferrari's deficit", team_pace["summary"])
         self.assertIn("address before 2027", team_pace["summary"])
