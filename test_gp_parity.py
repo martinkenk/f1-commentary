@@ -1035,6 +1035,64 @@ class GPParityTests(unittest.TestCase):
         ):
             self.assertEqual(review["fia_sha256"].get(source), hashes[source])
 
+    def test_qatar_doc43_parts_changes_are_reviewed_separately_from_upgrades(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_qatar.build_pages(ctx, self.env)
+        upgrades = " ".join(pages["upgrades"]["body"].split())
+
+        self.assertIn("Parc Fermé parts report — FIA Document 43", upgrades)
+        self.assertIn("approved parts changes, not declared aerodynamic upgrades", upgrades)
+        self.assertIn("not a nil-return statement", upgrades)
+        self.assertIn("Article B3.5.4", upgrades)
+        for part in (
+            "RHS front brake-duct drum infill",
+            "RHS EXH primary (new #4)",
+            "PU harness guide",
+            "LHS front inner brake-duct drum",
+            "Headrest pads",
+            "LHS rear brake-duct datum frame",
+            "Upper radiator-duct fasteners",
+            "LHS rear-view mirror lens",
+            "Chassis puck",
+            "RHS T-tray Seeger ring",
+            "LHS and RHS rear brake-duct drums",
+            "Chassis buffer panel",
+            "RHS diffuser flick",
+            "BBW unit",
+        ):
+            self.assertIn(part, upgrades)
+        notes = " ".join(pages["notes"]["body"].split())
+        self.assertIn("separate from the declared upgrade submissions", notes)
+        self.assertIn(content_qatar.FIA_QATAR_DOC43, upgrades)
+
+        media = json.loads(
+            (Path(__file__).parent / "data/qatar/fia_media.json").read_text()
+        )
+        document = next(
+            item
+            for item in media["documents"]
+            if item["url"] == content_qatar.FIA_QATAR_DOC43
+        )
+        reader = f1lib.render_fia_media(ctx, "upgrades", pages["upgrades"]["body"])
+        self.assertRegex(
+            reader,
+            rf"<details(?: open)?><summary>{re.escape(document['filename'])}</summary>",
+        )
+        self.assertIn(content_qatar.FIA_QATAR_DOC43 + "#page=1", reader)
+        self.assertIn("fia-qatar-ef2186dfc9cf-338c561ba426947c-p1.png", reader)
+        self.assertIn("fia-qatar-ef2186dfc9cf-338c561ba426947c-p2.png", reader)
+
+        review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )
+        hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
+        self.assertEqual(
+            review["fia_sha256"].get(content_qatar.FIA_QATAR_DOC43),
+            hashes[content_qatar.FIA_QATAR_DOC43],
+        )
+        self.assertIn("Document 43", review["basis"])
+
     def test_qatar_map_strategy_and_timetable_keep_source_limits_explicit(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)

@@ -282,6 +282,10 @@ FIA_QATAR_CAR_PRESENTATION = (
 FIA_QATAR_CAR_PRESENTATION_ASSET = (
     "fia-qatar-7ac412c052cb-259a83f98d072bc8"
 )
+FIA_QATAR_DOC43 = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
+)
 UPGRADE_SUBMISSIONS = (
     ("McLaren", 2, ()),
     ("Mercedes", 3, ()),
@@ -1253,7 +1257,7 @@ procedure. This governs the media display, not team upgrade declarations, and
 is distinct from the car-presentation submissions recorded in FIA Document 12.
 <a href="{FIA_QATAR_CAR_DISPLAY}#page=2">Original FIA Document 4, page 2</a>.</p>"""
     pages["upgrades"]["sub"] = (
-        "FIA Document 12: one Audi item and explicit nil returns from ten other teams."
+        "Document 12 declares one Audi aero item; Document 43 lists approved Parc Fermé parts changes."
     )
     upgrades_pending = content_generic.pending(
         "FIA car presentation submissions for this round", "on the Friday of the race week"
@@ -1276,6 +1280,38 @@ is distinct from the car-presentation submissions recorded in FIA Document 12.
         '<h2 class="sec">McLaren Saturday floor report</h2>' + mclaren_floor_report
     )
     pages["upgrades"]["body"] += car_display
+    parc_ferme_changes = f"""<h2 class="sec">Parc Fermé parts report — FIA Document 43</h2>
+<p>Issued on 29 November 2026 at 16:50 local, this Technical Delegate's report
+lists parts replaced during Parc Fermé on 28–29 November. Its final note says
+the listed parts were replaced with the Technical Delegate's approval after
+written team requests under Article B3.5.4 of the 2026 Formula One Sporting
+Regulations. These are approved parts changes, not declared aerodynamic
+upgrades or evidence of performance gains; the report is not a nil-return
+statement for teams absent from its list.</p>
+<div class="table-wrap"><table class="data compact">
+<thead><tr><th>Team</th><th>Car</th><th>Parts listed</th></tr></thead><tbody>
+<tr><td>McLaren Mercedes</td><td>81</td><td>RHS front brake-duct drum infill; RHS EXH primary (new #4)</td></tr>
+<tr><td>McLaren Mercedes</td><td>01</td><td>PU harness guide</td></tr>
+<tr><td>Mercedes</td><td>63</td><td>LHS front inner brake-duct drum</td></tr>
+<tr><td>Ferrari</td><td>16</td><td>Headrest pads</td></tr>
+<tr><td>Atlassian Williams Mercedes</td><td>23</td><td>LHS rear brake-duct datum frame</td></tr>
+<tr><td>Racing Bulls RB Ford</td><td>30</td><td>Upper radiator-duct fasteners</td></tr>
+<tr><td>Haas Ferrari</td><td>51</td><td>LHS rear-view mirror lens</td></tr>
+<tr><td>Audi</td><td>27</td><td>Chassis puck; LHS front brake-duct internals; RHS T-tray Seeger ring</td></tr>
+<tr><td>Audi</td><td>05</td><td>LHS and RHS rear brake-duct drums</td></tr>
+<tr><td>Alpine Mercedes</td><td>10</td><td>Chassis buffer panel</td></tr>
+<tr><td>Cadillac Ferrari</td><td>11</td><td>RHS diffuser flick; RHS front upright and axle assembly</td></tr>
+<tr><td>Cadillac Ferrari</td><td>77</td><td>BBW unit</td></tr>
+</tbody></table></div>
+<p><a href="{FIA_QATAR_DOC43}#page=1">Original FIA Document 43, page 1</a> ·
+<a href="{FIA_QATAR_DOC43}#page=2">page 2</a>.</p>"""
+    pages["upgrades"]["body"] += parc_ferme_changes
+    parc_ferme_note = f"""<p><strong>FIA Document 43:</strong> the Technical
+Delegate listed approved parts replacements during Parc Fermé after written
+team requests under Article B3.5.4. This is separate from the declared upgrade
+submissions and is not evidence of performance gains. The full car-by-car list
+and original PDF are on the <a href="upgrades.html">Upgrades page</a>:
+<a href="{FIA_QATAR_DOC43}">FIA Document 43</a>.</p>"""
     pages["schedule"]["body"] += f"""
 <p>The FIA's Document 4 confirms the Friday car-display window is 15:00–16:00
 local (14:00–15:00 Tallinn) and requires each team's display car at its pit-stop
@@ -1449,6 +1485,7 @@ also been visually reviewed and transcribed against its image hash.
     pages["notes"]["body"] = scrutineering_report + pages["notes"]["body"]
     pages["notes"]["body"] = car_display + pages["notes"]["body"]
     pages["notes"]["body"] = upgrade_summary + pages["notes"]["body"]
+    pages["notes"]["body"] = parc_ferme_note + pages["notes"]["body"]
     session_notes_pending = content_generic.pending(
         "Session-by-session commentary notes", "as the weekend runs", "bi-mic"
     )
