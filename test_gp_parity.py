@@ -513,14 +513,35 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("10th win of the season", session["summary"])
         self.assertIn("31.476 seconds ahead of George Russell", session["summary"])
         self.assertIn("Oscar Piastri third", session["summary"])
-        self.assertIn("provisional", session["summary"].casefold())
+        self.assertIn("final 57-lap", session["summary"].casefold())
+        self.assertNotIn("provisional", session["summary"].casefold())
         self.assertIn("57-lap", session["summary"])
-        self.assertIn("427 points", session["summary"])
+        self.assertIn("Antonelli 427", session["summary"])
         self.assertIn("282", session["summary"])
         self.assertIn(
-            "Race classification and points are now published",
+            "The final FIA classification",
             session["why_it_matters"],
         )
+        final_race_url = (
+            "https://www.fia.com/system/files/decision-document/"
+            "2026_qatar_grand_prix_-_final_race_classification.pdf"
+        )
+        championship_points_url = (
+            "https://www.fia.com/system/files/decision-document/"
+            "2026_qatar_grand_prix_-_championship_points.pdf"
+        )
+        briefing_sources = {source["url"] for source in session["sources"]}
+        self.assertIn(final_race_url + "#page=2", briefing_sources)
+        self.assertIn(championship_points_url + "#page=2", briefing_sources)
+        review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )
+        media = json.loads(
+            (Path(__file__).parent / "data/qatar/fia_media.json").read_text()
+        )
+        media_hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
+        for url in (final_race_url, championship_points_url):
+            self.assertEqual(review["fia_sha256"][url], media_hashes[url])
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
