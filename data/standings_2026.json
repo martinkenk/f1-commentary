@@ -10,63 +10,63 @@
       "Kimi Antonelli",
       "ANT",
       "Mercedes",
-      402
+      427
     ],
     [
       2,
       "Max Verstappen",
       "VER",
       "Red Bull Racing",
-      304
+      316
     ],
     [
       3,
-      "Lewis Hamilton",
-      "HAM",
-      "Ferrari",
-      267
-    ],
-    [
-      4,
       "George Russell",
       "RUS",
       "Mercedes",
-      264
+      282
+    ],
+    [
+      4,
+      "Lewis Hamilton",
+      "HAM",
+      "Ferrari",
+      275
     ],
     [
       5,
       "Lando Norris",
       "NOR",
       "McLaren",
-      264
+      274
     ],
     [
       6,
       "Charles Leclerc",
       "LEC",
       "Ferrari",
-      250
+      256
     ],
     [
       7,
       "Oscar Piastri",
       "PIA",
       "McLaren",
-      167
+      182
     ],
     [
       8,
       "Isack Hadjar",
       "HAD",
       "Red Bull Racing",
-      122
+      126
     ],
     [
       9,
       "Liam Lawson",
       "LAW",
       "Racing Bulls",
-      89
+      91
     ],
     [
       10,
@@ -101,7 +101,7 @@
       "Gabriel Bortoleto",
       "BOR",
       "Audi",
-      14
+      15
     ],
     [
       15,
@@ -185,27 +185,27 @@
     [
       1,
       "Mercedes",
-      666
+      709
     ],
     [
       2,
       "Ferrari",
-      517
+      531
     ],
     [
       3,
       "Red Bull Racing",
-      440
+      456
     ],
     [
       4,
       "McLaren",
-      431
+      456
     ],
     [
       5,
       "Racing Bulls",
-      114
+      116
     ],
     [
       6,
@@ -220,7 +220,7 @@
     [
       8,
       "Audi",
-      28
+      29
     ],
     [
       9,
@@ -238,32 +238,6 @@
       0
     ]
   ],
-  "fetched_at": "2026-11-29T17:41:42+00:00",
-  "results_round": 21,
-  "checked_at": "2026-11-29T18:04:00+00:00",
-  "refresh_status": {
-    "state": "pending",
-    "checked_at": "2026-11-29T18:04:00+00:00",
-    "round": 22,
-    "event": "Qatar Grand Prix",
-    "results_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-    "mismatches": [
-      "Kimi Antonelli (ANT): expected at least 427.0 points after the official Race classification, source shows 402",
-      "George Russell (RUS): expected at least 282.0 points after the official Race classification, source shows 264",
-      "Oscar Piastri (PIA): expected at least 182.0 points after the official Race classification, source shows 167",
-      "Max Verstappen (VER): expected at least 316.0 points after the official Race classification, source shows 304",
-      "Lando Norris (NOR): expected at least 274.0 points after the official Race classification, source shows 264",
-      "Lewis Hamilton (HAM): expected at least 275.0 points after the official Race classification, source shows 267",
-      "Charles Leclerc (LEC): expected at least 256.0 points after the official Race classification, source shows 250",
-      "Isack Hadjar (HAD): expected at least 126.0 points after the official Race classification, source shows 122",
-      "Liam Lawson (LAW): expected at least 91.0 points after the official Race classification, source shows 89",
-      "Gabriel Bortoleto (BOR): expected at least 15.0 points after the official Race classification, source shows 14",
-      "Mercedes: expected at least 709.0 points after the official Race classification, source shows 666",
-      "McLaren: expected at least 456.0 points after the official Race classification, source shows 431",
-      "Red Bull Racing: expected at least 456.0 points after the official Race classification, source shows 440",
-      "Ferrari: expected at least 531.0 points after the official Race classification, source shows 517",
-      "Racing Bulls: expected at least 116.0 points after the official Race classification, source shows 114",
-      "Audi: expected at least 29.0 points after the official Race classification, source shows 28"
-    ]
-  }
+  "fetched_at": "2026-11-29T18:11:39+00:00",
+  "results_round": 22
 }

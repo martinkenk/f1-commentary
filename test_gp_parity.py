@@ -501,16 +501,21 @@ class GPParityTests(unittest.TestCase):
         briefing = json.loads(
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
-        self.assertEqual(briefing["through_session"], "Qualifying")
+        self.assertEqual(briefing["through_session"], "Race")
         self.assertEqual(len(briefing["items"]), 5)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
         self.assertIn("10th win of the season", session["summary"])
         self.assertIn("31.4 seconds ahead of George Russell", session["summary"])
         self.assertIn("Oscar Piastri third", session["summary"])
-        self.assertIn("No results available", session["summary"])
-        self.assertIn("More to follow", session["summary"])
-        self.assertIn("Keep the Results page pending", session["why_it_matters"])
+        self.assertIn("provisional", session["summary"].casefold())
+        self.assertIn("57-lap", session["summary"])
+        self.assertIn("427 points", session["summary"])
+        self.assertIn("282", session["summary"])
+        self.assertIn(
+            "Race classification and points are now published",
+            session["why_it_matters"],
+        )
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
@@ -519,6 +524,10 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn(
             "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+            {source["url"] for source in session["sources"]},
+        )
+        self.assertIn(
+            content_qatar.FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION + "#page=2",
             {source["url"] for source in session["sources"]},
         )
         qualifying = stories["Qualifying and grid"]
@@ -542,6 +551,17 @@ class GPParityTests(unittest.TestCase):
             coverage_review["fia_sha256"][content_qatar.FIA_QATAR_FINAL_STARTING_GRID],
             "8c8a2d7dc4ac4ca46beff0e3fa6f902a75beddd6f1e3790adc6623fa05b344dc",
         )
+        self.assertEqual(
+            coverage_review["fia_sha256"][
+                content_qatar.FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION
+            ],
+            "4396a43c4c6f18fd3da0718fc33cde9cbafb4bb1f1e3ec6e7e315f925c7b63ec",
+        )
+        self.assertEqual(
+            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES],
+            "4a33a95da7bfbfe194be08a6090a1b720c30b00c906755972429723ddda5a384",
+        )
+        self.assertIn("FIA Documents 46 and 47", coverage_review["basis"])
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
                       {s["url"] for s in qualifying["sources"]})
         self.assertIn("Antonelli had asked Mercedes to send him out later",
@@ -572,9 +592,16 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Document 35", decisions["summary"])
         self.assertIn("takes no further action", decisions["summary"])
         self.assertIn("Document 36", decisions["summary"])
+        self.assertIn("Document 47", decisions["summary"])
+        self.assertIn("14 race lap-time deletions", decisions["summary"])
+        self.assertIn("no grid or points penalty", decisions["summary"])
         self.assertIn(
             content_qatar.FIA_QATAR_STROLL_SUMMONS,
             {source["url"].split("#", 1)[0] for source in decisions["sources"]},
+        )
+        self.assertIn(
+            content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES + "#page=2",
+            {source["url"] for source in decisions["sources"]},
         )
         tyres = stories["Tyres"]
         self.assertIn("100% after 15 practice laps", tyres["summary"])
@@ -681,6 +708,12 @@ class GPParityTests(unittest.TestCase):
             self.assertIn("two stints on C1 Hard and one on C2 Medium", body)
             self.assertIn("no stint order or lap windows", body)
         self.assertIn(
+            "pre-race projections, not observed race stints",
+            " ".join(pages["overview"]["body"].split()),
+        )
+        self.assertNotIn("Qatar Race: provisional classification",
+                         pages["overview"]["body"])
+        self.assertIn(
             "Formula1.com's pre-weekend allocation reports conflict; neither is a remaining-set inventory",
             " ".join(pages["tyres"]["body"].split()),
         )
@@ -700,6 +733,43 @@ class GPParityTests(unittest.TestCase):
         )["race_strategy"]
         self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY, review["sources"])
         self.assertIn("two C1 Hard stints and one C2 Medium", review["basis"])
+
+    def test_qatar_race_result_and_deleted_laps_are_interpreted(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx.update(
+            status="past",
+            results=[{
+                "label": "Race",
+                "headers": ["Pos.", "Driver", "Time / Gap"],
+                "rows": [
+                    ["1", "Kimi Antonelli ANT", "1:23:58.209"],
+                    ["2", "George Russell RUS", "+31.476s"],
+                    ["3", "Oscar Piastri PIA", "+33.017s"],
+                ],
+            }],
+            extra={}, weather={}, weather_ok=False,
+        )
+        pages = content_qatar.build_pages(ctx, self.env)
+        overview = " ".join(pages["overview"]["body"].split())
+        penalties = " ".join(pages["penalties"]["body"].split())
+        notes = " ".join(pages["notes"]["body"].split())
+        self.assertIn("Qatar Race: provisional classification", overview)
+        for driver in ("Kimi Antonelli ANT", "George Russell RUS", "Oscar Piastri PIA"):
+            self.assertIn(driver, overview)
+        self.assertIn(content_qatar.QATAR_RACE_RESULT, overview)
+        self.assertIn(
+            content_qatar.FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION + "#page=2",
+            overview,
+        )
+        self.assertIn("14 lap-time deletions", penalties)
+        self.assertIn("one entry marked PIT", penalties)
+        self.assertIn("Turns 4, 5, 10, 13, 14 and 15", penalties)
+        self.assertIn("no grid or points penalty", penalties)
+        self.assertIn(
+            content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES + "#page=3",
+            notes,
+        )
+        self.assertNotIn("For Sunday's 19:00 Lusail start", pages["schedule"]["body"])
 
     def test_qatar_curfew_report_is_no_action_not_a_driver_penalty(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")

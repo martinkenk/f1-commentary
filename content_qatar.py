@@ -1,4 +1,5 @@
 """Verified carry-over information; local Qatar documents remain source-dependent."""
+import html
 import content_generic
 from content_italy import FIA_TSUNODA_APPEAL_URL
 import f1lib
@@ -53,6 +54,17 @@ QATAR_TRACK_MAP = "https://media.formula1.com/image/upload/f_auto/q_auto/v175163
 QATAR_TIMETABLE = "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
 QATAR_TYRE_PREVIEW = "pirelli-qatar-2026-preview.jpg"
 QATAR_RACE_STRATEGY_ASSET = "pirelli-qatar-2026-strategies-cda4fcd17ae6930d.webp"
+QATAR_RACE_RESULT = (
+    "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+)
+FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_provisional_race_classification.pdf"
+)
+FIA_QATAR_RACE_DELETED_LAP_TIMES = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf"
+)
 QATAR_2025_RACE = (
     "https://www.formula1.com/en/latest/article/"
     "verstappen-wins-qatar-gp-as-title-battle-goes-to-abu-dhabi-with-piastri."
@@ -1507,7 +1519,8 @@ Corner Motorsport, shows C2–C1–C1 (stops L15–21/L34–40), C2–C1–C2
 (L16–22/L36–42), and C3–C1–C2 (L10–16/L30–36). The article separately
 discusses a lap-3 first stop under a Safety Car scenario; that is not a
 window printed on the graphic. The current 22-driver race-sets chart has
-also been visually reviewed and transcribed against its image hash.
+also been visually reviewed and transcribed against its image hash. These
+are pre-race projections, not observed race stints.
 <a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli Saturday report</a> ·
 <a href="{QATAR_TYRE_RACE_AVAILABILITY}">Coffee Corner Motorsport, 29 November</a> ·
 <a href="{QATAR_RACE_STRATEGY_IMAGE}">Pirelli strategy graphic</a>.</p>"""
@@ -1570,13 +1583,21 @@ Pirelli announced a separate 27-lap limit for each set in 2026.
             "bi-stars", "accent",
         ),
     )
-    race_day_procedure = f"""<h2 class="sec">FIA race-day procedure</h2>
-<p>For Sunday's 19:00 Lusail start (18:00 Tallinn), the Pre-Race Procedure
-sets the National Anthem timetable: drivers move to position at 18:40 local
-(17:40 Tallinn), must be in place by 18:42 (17:42 Tallinn), and the anthem
-starts at 18:44 (17:44 Tallinn). Non-compliance is reported to the Stewards.
+    race_day_procedure = f"""<h2 class="sec">FIA pre-race procedure</h2>
+<p>Ahead of the 29 November 19:00 Lusail start (18:00 Tallinn), the FIA
+Pre-Race Procedure set the National Anthem timetable: drivers were to move to
+position at 18:40 local (17:40 Tallinn), be in place by 18:42 (17:42 Tallinn),
+and begin the anthem at 18:44 (17:44 Tallinn). Non-compliance would be reported
+to the Stewards.
 <a href="{FIA_QATAR_PRE_RACE_PROCEDURE}#page=2">FIA pre-race procedure, page 2</a> ·
 <a href="{FIA_QATAR_PRE_RACE_PROCEDURE}#page=3">National Anthem diagram, page 3</a>.</p>"""
+    race_deleted_lap_times = f"""<p><strong>FIA Document 47 — Race deleted lap times:</strong>
+The Stewards' table lists 14 lap-time deletions, including one entry marked
+PIT, for cars that did not use the track at Turns 4, 5, 10, 13, 14 and 15.
+The decision deletes the listed lap times under Article 12.4.1.e; it records
+no grid or points penalty.
+<a href="{FIA_QATAR_RACE_DELETED_LAP_TIMES}#page=2">Document 47, table, page 2</a> ·
+<a href="{FIA_QATAR_RACE_DELETED_LAP_TIMES}#page=3">decision, page 3</a>.</p>"""
     post_race_procedure = f"""<h2 class="sec">FIA post-race interviews and podium</h2>
 <p>After the finish, the top three return to the Pit Lane and are weighed fully
 attired before their interviews in Parc Fermé; they then go to the cool-down
@@ -1589,4 +1610,51 @@ or sporting penalty.
     pages["notes"]["body"] = (
         race_day_procedure + post_race_procedure + pages["notes"]["body"]
     )
+    pages["penalties"]["body"] = race_deleted_lap_times + pages["penalties"]["body"]
+    pages["notes"]["body"] = race_deleted_lap_times + pages["notes"]["body"]
+    race_result = next(
+        (block for block in ctx.get("results", []) if block.get("label") == "Race"),
+        None,
+    )
+    if race_result:
+        headers = [
+            str(header).strip().casefold()
+            for header in race_result.get("headers", [])
+        ]
+        position_column = next(
+            (i for i, header in enumerate(headers) if header.rstrip(".") == "pos"),
+            None,
+        )
+        driver_column = next(
+            (i for i, header in enumerate(headers) if "driver" in header),
+            None,
+        )
+        podium = []
+        if position_column is not None and driver_column is not None:
+            for row in race_result.get("rows", []):
+                if max(position_column, driver_column) >= len(row):
+                    continue
+                try:
+                    position = int(row[position_column])
+                except (TypeError, ValueError):
+                    continue
+                if position in (1, 2, 3):
+                    podium.append((position, str(row[driver_column])))
+        podium.sort()
+        if [position for position, _driver in podium] == [1, 2, 3]:
+            podium_html = "".join(
+                f"<li>{html.escape(driver)}</li>" for _position, driver in podium
+            )
+            race_result_summary = card(
+                "Qatar Race: provisional classification",
+                f"""<p>FIA Document 46's Provisional Race Classification lists:</p>
+<ol>{podium_html}</ol>
+<p><a href="{QATAR_RACE_RESULT}">Formula1.com Race Result</a> ·
+<a href="{FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION}#page=2">
+FIA Document 46, page 2</a>.</p>""",
+                "bi-flag-checkered",
+                "accent",
+            )
+            pages["overview"]["body"] = race_result_summary + pages["overview"]["body"]
+            pages["notes"]["body"] = race_result_summary + pages["notes"]["body"]
     return pages

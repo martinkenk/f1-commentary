@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T17:42:00Z",
-  "expires_at": "2026-11-29T18:10:00Z",
+  "reviewed_at": "2026-11-29T18:19:47Z",
+  "expires_at": "2026-11-29T19:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "5873896f79a53cffa6eb93f3747253a66ab6b5d4ca30bb3209274a9e62327b79",
   "items": [
@@ -25,7 +25,7 @@
       "topic": "Championships settled",
       "title": "Antonelli and Mercedes have clinched the 2026 titles",
       "date": "2026-11-08",
-      "summary": "Kimi Antonelli clinched the Drivers' Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors' title in São Paulo on 8 November. Official standings checked 29 November 17:36 UTC, after Las Vegas, list Antonelli on 402 points and Mercedes on 666.",
+      "summary": "Kimi Antonelli clinched the Drivers’ Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors’ title in São Paulo on 8 November. Official standings checked 29 November 18:11 UTC, after Qatar, list Antonelli on 427 points and Mercedes on 709.",
       "why_it_matters": "Both title winners are settled; use the remaining rounds to cover the open finishing-position battles, not as title deciders.",
       "sources": [
         {
@@ -37,11 +37,11 @@
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
         },
         {
-          "label": "Formula1.com 2026 Drivers' standings, checked 29 November",
+          "label": "Formula1.com 2026 Drivers' standings, checked after Qatar on 29 November at 18:11 UTC",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com 2026 Teams' standings, checked 29 November",
+          "label": "Formula1.com 2026 Teams' standings, checked after Qatar on 29 November at 18:11 UTC",
           "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
@@ -75,8 +75,8 @@
       "topic": "Lindblad retirement",
       "title": "Lindblad reflects on his Vegas spin and targets Racing Bulls’ P5 fight",
       "date": "2026-11-26",
-      "summary": "Arvid Lindblad said he was emotional after spinning out while running near the front in Las Vegas. He is focused on the final two rounds and hopes to help Racing Bulls secure fifth in the Teams’ Championship; the report gives no technical cause for the spin.",
-      "why_it_matters": "His personal account and stated team goal are current post-race context; do not turn the report into an unsupported car-failure explanation.",
+      "summary": "Arvid Lindblad said he was emotional after spinning out while running near the front in Las Vegas. He hoped to help Racing Bulls secure fifth in the Teams’ Championship; when his 26 November interview was published, two rounds remained, and only Abu Dhabi remains after Qatar. The report gives no technical cause for the spin.",
+      "why_it_matters": "Keep his account distinct from a technical failure; the fifth-place Teams’ Championship target remains in play through the Abu Dhabi finale.",
       "sources": [
         {
           "label": "Formula1.com: Lindblad reflects on Las Vegas spin, 26 November",
@@ -89,7 +89,7 @@
       "title": "Mercedes adds a software safety feature after Antonelli's Las Vegas battery loss",
       "date": "2026-11-26",
       "summary": "Mercedes introduced a safety feature for Qatar after Antonelli's energy-management error in Las Vegas left him without battery on the final lap, The Race reported. Antonelli said the team wanted the system to be more robust; Wolff separately described how the battery was depleted. Attribute the change to the team's account, not independent telemetry or an FIA rules revision.",
-      "why_it_matters": "This gives context for Qatar without implying a change to FIA energy limits or a demonstrated effect at the event.",
+      "why_it_matters": "This explains the team’s Las Vegas energy-management focus; it does not establish a cause for any later incident or an FIA rules change.",
       "sources": [
         {
           "label": "Formula1.com, Wolff on Mercedes' Las Vegas finish",
