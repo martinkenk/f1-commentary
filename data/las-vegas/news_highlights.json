@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-28T17:47:27Z",
-  "expires_at": "2026-11-29T12:00:00Z",
+  "reviewed_at": "2026-11-29T11:32:09Z",
+  "expires_at": "2026-11-29T15:45:00Z",
   "through_session": "Race",
   "feed_fingerprint": "5873896f79a53cffa6eb93f3747253a66ab6b5d4ca30bb3209274a9e62327b79",
   "items": [
@@ -18,6 +18,31 @@
         {
           "label": "Pirelli race report and strategy graphics, 22 November",
           "url": "https://press.pirelli.com/verstappen-wins-overtaking-spectacle-on-the-strip/"
+        }
+      ]
+    },
+    {
+      "topic": "Championships settled",
+      "title": "Antonelli and Mercedes have clinched the 2026 titles",
+      "date": "2026-11-08",
+      "summary": "Kimi Antonelli clinched the Drivers' Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors' title in São Paulo on 8 November. Official standings checked 29 November 11:26 UTC, after Las Vegas, list Antonelli on 402 points and Mercedes on 666.",
+      "why_it_matters": "Both title winners are settled; use the remaining rounds to cover the open finishing-position battles, not as title deciders.",
+      "sources": [
+        {
+          "label": "Formula1.com: Antonelli clinches the Drivers' title, 1 November",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
+        },
+        {
+          "label": "Formula1.com: Mercedes clinches the Constructors' title, 8 November",
+          "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
+        },
+        {
+          "label": "Formula1.com 2026 Drivers' standings, checked 29 November",
+          "url": "https://www.formula1.com/en/results/2026/drivers"
+        },
+        {
+          "label": "Formula1.com 2026 Teams' standings, checked 29 November",
+          "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
     },

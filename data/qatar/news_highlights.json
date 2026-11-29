@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-28T22:57:10Z",
-  "expires_at": "2026-11-29T11:00:00Z",
+  "reviewed_at": "2026-11-29T11:34:10Z",
+  "expires_at": "2026-11-29T15:45:00Z",
   "through_session": "Qualifying",
   "feed_fingerprint": "d3d2e6f15e3417884bb6db24fe26af7ccb470486a8593dd5789f7203ff054a2b",
   "items": [
@@ -105,10 +105,10 @@
     },
     {
       "topic": "Tyres",
-      "title": "Pirelli reviews Qatar tyre wear; set totals still conflict",
-      "date": "2026-11-28",
-      "summary": "The Race reports localized front-left wear indicators at 100% after 15 practice laps. Pirelli's post-qualifying report says overnight analysis and laboratory checks found no structural issue requiring a pressure or 27-lap-cap change. Its strongest simulation on paper uses two C1 Hard stints and one C2 Medium; it also discusses other general options but gives no stint windows or driver inventories. Formula1.com's allocation reports still conflict (2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7), and the public feeds yielded no complete remaining-set chart.",
-      "why_it_matters": "The 100% figure is a localized wear-indicator reading, not whole-tyre failure. Pirelli's latest check leaves the cap and pressures unchanged, but does not resolve the set-allocation conflict or verify any driver's remaining inventory.",
+      "title": "Pirelli outlines a two-Hard strategy as a new Qatar chart leaves set counts incomplete",
+      "date": "2026-11-29",
+      "summary": "The Race previously reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. A 29 November report says several teams asked Pirelli to lower the 27-lap maximum after Friday's wear findings; after trackside laboratory analysis, Pirelli said no data justified a change and plans to provide wear forecasts to teams. Its 28 November report also found no structural issue requiring a pressure or lap-cap change, and its strongest simulation on paper uses two C1 Hard stints and one C2 Medium. The current Coffee Corner Motorsport reproduction of Pirelli's \"Lusail | Race Sets\" chart shows all 22 drivers and new/used C1, C2 and C3 categories. It is not a starting-grid table, and no image-bound six-cell numeric transcription has been reviewed. Formula1.com's race strategy guide is access-restricted beyond its public opening; no protected access was attempted.",
+      "why_it_matters": "Pirelli's stated limit and pressures remain unchanged despite reported team concerns; do not present a cap reduction or a guaranteed safe stint. The current full chart is useful as a per-driver source, but no numeric transcription is verified; do not infer counts from older pre-weekend allocations or conflate the graphic with the starting grid.",
       "sources": [
         {
           "label": "The Race report, 27 November (reporting Pirelli's assessment)",
@@ -123,6 +123,10 @@
           "url": "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
         },
         {
+          "label": "The Race report on teams' request to lower the 27-lap limit, 29 November",
+          "url": "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/"
+        },
+        {
           "label": "FIA Qatar Pirelli Preview V2, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf#page=2"
         },
@@ -133,6 +137,22 @@
         {
           "label": "Formula1.com Qatar tyre allocation preview, 25 November",
           "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-qatar-grand-prix.7JllCRweDY5sW1N9LzdkLm"
+        },
+        {
+          "label": "Coffee Corner Motorsport Qatar race-day tyre availability article and graphic, 29 November",
+          "url": "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/"
+        },
+        {
+          "label": "Pirelli race-sets chart reproduced by Coffee Corner Motorsport",
+          "url": "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/1920_22-qt26-racesets-1600x900.webp"
+        },
+        {
+          "label": "Formula1.com official Starting Grid",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
+        },
+        {
+          "label": "FIA Document 39 provisional starting grid, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf#page=2"
         }
       ]
     },

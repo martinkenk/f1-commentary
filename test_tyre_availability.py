@@ -97,7 +97,12 @@ class PublishedRaceTyreTests(unittest.TestCase):
     def test_new_chart_publishes_before_numeric_review(self):
         body = self.render()
         self.assertIn("Full-resolution chart", body)
-        self.assertIn("not yet been visually verified", body)
+        self.assertIn("No image-bound numeric transcription has been reviewed", body)
+        self.assertIn(
+            'alt="Published Pirelli Motorsport race-set chart for Spanish Grand Prix',
+            body,
+        )
+        self.assertNotIn('alt="Complete Pirelli Motorsport race-set chart', body)
         self.assertIn("Pre-race tyre-set chart", body)
         self.assertNotIn("new and used tyres for every driver", body)
         self.assertNotIn("tyre-avail filterable", body)

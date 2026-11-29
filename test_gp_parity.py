@@ -51,6 +51,10 @@ class GPParityTests(unittest.TestCase):
         pages = content_qatar.build_pages(qatar, self.env)
         notes = " ".join(pages["notes"]["body"].split())
         tyres = " ".join(pages["tyres"]["body"].split())
+        overview = " ".join(pages["overview"]["body"].split())
+        self.assertIn("Both 2026 championships are settled", overview)
+        self.assertIn(content_las_vegas.ANTONELLI_TITLE_URL, overview)
+        self.assertIn(content_las_vegas.MERCEDES_TITLE_URL, overview)
         self.assertIn(content_italy.FIA_TSUNODA_APPEAL_URL, notes)
         self.assertIn("not a Qatar penalty", notes)
         self.assertIn(content_qatar.QATAR_TYRE_REVIEW_UPDATE, tyres)
@@ -59,6 +63,11 @@ class GPParityTests(unittest.TestCase):
             tyres,
         )
         self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY, tyres)
+        self.assertIn(content_qatar.QATAR_TYRE_RACE_AVAILABILITY, tyres)
+        self.assertIn("all 22 drivers", tyres)
+        self.assertIn("new/used C1, C2 and C3 categories", tyres)
+        self.assertIn("no image-bound six-cell numeric transcription", tyres)
+        self.assertNotIn("Câmara is shown 15th", tyres)
         self.assertNotIn("another evaluation after Saturday", tyres)
         self.assertNotIn("Pirelli is still inspecting the returned tyres", tyres)
         schedule = " ".join(pages["schedule"]["body"].split())
@@ -530,18 +539,30 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Document 36", decisions["summary"])
         tyres = stories["Tyres"]
         self.assertIn("100% after 15 practice laps", tyres["summary"])
-        self.assertIn("2 C1 / 3 C2 / 8 C3", tyres["summary"])
-        self.assertIn("2 / 4 / 7", tyres["summary"])
-        self.assertIn(
-            "Pirelli's latest check leaves the cap and pressures unchanged",
-            tyres["why_it_matters"],
-        )
+        self.assertIn("lower the 27-lap maximum", tyres["summary"])
+        self.assertIn("all 22 drivers", tyres["summary"])
+        self.assertIn("new/used C1, C2 and C3 categories", tyres["summary"])
+        self.assertIn("no image-bound six-cell numeric transcription", tyres["summary"])
+        self.assertIn("Pirelli's stated limit and pressures remain unchanged",
+                      tyres["why_it_matters"])
+        self.assertIn("no numeric transcription is verified", tyres["why_it_matters"])
         self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT,
                       {s["url"] for s in tyres["sources"]})
+        self.assertIn(
+            "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
+            {s["url"] for s in tyres["sources"]},
+        )
+        self.assertIn(content_qatar.QATAR_TYRE_RACE_AVAILABILITY,
+                      {s["url"] for s in tyres["sources"]})
+        self.assertIn(
+            "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/"
+            "1920_22-qt26-racesets-1600x900.webp",
+            {s["url"] for s in tyres["sources"]},
+        )
         self.assertIn(
             "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
             {s["url"] for s in tyres["sources"]},

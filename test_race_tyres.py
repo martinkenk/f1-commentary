@@ -393,6 +393,32 @@ class RaceTyresTests(unittest.TestCase):
         text = text.replace("race sets", "race tyre availability chart")
         self.assertTrue(rt.chart_links(SPAIN, PAGE, text)[1])
 
+    def test_driver_ordered_available_sets_chart_uses_full_article_context(self):
+        ctx = {
+            "year": "2026", "dir": "qatar", "race_date": "2026-11-29",
+            "name": "Qatar Grand Prix", "circuit": "Lusail International Circuit",
+            "cal": {"location": "Lusail", "sessions": [
+                {"label": "Race", "timezone": "Asia/Qatar"}]},
+        }
+        page = "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/"
+        medium = "https://coffeecornermotorsport.com/tyres-available-1600x900.webp"
+        full = "https://coffeecornermotorsport.com/tyres-available.webp"
+        text = f"""<html><head>
+        <meta property="og:title" content="Qatar Grand Prix 2026 Tyre Strategy">
+        <meta property="article:published_time" content="2026-11-29T08:10:51+00:00">
+        </head><body><article><p>Race weekend at Lusail International Circuit.</p>
+        <figure><img data-src="{medium}" alt="Qatar Grand Prix 2026 tyre sets available
+        to all 22 drivers in provisional starting grid order">
+        <noscript><img src="{medium}" alt="Qatar Grand Prix 2026 tyre sets
+        available to all 22 drivers in provisional starting grid order"
+        srcset="{medium} 1600w, {full} 1800w">
+        <figcaption>Tyre sets available for the 2026 Qatar Grand Prix.
+        Graphic: Coffee Corner Motorsport | Data: Pirelli Motorsport</figcaption>
+        </noscript></figure></article></body></html>"""
+        _, charts = rt.chart_links(ctx, page, text)
+        self.assertEqual([chart["url"] for chart in charts], [medium, full])
+        self.assertIn("22 drivers", charts[0]["evidence"])
+
     def test_preview_and_postrace_are_not_inventory(self):
         for phrase in ("tyre preview", "strategy windows", "post-race stint summary",
                        "qualifying summary"):
@@ -446,7 +472,9 @@ class RaceTyresTests(unittest.TestCase):
         for path in (rt.ROOT / "assets_src").glob("race-tyres-2026-*.webp"):
             with self.subTest(path=path.name):
                 info = rt.raster_info(path.read_bytes())
-                self.assertEqual(info[0:2], ("webp", 1080))
+                self.assertEqual(info[0], "webp")
+                self.assertGreaterEqual(info[1], 300)
+                self.assertLessEqual(info[1], 12000)
                 self.assertGreaterEqual(info[2], 300)
                 self.assertLessEqual(info[2], 12000)
 

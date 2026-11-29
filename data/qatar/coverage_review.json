@@ -44,7 +44,7 @@
     "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf": "5a2067bfeb60d356ef9af0363065e2a0bd6106c9380fa6370050e4b5a7f12682"
   },
   "race_strategy": {
-    "reviewed_at": "2026-11-28T22:46:25Z",
+    "reviewed_at": "2026-11-29T11:34:10Z",
     "sources": [
       "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-qatar-grand-prix.7Ayey9W9IVQ1yNkR8F6zEI",
       "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
@@ -53,8 +53,14 @@
       "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf",
       "https://www.formula1.com/en/latest/article/why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar.pxEMGQt1I1x0JFWI7YEhM",
       "https://www.formula1.com/en/latest/article/theyve-been-in-another-category-norris-doubtful-mclaren-can-challenge-mercedes-for-victory-in-qatar.3YW7bpNm078EAB3lslCjiV",
-      "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
+      "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/",
+      "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/",
+      "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/1920_22-qt26-racesets-1600x900.webp",
+      "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
+      "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid",
+      "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf#page=2",
+      "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT"
     ],
-    "basis": "Post-qualifying review of current Formula1.com, Pirelli and FIA material. Pirelli’s 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium; it discusses early-Safety-Car flexibility and other compound options but gives no stint order or lap windows. Pirelli reports no structural issue requiring changes to prescribed pressures or the 27-lap cap. FIA Documents 13 and 14 V2 retain the reviewed pressure and lap-counting requirements; at 57 laps, the cap requires at least two stops. The race-set collector checked Formula1.com and Coffee Corner public feeds at 22:20 UTC and found zero candidate articles; this is a limited feed result, not a driver inventory. The two Formula1.com pre-weekend allocation reports conflict (2 C1 / 3 C2 / 8 C3 plus a separate Q3 Soft versus 2 / 4 / 7), so no driver-level sets or routes are asserted. The Pirelli Saturday graphic was visually checked and is a qualifying-results summary, not a remaining-set chart."
+    "basis": "Reviewed after qualifying and again at 2026-11-29T11:34:10Z. Pirelli's 28 November report says its strongest simulation on paper uses two C1 Hard stints and one C2 Medium, gives no stint order or lap windows, and found no structural issue requiring changes to pressures or the 27-lap cap. FIA Documents 13 and 14 V2 retain the pressure and lap-counting requirements; at 57 laps the cap requires at least two stops. The Race's 29 November report says several teams asked Pirelli to lower the cap after Friday's wear findings; Pirelli said its trackside lab analysis gave no reason to reduce it and promised teams wear-life forecasts. The public opening of Formula1.com's race strategy guide confirms the cap, but the rest is access-restricted; no login or protected API was attempted. Visually reviewed Coffee Corner Motorsport's full 1600x900 reproduction of Pirelli's Lusail Race Sets graphic, retrieved 11:32Z, SHA-256 cbe580c64cf56ba8f1fb58121f041b2ae7bc9fdb53955fb419f6e886bd2aa02c. The image shows all 22 drivers and new/used C1, C2 and C3 categories. It is not a starting-grid table; no six-cell numerical transcription was created, and no `race_tyres_verified.json` is present. Older Formula1.com allocation previews remain historical pre-weekend material, not a substitute for this current graphic."
   }
 }

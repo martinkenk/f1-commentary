@@ -48,6 +48,8 @@ MAX_IMAGE = 12 * 1024 * 1024
 CHART_PATTERN = re.compile(
     r"race[\s_-]*sets|tyres?\s+available\s+for\s+(?:the\s+)?race"
     r"|tyre\s+sets\s+available\s+for\s+(?:the\s+)?race"
+    r"|tyres?\s+sets?\s+available\s+to\s+all\s+\d+\s+drivers"
+    r"|tyres?\s+sets?\s+available\s+for\s+(?:the\s+)?20\d{2}\s+[\w\s'-]{1,60}\b(?:grand\s+prix|gp)\b"
     r"|race\s+tyres?\s+availability(?:\s+chart)?"
     r"|tyres?\s+available\s+for\s+(?:the\s+)?20\d{2}\s+[\w\s'-]{1,60}\b(?:grand\s+prix|gp)\b", re.I)
 
@@ -136,6 +138,8 @@ class Article(HTMLParser):
         self.in_title = False
         self.scripts = []
         self.in_json = False
+        self.article_depth = 0
+        self.article_parts = []
         self.feed(text)
         self.title = self.meta.get("og:title") or " ".join(self.title_parts).strip()
         self.published = self.meta.get("article:published_time", "")
@@ -155,7 +159,9 @@ class Article(HTMLParser):
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if tag == "meta":
+        if tag == "article":
+            self.article_depth += 1
+        elif tag == "meta":
             self.meta[a.get("property") or a.get("name", "")] = a.get("content", "")
         elif tag == "title":
             self.in_title = True
@@ -180,7 +186,9 @@ class Article(HTMLParser):
                 self.figure["images"].append(image)
 
     def handle_endtag(self, tag):
-        if tag == "title":
+        if tag == "article":
+            self.article_depth = max(0, self.article_depth - 1)
+        elif tag == "title":
             self.in_title = False
         elif tag == "script":
             self.in_json = False
@@ -193,6 +201,8 @@ class Article(HTMLParser):
             self.link = None
 
     def handle_data(self, text):
+        if self.article_depth and not self.in_json:
+            self.article_parts.append(text)
         if self.in_title:
             self.title_parts.append(text)
         if self.in_json:
@@ -306,6 +316,7 @@ def chart_links(ctx, page_url, text, previous=None):
         raise AccessRestricted("Published article is access-restricted; no login or protected API attempted")
     article = Article(text)
     _check_article(ctx, article)
+    article_context = " ".join(article.article_parts)
     charts = []
     for image in article.images:
         a = image["attrs"]
@@ -338,7 +349,8 @@ def chart_links(ctx, page_url, text, previous=None):
         if not _has(evidence, "pirelli"):
             raise SourceError("Race chart lacks exposed Pirelli creator attribution")
         expected_sha = None
-        if not any(_has(evidence, venue) for venue in _venues(ctx)):
+        if not (any(_has(evidence, venue) for venue in _venues(ctx))
+                or any(_has(article_context, venue) for venue in _venues(ctx))):
             # Reuse validated image evidence only for the identical source and bytes.
             cached = previous["chart"] if previous and previous["source"]["url"] == page_url else None
             if (not cached or cached["url"] != urls[0]

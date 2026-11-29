@@ -18,6 +18,9 @@ PIRELLI_TYRE_LIMIT = "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-c
 QATAR_PIRELLI_QUALIFYING_STRATEGY = (
     "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
 )
+QATAR_TYRE_RACE_AVAILABILITY = (
+    "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/"
+)
 QATAR_TYRE_LIMIT = (
     "https://www.motorsport.com/f1/news/pirelli-introduces-stint-limit-for-f1-qatar-gp-but-increases-total-from-2025/10875950/"
 )
@@ -1098,12 +1101,21 @@ has left or prescribe lap windows.
 <a href="{QATAR_TYRE_COUNTING}">Coffee Corner Motorsport counting report</a>.</p>"""
     post_qualifying_strategy = f"""    <p><strong>Set-count caution:</strong>
 Formula1.com's pre-weekend allocation reports conflict; neither is a
-remaining-set inventory. Pirelli's Saturday graphic is a qualifying-results
-summary, not a tyre-set inventory. No driver-specific sets or lap windows are
-inferred from those sources. The latest public-feed status and access
-restrictions are shown in the race-tyre source notice above.
+remaining-set inventory. Pirelli's post-qualifying report says its strongest
+simulation on paper uses two stints on C1 Hard and one on C2 Medium, but gives
+no stint order or lap windows; it leaves the 27-lap cap and prescribed
+pressures unchanged. The strategy guide's public opening confirms the cap;
+its remaining article is access-restricted. The latest public-feed status and
+access restrictions are shown in the source notice above. Coffee Corner
+Motorsport reproduced a Pirelli "Lusail | Race Sets" graphic on 29 November.
+The full chart shows all 22 drivers and the new/used C1, C2 and C3 categories;
+it does not give starting-grid positions. The image is presented as the
+current per-driver source, but no image-bound six-cell numeric transcription
+has been reviewed or entered.
 <a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com Qatar guide</a> ·
 <a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli Saturday report</a> ·
+<a href="{QATAR_TYRE_RACE_AVAILABILITY}">Coffee Corner Motorsport race-day tyre strategy and availability graphic, 29 November</a> ·
+<a href="https://coffeecornermotorsport.com/wp-content/uploads/2026/11/1920_22-qt26-racesets-1600x900.webp">Current Pirelli race-sets graphic</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli Qatar briefing</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
 <a href="{QATAR_ANTONELLI_QUALIFYING}">Antonelli's post-qualifying comments</a> ·
@@ -1388,6 +1400,17 @@ do not label this a confirmed power-unit failure.
         session_notes_pending, "", 1
     )
     pages["overview"]["body"] += upgrade_summary
+    pages["overview"]["body"] += card(
+        "Both 2026 championships are settled",
+        f"""<p>Kimi Antonelli clinched the Drivers' Championship with third
+place in Mexico City on 1 November. Mercedes secured the Constructors' title
+in São Paulo on 8 November. Qatar can affect the remaining positions, but
+neither championship is still open.
+<a href="https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH">Formula1.com on Antonelli's title</a> ·
+<a href="https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI">Formula1.com on Mercedes' title</a>.</p>""",
+        "bi-trophy",
+        "accent",
+    )
     pages["schedule"]["body"] += fp2_procedure
     pages["schedule"]["body"] += qatar_sc_time_note
     pages["rookies"]["body"] += alonso_fp2

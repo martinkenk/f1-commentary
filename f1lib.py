@@ -791,7 +791,7 @@ def reviewed_race_tyres(ctx, snapshot, data_dir=None):
         return {"state": "no_chart", "message": "No validated source chart is available."}
     path = os.path.join(data_dir or DATA_DIR, ctx["dir"], "race_tyres_verified.json")
     if not os.path.exists(path):
-        return {"state": "missing", "message": "A numeric transcription has not yet been visually verified."}
+        return {"state": "missing", "message": "No image-bound numeric transcription has been reviewed for this chart."}
     with open(path, encoding="utf-8") as stream:
         verified = json.load(stream)
     if not isinstance(verified, dict):
@@ -862,8 +862,9 @@ def render_race_tyres(ctx):
             f'{html.escape(snapshot["race_date"])} &mdash; not tyres remaining after the finish. '
             'This published source is independent of optional FastF1 analysis.</p>'
             f'<figure class="circuit-fig"><img class="circuit-img" src="../assets/{asset}" '
-            f'alt="Complete {html.escape(chart["credit"], quote=True)} race-set chart for '
-            f'{html.escape(ctx.get("name", ctx["dir"]), quote=True)}: published tyre-set information for every driver" '
+            f'alt="Published {html.escape(chart["credit"], quote=True)} race-set chart for '
+            f'{html.escape(ctx.get("name", ctx["dir"]), quote=True)}, showing the source\'s listed '
+            'tyre categories by driver" '
             'loading="lazy" role="button" tabindex="0" onclick="zoomImg(this)" '
             'onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();zoomImg(this)}">'
             f'<figcaption>{html.escape(chart["credit"])} race-set graphic, {provenance} '

@@ -1,9 +1,34 @@
 {
-  "reviewed_at": "2026-11-28T17:50:51Z",
-  "expires_at": "2026-11-29T12:00:00Z",
+  "reviewed_at": "2026-11-29T11:32:09Z",
+  "expires_at": "2026-11-29T15:45:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
+    {
+      "topic": "Championships settled",
+      "title": "Antonelli and Mercedes have clinched both 2026 titles",
+      "date": "2026-11-08",
+      "summary": "Kimi Antonelli clinched the Drivers' Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors' title in São Paulo on 8 November. Official standings checked 29 November 11:26 UTC, after Las Vegas, list Antonelli on 402 points and Mercedes on 666.",
+      "why_it_matters": "Abu Dhabi cannot change either title winner; use the finale to cover the positions that remain open.",
+      "sources": [
+        {
+          "label": "Formula1.com: Antonelli clinches the Drivers' title, 1 November",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
+        },
+        {
+          "label": "Formula1.com: Mercedes clinches the Constructors' title, 8 November",
+          "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
+        },
+        {
+          "label": "Formula1.com 2026 Drivers' standings, checked 29 November",
+          "url": "https://www.formula1.com/en/results/2026/drivers"
+        },
+        {
+          "label": "Formula1.com 2026 Teams' standings, checked 29 November",
+          "url": "https://www.formula1.com/en/results/2026/team"
+        }
+      ]
+    },
     {
       "topic": "Haas line-up",
       "title": "Camara is confirmed for Abu Dhabi as Haas completes its 2026 line-up",
@@ -27,17 +52,17 @@
     },
     {
       "topic": "Championship context",
-      "title": "Hamilton holds a narrow pre-Qatar advantage in the fight for third",
-      "date": "2026-11-28",
-      "summary": "The official Formula1.com tables checked on 28 November, before the Qatar race, list Lewis Hamilton on 267 points, three ahead of George Russell and Lando Norris tied on 264; Charles Leclerc has 250. Red Bull are third in the Teams’ standings on 440, nine ahead of McLaren on 431. These are pre-Qatar totals, not Abu Dhabi entering-round snapshots.",
+      "title": "Hamilton holds a three-point pre-Qatar advantage in the fight for third",
+      "date": "2026-11-29",
+      "summary": "The official Formula1.com tables checked on 29 November 11:26 UTC, before the Qatar race, list Lewis Hamilton on 267 points, three ahead of George Russell and Lando Norris tied on 264; Charles Leclerc has 250. Red Bull are third in the Teams’ standings on 440, nine ahead of McLaren on 431. These are pre-Qatar totals, not Abu Dhabi entering-round snapshots.",
       "why_it_matters": "The Qatar Grand Prix can change the remaining-position battles before the finale. Refresh the standings after Qatar and do not carry these pre-race totals into Abu Dhabi coverage.",
       "sources": [
         {
-          "label": "Formula1.com 2026 Drivers’ standings, checked 28 November before the Qatar race",
+          "label": "Formula1.com 2026 Drivers’ standings, checked 29 November before the Qatar race",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com 2026 Teams’ standings, checked 28 November before the Qatar race",
+          "label": "Formula1.com 2026 Teams’ standings, checked 29 November before the Qatar race",
           "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
