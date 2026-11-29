@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T19:12:28Z",
-  "expires_at": "2026-11-30T18:12:28Z",
+  "reviewed_at": "2026-11-29T20:07:40Z",
+  "expires_at": "2026-11-30T19:00:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -18,6 +18,27 @@
         {
           "label": "Formula1.com: Mercedes clinches Constructors’ title, 8 November",
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
+        }
+      ]
+    },
+    {
+      "topic": "Constructors' standings",
+      "title": "Racing Bulls secure fifth in the Teams' Championship after Qatar",
+      "date": "2026-11-29",
+      "summary": "The official Teams' standings after Qatar show Racing Bulls on 116 points and Alpine on 87. With 29 points between them and a conventional Abu Dhabi race worth at most 25, Racing Bulls have secured fifth place; the finale cannot change that position.",
+      "why_it_matters": "Do not present the fifth-place Teams' fight as still open; use the finale to focus on positions that remain mathematically undecided.",
+      "sources": [
+        {
+          "label": "Formula1.com official 2026 Teams' standings after Qatar",
+          "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com Qatar Race Result, still provisional",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "Abu Dhabi schedule, conventional weekend",
+          "url": "https://martinkenk.github.io/f1-commentary/united-arab-emirates/schedule.html"
         }
       ]
     },

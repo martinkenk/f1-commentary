@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T18:19:47Z",
-  "expires_at": "2026-11-29T19:00:00Z",
+  "reviewed_at": "2026-11-29T20:07:40Z",
+  "expires_at": "2026-11-30T19:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "5873896f79a53cffa6eb93f3747253a66ab6b5d4ca30bb3209274a9e62327b79",
   "items": [
@@ -18,31 +18,6 @@
         {
           "label": "Pirelli race report and strategy graphics, 22 November",
           "url": "https://press.pirelli.com/verstappen-wins-overtaking-spectacle-on-the-strip/"
-        }
-      ]
-    },
-    {
-      "topic": "Championships settled",
-      "title": "Antonelli and Mercedes have clinched the 2026 titles",
-      "date": "2026-11-08",
-      "summary": "Kimi Antonelli clinched the Drivers’ Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors’ title in São Paulo on 8 November. Official standings checked 29 November 18:11 UTC, after Qatar, list Antonelli on 427 points and Mercedes on 709.",
-      "why_it_matters": "Both title winners are settled; use the remaining rounds to cover the open finishing-position battles, not as title deciders.",
-      "sources": [
-        {
-          "label": "Formula1.com: Antonelli clinches the Drivers' title, 1 November",
-          "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
-        },
-        {
-          "label": "Formula1.com: Mercedes clinches the Constructors' title, 8 November",
-          "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
-        },
-        {
-          "label": "Formula1.com 2026 Drivers' standings, checked after Qatar on 29 November at 18:11 UTC",
-          "url": "https://www.formula1.com/en/results/2026/drivers"
-        },
-        {
-          "label": "Formula1.com 2026 Teams' standings, checked after Qatar on 29 November at 18:11 UTC",
-          "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
     },
@@ -72,15 +47,15 @@
       ]
     },
     {
-      "topic": "Lindblad retirement",
-      "title": "Lindblad reflects on his Vegas spin and targets Racing Bulls’ P5 fight",
-      "date": "2026-11-26",
-      "summary": "Arvid Lindblad said he was emotional after spinning out while running near the front in Las Vegas. He hoped to help Racing Bulls secure fifth in the Teams’ Championship; when his 26 November interview was published, two rounds remained, and only Abu Dhabi remains after Qatar. The report gives no technical cause for the spin.",
-      "why_it_matters": "Keep his account distinct from a technical failure; the fifth-place Teams’ Championship target remains in play through the Abu Dhabi finale.",
+      "topic": "Alpine cooling",
+      "title": "Gasly says Alpine's overheating forced 45 laps of reduced power in Las Vegas",
+      "date": "2026-11-23",
+      "summary": "Pierre Gasly said Alpine told him to reduce power when he briefly reached P3 because of power-unit temperatures, and he ran the reduced mode for 45 laps. He estimated the slowest mode cost more than a second per lap; he still finished fifth. This is the driver's account, not an independently measured loss or a confirmed component fault.",
+      "why_it_matters": "The result masks a reported thermal-management limit; the cause was not established in the report.",
       "sources": [
         {
-          "label": "Formula1.com: Lindblad reflects on Las Vegas spin, 26 November",
-          "url": "https://www.formula1.com/en/latest/article/lindblad-left-trying-to-hold-back-tears-after-las-vegas-spin-as-he-reflects-on-emotional-social-media-post.6eGFigwGZhsbeR31PHHf4j"
+          "label": "Formula1.com: Gasly describes Las Vegas power-unit cooling problem, 23 November",
+          "url": "https://www.formula1.com/en/latest/article/gasly-reveals-car-issue-in-las-vegas-as-he-felt-he-could-challenge-for-the-win.yyZX6FzglV6KSXOeQBOJN"
         }
       ]
     },
@@ -98,6 +73,27 @@
         {
           "label": "The Race, day-one Qatar report quoting Antonelli, 26 November",
           "url": "https://www.the-race.com/formula-1/everything-we-learned-on-day-one-of-f1s-2026-qatar-grand-prix/"
+        }
+      ]
+    },
+    {
+      "topic": "Lindblad retirement",
+      "title": "Lindblad reflects on his Vegas spin as Racing Bulls secure fifth",
+      "date": "2026-11-26",
+      "summary": "Arvid Lindblad said he was upset after spinning out while running near the front in Las Vegas; he reported no technical cause. On 26 November he said he wanted to help Racing Bulls secure fifth with two rounds left. After Qatar, official standings show Racing Bulls on 116 points and Alpine on 87; the 29-point margin exceeds the 25 available at the conventional Abu Dhabi finale, so fifth is secured.",
+      "why_it_matters": "Keep Lindblad's then-current target in context; do not describe fifth place as an open championship fight after Qatar.",
+      "sources": [
+        {
+          "label": "Formula1.com: Lindblad reflects on Las Vegas spin, 26 November",
+          "url": "https://www.formula1.com/en/latest/article/lindblad-left-trying-to-hold-back-tears-after-las-vegas-spin-as-he-reflects-on-emotional-social-media-post.6eGFigwGZhsbeR31PHHf4j"
+        },
+        {
+          "label": "Formula1.com official 2026 Teams' standings after Qatar",
+          "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Abu Dhabi schedule, conventional weekend",
+          "url": "https://martinkenk.github.io/f1-commentary/united-arab-emirates/schedule.html"
         }
       ]
     }
