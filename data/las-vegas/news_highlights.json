@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-11-29T20:07:40Z",
+  "reviewed_at": "2026-11-29T20:36:13Z",
   "expires_at": "2026-11-30T19:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "5873896f79a53cffa6eb93f3747253a66ab6b5d4ca30bb3209274a9e62327b79",
@@ -78,10 +78,10 @@
     },
     {
       "topic": "Lindblad retirement",
-      "title": "Lindblad reflects on his Vegas spin as Racing Bulls secure fifth",
+      "title": "Lindblad reflects on Las Vegas spin; Alpine can still challenge Racing Bulls",
       "date": "2026-11-26",
-      "summary": "Arvid Lindblad said he was upset after spinning out while running near the front in Las Vegas; he reported no technical cause. On 26 November he said he wanted to help Racing Bulls secure fifth with two rounds left. After Qatar, official standings show Racing Bulls on 116 points and Alpine on 87; the 29-point margin exceeds the 25 available at the conventional Abu Dhabi finale, so fifth is secured.",
-      "why_it_matters": "Keep Lindblad's then-current target in context; do not describe fifth place as an open championship fight after Qatar.",
+      "summary": "Arvid Lindblad said he was upset after spinning out while running near the front in Las Vegas; he reported no technical cause. On 26 November he said he wanted to help Racing Bulls secure fifth with two rounds left. After Qatar, official standings show Racing Bulls on 116 points and Alpine on 87, a 29-point gap. Abu Dhabi has no Formula 1 Sprint, so Alpine can still pass if it outscores Racing Bulls by at least 30 points; a team can score up to 43 in the Grand Prix (25 for a win plus 18 for second). Fifth remains open; this is mathematical possibility, not a forecast.",
+      "why_it_matters": "Keep Lindblad's then-current goal separate from today's standings: Racing Bulls hold fifth, but Alpine can still take it in the finale.",
       "sources": [
         {
           "label": "Formula1.com: Lindblad reflects on Las Vegas spin, 26 November",
@@ -92,8 +92,12 @@
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Abu Dhabi schedule, conventional weekend",
-          "url": "https://martinkenk.github.io/f1-commentary/united-arab-emirates/schedule.html"
+          "label": "Formula1.com official 2026 Abu Dhabi weekend timetable",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+        },
+        {
+          "label": "Formula1.com guide to Constructors' points",
+          "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
         }
       ]
     }

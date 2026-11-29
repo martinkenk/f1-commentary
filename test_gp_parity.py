@@ -147,6 +147,17 @@ class GPParityTests(unittest.TestCase):
             sources,
         )
 
+    def test_las_vegas_briefing_keeps_constructors_fifth_open(self):
+        briefing = json.loads(
+            (Path(__file__).parent / "data/las-vegas/news_highlights.json").read_text()
+        )
+        item = next(item for item in briefing["items"]
+                    if item["topic"] == "Lindblad retirement")
+        self.assertIn("Racing Bulls on 116 points and Alpine on 87", item["summary"])
+        self.assertIn("up to 43", item["summary"])
+        self.assertIn("Fifth remains open", item["summary"])
+        self.assertNotIn("margin exceeds the 25", item["summary"])
+
     def test_abu_dhabi_published_compounds_and_race_seat_replace_stale_placeholders(self):
         ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
