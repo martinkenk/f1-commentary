@@ -972,6 +972,14 @@ class GPParityTests(unittest.TestCase):
         self.assertNotIn(
             "FIA car presentation submissions for this round: awaiting", upgrades
         )
+        for slug in ("upgrades", "overview", "teams", "notes"):
+            body = " ".join(pages[slug]["body"].split())
+            self.assertIn(
+                content_qatar.QATAR_MCLAREN_QUALIFYING_REPORT, body
+            )
+            self.assertIn("latest floor development was fitted", body)
+            self.assertIn("zero submitted items", body)
+            self.assertIn("do not clarify how that nil return relates", body)
         self.assertIn("22 race drivers", pages["rookies"]["body"])
         self.assertIn(content_qatar.FIA_QATAR_ENTRY_LIST, pages["rookies"]["body"])
         self.assertIn(content_qatar.FIA_QATAR_ENTRY_LIST, pages["schedule"]["body"])

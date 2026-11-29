@@ -105,6 +105,13 @@ QATAR_QUALIFYING_REPORT = (
     "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
     "35eDWSp6CLyv0Nmq5zxhXi"
 )
+QATAR_TEAMS_QUALIFYING = (
+    "https://www.formula1.com/en/latest/article/"
+    "what-the-teams-said-qualifying-in-qatar-2026.4edXRsCozPVWBb7op3mc7S"
+)
+QATAR_MCLAREN_QUALIFYING_REPORT = (
+    "https://www.mclaren.com/racing/formula-1/2026/qatar-grand-prix/qualifying-report/"
+)
 QATAR_ANTONELLI_QUALIFYING = (
     "https://www.formula1.com/en/latest/article/"
     "why-did-you-send-me-first-antonelli-questions-mercedes-qualifying-run-plan-in-qatar."
@@ -380,6 +387,19 @@ This confirms the cap and pressure status, not a driver-by-driver tyre inventory
         )
     elif ctx.get("status") != "past":
         raise ValueError("Could not locate Qatar's pre-race tyre-wear status callout")
+    mclaren_floor_report = f"""<p><strong>McLaren floor report:</strong>
+McLaren's 28 November qualifying report says the latest floor development was
+fitted to both cars in FP3; it also describes a step forward from Friday's
+specification without isolating the floor as the cause. Formula1.com likewise
+reported that McLaren bolted on its new floor for Saturday. FIA Document 12,
+issued 27 November, records no updates submitted for McLaren. The available
+sources do not clarify how that nil return relates to Saturday's reported
+fitment. Keep the FIA count at zero submitted items and list the team report
+separately; do not present it as a declared Qatar filing or infer a standalone
+performance gain.
+<a href="{QATAR_MCLAREN_QUALIFYING_REPORT}">McLaren's qualifying report, 28 November</a> ·
+<a href="{QATAR_TEAMS_QUALIFYING}">Formula1.com team report, 28 November</a> ·
+<a href="{FIA_QATAR_CAR_PRESENTATION}#page=2">FIA Document 12, McLaren nil return</a>.</p>"""
     upgrade_summary = card(
         "Qatar FIA filing: Audi declares one front-corner update",
         f"""<p>FIA Document 12 lists one declared item across all eleven teams:
@@ -390,7 +410,8 @@ independently measured gain. Ten teams explicitly submitted no updates for
 Qatar. Audi's component-location diagram is on page 11.
 <a href="{FIA_QATAR_CAR_PRESENTATION}#page=10">Audi declaration, page 10</a> ·
 <a href="{FIA_QATAR_CAR_PRESENTATION}#page=11">component diagram, page 11</a> ·
-<a href="upgrades.html">Full team-by-team filing and readers</a>.</p>""",
+<a href="upgrades.html">Full team-by-team filing and readers</a>.</p>
+{mclaren_floor_report}""",
         "bi-tools", "accent",
     )
     circuit = f"""<h2 class="sec">2026 FIA Straight Mode and Overtake points</h2>
@@ -1193,6 +1214,9 @@ is distinct from the car-presentation submissions recorded in FIA Document 12.
             issued="27 November 2026",
         ),
         1,
+    )
+    pages["upgrades"]["body"] += (
+        '<h2 class="sec">McLaren Saturday floor report</h2>' + mclaren_floor_report
     )
     pages["upgrades"]["body"] += car_display
     pages["schedule"]["body"] += f"""
