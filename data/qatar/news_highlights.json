@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-11-29T18:25:29Z",
-  "expires_at": "2026-11-29T19:00:00Z",
+  "reviewed_at": "2026-11-29T19:12:28Z",
+  "expires_at": "2026-11-30T18:12:28Z",
   "through_session": "Race",
-  "feed_fingerprint": "d1cf69caaa1f627662a9e3d3322adcfc5c01162a0427e56a40d7c6d5fb263179",
+  "feed_fingerprint": "bc651db152e8af500a4a7c530a42cd9ac01d1a82ea48f897182812d4677b68aa",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Antonelli wins Qatar as the provisional 57-lap classification is published",
       "date": "2026-11-29",
-      "summary": "Formula1.com now publishes a provisional 57-lap Qatar Race classification: Kimi Antonelli won, 31.4 seconds ahead of George Russell, with Oscar Piastri third at +33.017s. FIA Document 46 agrees on the top three. Formula1.com’s race report calls this Antonelli’s 10th win of the season and says debris damage denied Russell a chance to challenge. The official standings refreshed at 18:11 UTC after Qatar list Antonelli on 427 points, Russell on 282 and Mercedes on 709 constructors’ points.",
+      "summary": "Formula1.com now publishes a provisional 57-lap Qatar Race classification: Kimi Antonelli won, 31.476 seconds ahead of George Russell, with Oscar Piastri third at +33.017s. FIA Document 46 agrees on the top three. Formula1.com’s race report calls this Antonelli’s 10th win of the season and says debris damage denied Russell a chance to challenge. The official standings refreshed after Qatar list Antonelli on 427 points, Russell on 282 and Mercedes on 709 constructors’ points. In later interviews, Antonelli said he offered to let Russell past to protect Russell’s position in the Drivers’ standings; Mercedes decided against it, and Russell said he would not have accepted a swap. Russell heads to Abu Dhabi seven points ahead of Hamilton and eight ahead of Norris.",
       "why_it_matters": "Race classification and points are now published, replacing the earlier pending placeholder. Keep the result labelled provisional until a final classification is published.",
       "sources": [
         {
@@ -30,6 +30,14 @@
         {
           "label": "Formula1.com 2026 Teams’ standings, checked after Qatar at 18:11 UTC",
           "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com on Antonelli’s offer and Mercedes’ decision, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD"
+        },
+        {
+          "label": "Formula1.com on Russell’s response, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
         }
       ]
     },
@@ -141,11 +149,15 @@
     },
     {
       "topic": "FIA decisions",
-      "title": "Stroll summoned as Qatar's qualifying rulings remain distinct",
+      "title": "FIA fines Aston Martin €30,000 after Qatar pit-box incident",
       "date": "2026-11-29",
-      "summary": "FIA Document 45, issued at 20:05 local on 29 November, summons Lance Stroll and the Aston Martin team representative to report at 21:15 after an alleged unsafe situation involving team personnel and equipment in the pit lane at 19:16. This is a summons, not a finding or penalty. The earlier qualifying rulings remain separate: Document 34 deletes Albon's 1:27.224 lap at Turn 4 and Sainz's 1:24.913 lap at Turn 16; Document 35 takes no further action on Gasly and Colapinto's Q1 Safety Car-line times; and Document 36 separately penalizes Camara for impeding Bortoleto, the incident covered by the summonses in Documents 31 and 32. FIA Document 47 separately lists 14 race lap-time deletions, including one PIT-marked entry, for track use at Turns 4, 5, 10, 13, 14 and 15; its decision deletes those times under Article 12.4.1.e and lists no grid or points penalty. The FIA event index checked at 18:25 UTC showed no later decision following Document 45.",
-      "why_it_matters": "Document 45 remains a summons, not a finding or penalty. Document 47 is a separate lap-time deletion ruling and does not resolve the Stroll summons or impose a grid or points penalty.",
+      "summary": "FIA Document 48 resolves the earlier Document 45 summons involving Lance Stroll and Aston Martin: the Stewards found Car 18 began to leave the pit box while its jack was still in place, breaching Article 12.2.1.h. The competitor, Aston Martin Aramco F1 Team, was fined €30,000, of which €20,000 is suspended for 12 months subject to no further breach. This is a competitor fine, not a driver grid penalty. The team’s wheel-gun-malfunction explanation is testimony recorded in the decision, not a separate finding. The earlier qualifying rulings remain separate: Document 34 deletes Albon’s 1:27.224 and Sainz’s 1:24.913 laps; Document 35 takes no further action on Gasly and Colapinto’s Safety Car-line times; Document 36 imposes a three-place drop on Camara for impeding Bortoleto. Document 47 lists 14 race lap-time deletions, including one PIT-marked entry, and no grid or points penalty.",
+      "why_it_matters": "Document 48 resolves the Document 45 summons with a team fine, not a driver grid penalty. Document 47 remains a separate lap-time ruling, not an additional sanction.",
       "sources": [
+        {
+          "label": "FIA Document 48, infringement decision, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_18_-_unsafe_act.pdf#page=1"
+        },
         {
           "label": "FIA Document 45, summons, page 1",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf#page=1"

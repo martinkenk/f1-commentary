@@ -334,6 +334,10 @@ FIA_QATAR_STROLL_SUMMONS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_summons_-_car_18_-_alleged_unsafe_act.pdf"
 )
+FIA_QATAR_STROLL_DECISION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_infringement_-_car_18_-_unsafe_act.pdf"
+)
 FIA_QATAR_FP1_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
@@ -725,24 +729,25 @@ Documents 31, 32 and 36.
             ctx,
             decisions=[
                 dict(
-                    doc="Qatar Doc 45",
+                    doc="Qatar Doc 48",
                     source_event="qatar",
                     no="18",
                     driver="Lance Stroll",
                     team="Aston Martin Aramco F1 Team",
                     session="Qatar Grand Prix — Race",
                     fact=(
-                        "The summons alleges a breach of Article 12.2.1.h after "
-                        "team personnel and equipment were in an unsafe situation "
-                        "in the pit lane at 19:16 local."
+                        "Car 18 began to leave its pit box while the car jack was "
+                        "still in place, breaching Article 12.2.1.h of the FIA "
+                        "International Sporting Code."
                     ),
                     outcome=(
-                        "The driver and team representative were required to report "
-                        "to the Stewards at 21:15 local. The summons is not a finding "
-                        "or penalty; a separate decision remains pending."
+                        "Aston Martin Aramco F1 Team was fined €30,000, of which "
+                        "€20,000 is suspended for 12 months subject to no further "
+                        "breach of Article 12.2.1.h. The sanction is against the "
+                        "competitor, not a driver grid penalty."
                     ),
-                    kind="note",
-                    source_url=FIA_QATAR_STROLL_SUMMONS,
+                    kind="fine",
+                    source_url=FIA_QATAR_STROLL_DECISION,
                 ),
                 dict(
                     doc="Qatar Doc 15",
@@ -1408,12 +1413,15 @@ the Red Bull team representative after an alleged unsafe situation involving
 team personnel in the pit lane at 16:45 local during Practice 1. The report time
 was 18:15 local. This is an allegation, not a finding or driver penalty.
 <a href="{FIA_QATAR_HADJAR_SUMMONS}">Original summons</a>.</p>"""
-    stroll_summons = f"""<p><strong>FIA Document 45, Race:</strong> the
-Stewards summoned Lance Stroll and the Aston Martin team representative after
-an alleged unsafe situation involving team personnel and equipment in the pit
-lane at 19:16 local. They were required to report at 21:15 local. This is an
-allegation, not a finding or penalty.
-<a href="{FIA_QATAR_STROLL_SUMMONS}#page=1">Original summons, page 1</a>.</p>"""
+    stroll_decision = f"""<p><strong>FIA Document 48, Race:</strong> after the
+Document 45 hearing, the Stewards found Car 18 began to leave its pit box while
+the jack was still in place, breaching Article 12.2.1.h. Aston Martin Aramco F1
+Team was fined €30,000, with €20,000 suspended for 12 months subject to no
+further breach of that Article. This is a team fine, not a driver grid penalty.
+The team representative attributed the release to a right-rear wheel-gun
+malfunction; that explanation is the team's account in the decision.
+<a href="{FIA_QATAR_STROLL_DECISION}#page=1">Document 48, page 1</a> ·
+<a href="{FIA_QATAR_STROLL_SUMMONS}#page=1">Document 45 summons, page 1</a>.</p>"""
     fp1_summary = f"""<p><strong>Practice 1:</strong> Kimi Antonelli set the
 fastest time at 1:23.217, 0.507 seconds ahead of George Russell; Isack Hadjar
 was third, 0.661 seconds back. The official FIA classification matches the
@@ -1527,7 +1535,7 @@ are pre-race projections, not observed race stints.
     pages["overview"]["body"] = strategy_briefing + pages["overview"]["body"]
     pages["notes"]["body"] = (
         strategy_briefing + qualifying_summary + fia_decisions_summary
-        + hadjar_summons + stroll_summons + fp3_summary + fp2_summary + fp1_summary
+        + hadjar_summons + stroll_decision + fp3_summary + fp2_summary + fp1_summary
         + fp2_procedure + qatar_sc_time_note + alonso_fp2 + hamilton_fp2
         + pages["notes"]["body"]
     )

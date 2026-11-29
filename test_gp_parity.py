@@ -506,7 +506,7 @@ class GPParityTests(unittest.TestCase):
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
         self.assertIn("10th win of the season", session["summary"])
-        self.assertIn("31.4 seconds ahead of George Russell", session["summary"])
+        self.assertIn("31.476 seconds ahead of George Russell", session["summary"])
         self.assertIn("Oscar Piastri third", session["summary"])
         self.assertIn("provisional", session["summary"].casefold())
         self.assertIn("57-lap", session["summary"])
@@ -561,6 +561,10 @@ class GPParityTests(unittest.TestCase):
             coverage_review["fia_sha256"][content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES],
             "4a33a95da7bfbfe194be08a6090a1b720c30b00c906755972429723ddda5a384",
         )
+        self.assertEqual(
+            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_STROLL_DECISION],
+            "db8924a10443c24328633ec924f182c19c4d879e7c41f19ab2bb39edf787a3be",
+        )
         self.assertIn("FIA Documents 46 and 47", coverage_review["basis"])
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
                       {s["url"] for s in qualifying["sources"]})
@@ -584,11 +588,13 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("three-place drop", stewards["summary"])
         self.assertIn("P15 to P18", stewards["summary"])
         decisions = stories["FIA decisions"]
-        self.assertIn("FIA Document 45", decisions["summary"])
+        self.assertIn("FIA Document 48", decisions["summary"])
         self.assertIn("Lance Stroll", decisions["summary"])
-        self.assertIn("not a finding or penalty", decisions["summary"])
-        self.assertIn("Albon's 1:27.224 lap", decisions["summary"])
-        self.assertIn("Sainz's 1:24.913 lap", decisions["summary"])
+        self.assertIn("€30,000", decisions["summary"])
+        self.assertIn("€20,000 is suspended", decisions["summary"])
+        self.assertIn("not a driver grid penalty", decisions["summary"])
+        self.assertIn("Albon’s 1:27.224", decisions["summary"])
+        self.assertIn("Sainz’s 1:24.913", decisions["summary"])
         self.assertIn("Document 35", decisions["summary"])
         self.assertIn("takes no further action", decisions["summary"])
         self.assertIn("Document 36", decisions["summary"])
@@ -596,7 +602,7 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("14 race lap-time deletions", decisions["summary"])
         self.assertIn("no grid or points penalty", decisions["summary"])
         self.assertIn(
-            content_qatar.FIA_QATAR_STROLL_SUMMONS,
+            content_qatar.FIA_QATAR_STROLL_DECISION,
             {source["url"].split("#", 1)[0] for source in decisions["sources"]},
         )
         self.assertIn(
@@ -765,6 +771,20 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("one entry marked PIT", penalties)
         self.assertIn("Turns 4, 5, 10, 13, 14 and 15", penalties)
         self.assertIn("no grid or points penalty", penalties)
+        self.assertIn("Qatar Doc 48", penalties)
+        self.assertIn("€30,000", penalties)
+        self.assertIn("€20,000 is suspended for 12 months", penalties)
+        self.assertIn("not a driver grid penalty", penalties)
+        self.assertNotIn("a separate decision remains pending", penalties)
+        self.assertIn(content_qatar.FIA_QATAR_STROLL_DECISION + "#page=1", penalties)
+        doc48_row = next(
+            row for row in re.findall(r"<tr>(.*?)</tr>", pages["penalties"]["body"], re.S)
+            if "Qatar Doc 48" in row
+        )
+        self.assertIn('class="penalty-document"', doc48_row)
+        self.assertIn(content_qatar.FIA_QATAR_STROLL_DECISION, doc48_row)
+        self.assertIn("FIA Document 48, Race", notes)
+        self.assertIn(content_qatar.FIA_QATAR_STROLL_SUMMONS + "#page=1", notes)
         self.assertIn(
             content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES + "#page=3",
             notes,

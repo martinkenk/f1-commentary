@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T18:25:29Z",
-  "expires_at": "2026-11-29T19:00:00Z",
+  "reviewed_at": "2026-11-29T19:12:28Z",
+  "expires_at": "2026-11-30T18:12:28Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -8,33 +8,25 @@
       "topic": "Championships settled",
       "title": "Antonelli and Mercedes have clinched both 2026 titles",
       "date": "2026-11-08",
-      "summary": "Kimi Antonelli clinched the Drivers’ Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors’ title in São Paulo on 8 November. Official standings checked 29 November 18:11 UTC, after Qatar, list Antonelli on 427 points and Mercedes on 709.",
-      "why_it_matters": "Abu Dhabi cannot change either title winner; use the finale to cover the positions that remain open.",
+      "summary": "Kimi Antonelli secured the Drivers’ Championship in Mexico City on 1 November; Mercedes clinched the Constructors’ title in São Paulo on 8 November. Abu Dhabi cannot change either title winner.",
+      "why_it_matters": "The finale decides the remaining positions, not either championship winner.",
       "sources": [
         {
-          "label": "Formula1.com: Antonelli clinches the Drivers’ title, 1 November",
+          "label": "Formula1.com: Antonelli clinches Drivers’ title, 1 November",
           "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
         },
         {
-          "label": "Formula1.com: Mercedes clinches the Constructors’ title, 8 November",
+          "label": "Formula1.com: Mercedes clinches Constructors’ title, 8 November",
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
-        },
-        {
-          "label": "Formula1.com official 2026 Drivers’ standings, checked after Qatar on 29 November at 18:11 UTC",
-          "url": "https://www.formula1.com/en/results/2026/drivers"
-        },
-        {
-          "label": "Formula1.com official 2026 Teams’ standings, checked after Qatar on 29 November at 18:11 UTC",
-          "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
     },
     {
       "topic": "Haas line-up",
-      "title": "Camara is confirmed for Abu Dhabi as Haas completes its 2026 line-up",
-      "date": "2026-11-26",
-      "summary": "Haas confirmed on 26 November that Rafael Camara would drive in Qatar and Abu Dhabi before his first full-time Formula 1 campaign in 2027. Qatar is complete; Abu Dhabi is the final-round race seat. This does not replace the still-pending FIA event entry list.",
-      "why_it_matters": "Camara is a confirmed Abu Dhabi race driver, not merely a possible practice substitute. Keep the 2026 race seat, his F2 title challenge, and the 2027 Haas pairing distinct.",
+      "title": "Camara is confirmed for Abu Dhabi as Haas completes its 2026 race line-up",
+      "date": "2026-11-22",
+      "summary": "Haas confirmed Rafael Camara for both remaining 2026 Grands Prix before his full-time F1 campaign in 2027. He is a confirmed Abu Dhabi race driver, not merely a possible FP1 substitute; the event-specific FIA entry list remains unavailable.",
+      "why_it_matters": "Keep the race line-up separate from mandatory rookie FP1 substitutions and from the 2027 pairing.",
       "sources": [
         {
           "label": "Formula1.com: Haas confirms Camara for the final 2026 races, 22 November",
@@ -44,22 +36,22 @@
     },
     {
       "topic": "Championship context",
-      "title": "Hamilton and Norris trail Russell by seven and eight points into the finale",
+      "title": "Russell leads Hamilton by seven points for third entering the finale",
       "date": "2026-11-29",
-      "summary": "After the Qatar Race, official standings checked at 18:11 UTC list George Russell on 282 points, Lewis Hamilton on 275, Lando Norris on 274 and Charles Leclerc on 256. Red Bull and McLaren are level on 456 constructors’ points. These are current post-Qatar totals entering Abu Dhabi, not an approximation from the pre-race table.",
-      "why_it_matters": "Abu Dhabi is the season finale, with the fight for third in the Drivers’ standings and open Constructors’ positions still to be decided. Use the post-Qatar official totals, not the superseded pre-Qatar snapshot.",
+      "summary": "Official post-Qatar standings checked on 29 November list Russell on 282 points, Hamilton on 275, Norris on 274 and Leclerc on 256. Red Bull and McLaren are level on 456 constructors’ points. These are current post-Qatar totals, not a copied pre-weekend snapshot.",
+      "why_it_matters": "The Drivers’ fight for third and open Constructors’ positions remain live for Abu Dhabi; both title winners are already settled.",
       "sources": [
         {
-          "label": "Formula1.com Qatar Race Result, checked 29 November 18:11 UTC; marked provisional",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-        },
-        {
-          "label": "Formula1.com 2026 Drivers’ standings, checked after Qatar at 18:11 UTC",
+          "label": "Formula1.com official 2026 Drivers’ standings after Qatar",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com 2026 Teams’ standings, checked after Qatar at 18:11 UTC",
+          "label": "Formula1.com official 2026 Teams’ standings after Qatar",
           "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com Qatar Race Result, still provisional",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     }
