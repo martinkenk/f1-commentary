@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T20:07:40Z",
-  "expires_at": "2026-11-30T19:00:00Z",
+  "reviewed_at": "2026-11-29T20:20:29Z",
+  "expires_at": "2026-11-30T20:20:29Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -33,8 +33,16 @@
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com Qatar Race Result, still provisional",
+          "label": "Formula1.com Qatar Race Result, rechecked 29 November 20:05 UTC",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "FIA Document 50 final Race Classification, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf#page=2"
+        },
+        {
+          "label": "FIA Document 51 Championship Points, constructors, pages 4–5",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=4"
         },
         {
           "label": "Abu Dhabi schedule, conventional weekend",
@@ -71,8 +79,16 @@
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com Qatar Race Result, still provisional",
+          "label": "Formula1.com Qatar Race Result, rechecked 29 November 20:05 UTC",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "FIA Document 50 final Race Classification, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf#page=2"
+        },
+        {
+          "label": "FIA Document 51 Championship Points, drivers, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=2"
         }
       ]
     }
