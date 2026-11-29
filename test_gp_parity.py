@@ -66,7 +66,10 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_qatar.QATAR_TYRE_RACE_AVAILABILITY, tyres)
         self.assertIn("all 22 drivers", tyres)
         self.assertIn("new/used C1, C2 and C3 categories", tyres)
-        self.assertIn("no image-bound six-cell numeric transcription", tyres)
+        self.assertIn("image-bound six-cell counts have been visually reviewed", tyres)
+        self.assertIn("C2 Medium to C1 Hard to C1 Hard", tyres)
+        self.assertIn("laps 10–16 and 30–36", tyres)
+        self.assertIn(content_qatar.QATAR_RACE_STRATEGY_IMAGE, tyres)
         self.assertNotIn("Câmara is shown 15th", tyres)
         self.assertNotIn("another evaluation after Saturday", tyres)
         self.assertNotIn("Pirelli is still inspecting the returned tyres", tyres)
@@ -539,13 +542,20 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Document 36", decisions["summary"])
         tyres = stories["Tyres"]
         self.assertIn("100% after 15 practice laps", tyres["summary"])
-        self.assertIn("lower the 27-lap maximum", tyres["summary"])
+        self.assertIn("asked Pirelli to lower the 27-lap cap", tyres["summary"])
         self.assertIn("all 22 drivers", tyres["summary"])
         self.assertIn("new/used C1, C2 and C3 categories", tyres["summary"])
-        self.assertIn("no image-bound six-cell numeric transcription", tyres["summary"])
-        self.assertIn("Pirelli's stated limit and pressures remain unchanged",
+        self.assertIn(
+            "image-bound counts were visually reviewed and checked against the official grid",
+            tyres["summary"],
+        )
+        self.assertIn("C2–C1–C1 with stops L15–21/L34–40", tyres["summary"])
+        self.assertIn(
+            "The 57-lap distance and 27-lap maximum require at least two stops",
+            tyres["why_it_matters"],
+        )
+        self.assertIn("22-driver race-set counts are verified against the unchanged chart image hash",
                       tyres["why_it_matters"])
-        self.assertIn("no numeric transcription is verified", tyres["why_it_matters"])
         self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
@@ -557,6 +567,8 @@ class GPParityTests(unittest.TestCase):
             {s["url"] for s in tyres["sources"]},
         )
         self.assertIn(content_qatar.QATAR_TYRE_RACE_AVAILABILITY,
+                      {s["url"] for s in tyres["sources"]})
+        self.assertIn(content_qatar.QATAR_RACE_STRATEGY_IMAGE,
                       {s["url"] for s in tyres["sources"]})
         self.assertIn(
             "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/"

@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-11-29T11:34:10Z",
+  "reviewed_at": "2026-11-29T12:54:41Z",
   "expires_at": "2026-11-29T15:45:00Z",
   "through_session": "Qualifying",
   "feed_fingerprint": "d3d2e6f15e3417884bb6db24fe26af7ccb470486a8593dd5789f7203ff054a2b",
@@ -105,54 +105,54 @@
     },
     {
       "topic": "Tyres",
-      "title": "Pirelli outlines a two-Hard strategy as a new Qatar chart leaves set counts incomplete",
+      "title": "Pirelli's Qatar graphic sets out three two-stop race strategies",
       "date": "2026-11-29",
-      "summary": "The Race previously reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. A 29 November report says several teams asked Pirelli to lower the 27-lap maximum after Friday's wear findings; after trackside laboratory analysis, Pirelli said no data justified a change and plans to provide wear forecasts to teams. Its 28 November report also found no structural issue requiring a pressure or lap-cap change, and its strongest simulation on paper uses two C1 Hard stints and one C2 Medium. The current Coffee Corner Motorsport reproduction of Pirelli's \"Lusail | Race Sets\" chart shows all 22 drivers and new/used C1, C2 and C3 categories. It is not a starting-grid table, and no image-bound six-cell numeric transcription has been reviewed. Formula1.com's race strategy guide is access-restricted beyond its public opening; no protected access was attempted.",
-      "why_it_matters": "Pirelli's stated limit and pressures remain unchanged despite reported team concerns; do not present a cap reduction or a guaranteed safe stint. The current full chart is useful as a per-driver source, but no numeric transcription is verified; do not infer counts from older pre-weekend allocations or conflate the graphic with the starting grid.",
+      "summary": "The Race reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. Several teams asked Pirelli to lower the 27-lap cap, but after laboratory analysis Pirelli said no data justified a change. Its 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium, without order or lap windows. The complete Pirelli graphic reproduced by Coffee Corner Motorsport shows three possible routes: C2–C1–C1 with stops L15–21/L34–40; C2–C1–C2 with L16–22/L36–42; and C3–C1–C2 with L10–16/L30–36. The article calls the first route fastest and separately describes an L3 Safety Car scenario; L3 is not printed as a graphic stop window. The separate race-sets chart shows all 22 drivers in its new/used C1, C2 and C3 categories; its image-bound counts were visually reviewed and checked against the official grid. Formula1.com’s strategy guide remains access-restricted beyond its public opening; no protected access was attempted.",
+      "why_it_matters": "The 57-lap distance and 27-lap maximum require at least two stops. Pirelli's stated pressure prescription and 27-lap maximum remain unchanged. The graphic offers alternative compound routes rather than team-specific predictions. Keep the Pirelli report, the graphic’s printed windows, and the article’s Safety Car scenario distinct. The 22-driver race-set counts are verified against the unchanged chart image hash; pre-weekend Formula1.com allocation reports are not a substitute.",
       "sources": [
         {
-          "label": "The Race report, 27 November (reporting Pirelli's assessment)",
+          "label": "The Race report on localized wear and teams’ request, 27 November",
           "url": "https://www.the-race.com/formula-1/100-wear-in-15-laps-qatar-tyre-issue-has-got-even-worse/"
         },
         {
-          "label": "Pirelli Qatar race-week release, 24 November",
-          "url": "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/"
-        },
-        {
-          "label": "Pirelli post-qualifying strategy and wear report, 28 November",
-          "url": "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
-        },
-        {
-          "label": "The Race report on teams' request to lower the 27-lap limit, 29 November",
+          "label": "The Race report on the 27-lap limit discussion, 29 November",
           "url": "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/"
         },
         {
-          "label": "FIA Qatar Pirelli Preview V2, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf#page=2"
+          "label": "Pirelli post-qualifying report, 28 November",
+          "url": "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
         },
         {
-          "label": "Formula1.com 27-lap explainer, 25 November",
-          "url": "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe"
+          "label": "Pirelli Qatar race-week briefing, 24 November",
+          "url": "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/"
         },
         {
-          "label": "Formula1.com Qatar tyre allocation preview, 25 November",
-          "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-qatar-grand-prix.7JllCRweDY5sW1N9LzdkLm"
-        },
-        {
-          "label": "Coffee Corner Motorsport Qatar race-day tyre availability article and graphic, 29 November",
+          "label": "Coffee Corner Motorsport article reproducing Pirelli’s race-strategy graphic, 29 November",
           "url": "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/"
         },
         {
-          "label": "Pirelli race-sets chart reproduced by Coffee Corner Motorsport",
+          "label": "Full Pirelli possible-race-strategies graphic",
+          "url": "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/1920_22-qt26strategies-1.webp"
+        },
+        {
+          "label": "Pirelli race-sets graphic reproduced by Coffee Corner Motorsport",
           "url": "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/1920_22-qt26-racesets-1600x900.webp"
         },
         {
-          "label": "Formula1.com official Starting Grid",
+          "label": "Formula1.com Qatar 27-lap explainer",
+          "url": "https://www.formula1.com/en/latest/article/explained-why-theres-a-27-lap-limit-on-tyres-for-the-qatar-grand-prix.4oeu38BqJh1h7llxUeILBe"
+        },
+        {
+          "label": "FIA Document 13 V2, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_competition_notes_-_pirelli_preview_v2.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com official Qatar Starting Grid",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
         },
         {
-          "label": "FIA Document 39 provisional starting grid, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf#page=2"
+          "label": "Formula1.com strategy guide public opening; remaining article restricted",
+          "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT"
         }
       ]
     },

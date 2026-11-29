@@ -21,6 +21,10 @@ QATAR_PIRELLI_QUALIFYING_STRATEGY = (
 QATAR_TYRE_RACE_AVAILABILITY = (
     "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/"
 )
+QATAR_RACE_STRATEGY_IMAGE = (
+    "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/"
+    "1920_22-qt26strategies-1.webp"
+)
 QATAR_TYRE_LIMIT = (
     "https://www.motorsport.com/f1/news/pirelli-introduces-stint-limit-for-f1-qatar-gp-but-increases-total-from-2025/10875950/"
 )
@@ -48,6 +52,7 @@ QATAR_TYRE_REVIEW_UPDATE = "https://www.planetf1.com/news/qatar-grand-prix-pirel
 QATAR_TRACK_MAP = "https://media.formula1.com/image/upload/f_auto/q_auto/v1751632421/common/f1/2026/track/2026tracklusaildetailed.png"
 QATAR_TIMETABLE = "https://www.formula1.com/en/latest/article/formula-1-qatar-airways-qatar-grand-prix-2026.3XJyoYSnpJEcuZovstTdcG"
 QATAR_TYRE_PREVIEW = "pirelli-qatar-2026-preview.jpg"
+QATAR_RACE_STRATEGY_ASSET = "pirelli-qatar-2026-strategies-cda4fcd17ae6930d.webp"
 QATAR_2025_RACE = (
     "https://www.formula1.com/en/latest/article/"
     "verstappen-wins-qatar-gp-as-title-battle-goes-to-abu-dhabi-with-piastri."
@@ -237,6 +242,14 @@ FIA_QATAR_CURFEW_27 = (
 FIA_QATAR_POST_QUALIFYING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_post-qualifying_procedure.pdf"
+)
+FIA_QATAR_PRE_RACE_PROCEDURE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_pre-race_procedure.pdf"
+)
+FIA_QATAR_POST_RACE_PROCEDURE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_post-race_procedure.pdf"
 )
 FIA_QATAR_TYRE_NOTES = (
     "https://www.fia.com/system/files/decision-document/"
@@ -1084,9 +1097,30 @@ the Soft; teams without two new C1 sets may use Medium for their second stint,
 at a potential time cost from graining. Another option is to use C3 at the
 start or near the end, but Pirelli warns its initial grip may be offset by
 having to replace it soon after its peak. These are general alternatives,
-not team-specific plans. The report gives no stint order or lap windows, so
-none are inferred here.
+not team-specific plans. Pirelli's report gives no stint order or lap
+windows. Separately, a full Pirelli strategy graphic reproduced by Coffee
+Corner Motorsport shows three possible two-stop routes and their windows:
+C2 Medium to C1 Hard to C1 Hard, with stops on laps 15–21 and 34–40; C2
+Medium to C1 Hard to C2 Medium, with stops on laps 16–22 and 36–42; and C3
+Soft to C1 Hard to C2 Medium, with stops on laps 10–16 and 30–36. The
+accompanying article calls the first route Pirelli's fastest and discusses a
+lap-3 first stop under its Safety Car scenario; lap 3 is not a window printed
+on the graphic.
 <a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli's post-qualifying report, 28 November</a>.</p>
+<figure class="circuit-fig">
+<img class="circuit-img tyre-preview-img" src="../assets/{QATAR_RACE_STRATEGY_ASSET}"
+alt="Full Pirelli Lusail possible race-strategies graphic: three two-stop compound routes with lap windows for the 2026 Qatar Grand Prix."
+loading="lazy" onclick="zoomImg(this)">
+<figcaption>Complete, uncropped Pirelli “Possible Race Strategies” graphic,
+reproduced by Coffee Corner Motorsport. Its three rows show C2–C1–C1
+(stops L15–21 and L34–40), C2–C1–C2 (L16–22 and L36–42), and C3–C1–C2
+(L10–16 and L30–36). The article's separate lap-3 Safety Car scenario is
+not a window shown here. Copyright Pirelli 2026; the graphic states rights
+free for media use.
+<a href="../assets/{QATAR_RACE_STRATEGY_ASSET}">Full-resolution image</a> ·
+<a href="{QATAR_RACE_STRATEGY_IMAGE}">Published original graphic</a> ·
+<a href="{QATAR_TYRE_RACE_AVAILABILITY}">Coffee Corner Motorsport article, 29 November</a>.</figcaption>
+</figure>
 <p>The 27-lap maximum across a 57-lap race requires at least two stops. Prior
 practice and qualifying use reduces each set's remaining allowance. FIA
 Documents 13 and 14 V2 clarify that post-session laps to return to the pits
@@ -1107,15 +1141,16 @@ no stint order or lap windows; it leaves the 27-lap cap and prescribed
 pressures unchanged. The strategy guide's public opening confirms the cap;
 its remaining article is access-restricted. The latest public-feed status and
 access restrictions are shown in the source notice above. Coffee Corner
-Motorsport reproduced a Pirelli "Lusail | Race Sets" graphic on 29 November.
-The full chart shows all 22 drivers and the new/used C1, C2 and C3 categories;
-it does not give starting-grid positions. The image is presented as the
-current per-driver source, but no image-bound six-cell numeric transcription
-has been reviewed or entered.
+Motorsport reproduced both a Pirelli "Lusail | Race Sets" graphic and the
+complete "Possible Race Strategies" graphic on 29 November. The race-sets
+chart shows all 22 drivers and new/used C1, C2 and C3 categories; its
+image-bound six-cell counts have been visually reviewed against the current
+chart and are shown separately below, not inferred from grid positions.
 <a href="{QATAR_F1_RACE_WEEK_STATS}">Formula1.com Qatar guide</a> ·
 <a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli Saturday report</a> ·
 <a href="{QATAR_TYRE_RACE_AVAILABILITY}">Coffee Corner Motorsport race-day tyre strategy and availability graphic, 29 November</a> ·
 <a href="https://coffeecornermotorsport.com/wp-content/uploads/2026/11/1920_22-qt26-racesets-1600x900.webp">Current Pirelli race-sets graphic</a> ·
+<a href="{QATAR_RACE_STRATEGY_IMAGE}">Pirelli possible-strategies graphic</a> ·
 <a href="{PIRELLI_TYRE_LIMIT}">Pirelli Qatar briefing</a> ·
 <a href="{FIA_QATAR_TYRE_NOTES}#page=2">FIA Document 13 V2, page 2</a> ·
 <a href="{QATAR_ANTONELLI_QUALIFYING}">Antonelli's post-qualifying comments</a> ·
@@ -1383,8 +1418,21 @@ do not label this a confirmed power-unit failure.
     pages["overview"]["body"] += fp2_summary
     pages["overview"]["body"] += fp3_summary
     pages["overview"]["body"] += qualifying_summary
+    strategy_briefing = f"""<p><strong>Qatar tyre strategy:</strong>
+Pirelli's post-qualifying report says its strongest simulation on paper uses
+two C1 Hard stints and one C2 Medium, without specifying their order or lap
+windows. Its complete possible-strategies graphic, reproduced by Coffee
+Corner Motorsport, shows C2–C1–C1 (stops L15–21/L34–40), C2–C1–C2
+(L16–22/L36–42), and C3–C1–C2 (L10–16/L30–36). The article separately
+discusses a lap-3 first stop under a Safety Car scenario; that is not a
+window printed on the graphic. The current 22-driver race-sets chart has
+also been visually reviewed and transcribed against its image hash.
+<a href="{QATAR_PIRELLI_QUALIFYING_STRATEGY}">Pirelli Saturday report</a> ·
+<a href="{QATAR_TYRE_RACE_AVAILABILITY}">Coffee Corner Motorsport, 29 November</a> ·
+<a href="{QATAR_RACE_STRATEGY_IMAGE}">Pirelli strategy graphic</a>.</p>"""
+    pages["overview"]["body"] = strategy_briefing + pages["overview"]["body"]
     pages["notes"]["body"] = (
-        qualifying_summary + fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
+        strategy_briefing + qualifying_summary + fia_decisions_summary + hadjar_summons + fp3_summary + fp2_summary + fp1_summary
         + fp2_procedure + qatar_sc_time_note + alonso_fp2 + hamilton_fp2 + pages["notes"]["body"]
     )
     pages["powerunit"]["body"] += scrutineering_report + ecu_version_table
@@ -1437,5 +1485,24 @@ Pirelli announced a separate 27-lap limit for each set in 2026.
 <a href="{PIRELLI_TYRE_LIMIT}">2026 Pirelli limit announcement</a>.</p>""",
             "bi-stars", "accent",
         ),
+    )
+    race_day_procedure = f"""<h2 class="sec">FIA race-day procedure</h2>
+<p>For Sunday's 19:00 Lusail start (18:00 Tallinn), the Pre-Race Procedure
+sets the National Anthem timetable: drivers move to position at 18:40 local
+(17:40 Tallinn), must be in place by 18:42 (17:42 Tallinn), and the anthem
+starts at 18:44 (17:44 Tallinn). Non-compliance is reported to the Stewards.
+<a href="{FIA_QATAR_PRE_RACE_PROCEDURE}#page=2">FIA pre-race procedure, page 2</a> ·
+<a href="{FIA_QATAR_PRE_RACE_PROCEDURE}#page=3">National Anthem diagram, page 3</a>.</p>"""
+    post_race_procedure = f"""<h2 class="sec">FIA post-race interviews and podium</h2>
+<p>After the finish, the top three return to the Pit Lane and are weighed fully
+attired before their interviews in Parc Fermé; they then go to the cool-down
+room and podium. Drivers fourth and beyond proceed to the TV pen after weighing.
+The FIA's procedure describes media and ceremony logistics, not a classification
+or sporting penalty.
+<a href="{FIA_QATAR_POST_RACE_PROCEDURE}#page=2">FIA post-race procedure, page 2</a> ·
+<a href="{FIA_QATAR_POST_RACE_PROCEDURE}#page=4">Parc Fermé and podium diagram, page 4</a>.</p>"""
+    pages["schedule"]["body"] += race_day_procedure
+    pages["notes"]["body"] = (
+        race_day_procedure + post_race_procedure + pages["notes"]["body"]
     )
     return pages
