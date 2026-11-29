@@ -22,6 +22,16 @@ QATAR_PIRELLI_QUALIFYING_STRATEGY = (
 QATAR_PIRELLI_RACE_REPORT = (
     "https://press.pirelli.com/antonelli-claims-tenth-win-of-the-season-in-qatar/"
 )
+QATAR_PIRELLI_RACE_STINTS_IMAGE = (
+    "https://content.presspage.com/uploads/2363/0495a17b-ae3c-4495-9d66-718f7e6c19ec/"
+    "1920_22-qt26-race2-en.jpg?10000"
+)
+QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE = (
+    "https://content.presspage.com/uploads/2363/ce57731e-c920-4bf4-b35b-931b9ed7b8cf/"
+    "1920_22-qt26-pitstop-en.jpg?10000"
+)
+QATAR_PIRELLI_RACE_STINTS_ASSET = "pirelli-qatar-2026-race-stints-71565d7f.jpg"
+QATAR_PIRELLI_RACE_PIT_STOPS_ASSET = "pirelli-qatar-2026-race-pit-stops-2830e264.jpg"
 QATAR_RACING_BULLS_CONTACT = (
     "https://www.formula1.com/en/latest/article/"
     "a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp."
@@ -1727,14 +1737,55 @@ reached the chequered flag made two stops, and the six stints that reached the
 27-lap limit were all on the C1 Hard. All three podium finishers made their
 first stop on lap 11 under the Virtual Safety Car. Antonelli and Russell then
 used a second C1 set, while Piastri finished on C2; Pirelli says its fastest
-strategy was based on two Hard sets. These are observed race details, distinct
-from the pre-race strategy windows below.
+strategy was based on two Hard sets. Its race review says graining remained,
+particularly on the front-left, but affected the tyres less than on Friday;
+track evolution, set-up and tyre management kept degradation within manageable
+levels. These are observed race details, distinct from the pre-race strategy
+windows below. Pirelli's full race graphics show compound stints and pit-in
+laps; they do not provide measured per-driver tyre wear or a remaining-set
+inventory.
 <a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli's 29 November race report</a>.</p>""",
                 "bi-stopwatch",
                 "accent",
             )
+            observed_strategy_graphics = f"""<h2 class="sec">Pirelli's race-day tyre data</h2>
+<figure class="circuit-fig">
+<img class="circuit-img tyre-preview-img" src="../assets/{QATAR_PIRELLI_RACE_STINTS_ASSET}"
+alt="Pirelli's full Qatar race graphic showing the longest tyre stints and aggregate C1 Hard and C2 Medium use."
+loading="lazy" onclick="zoomImg(this)">
+<figcaption>Complete, uncropped Pirelli race graphic. It shows the longest C1 Hard
+stint as 27 laps and the longest C2 Medium stint as 26 laps, alongside total
+compound-lap figures. This is race-use data, not a degradation measurement or
+remaining-set chart. Copyright Pirelli 2026; the original states rights free
+for media use.
+<a href="../assets/{QATAR_PIRELLI_RACE_STINTS_ASSET}">Full-resolution image</a> ·
+<a href="{QATAR_PIRELLI_RACE_STINTS_IMAGE}">Published original graphic</a> ·
+<a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli race report</a>.</figcaption>
+</figure>
+<figure class="circuit-fig">
+<img class="circuit-img tyre-preview-img" src="../assets/{QATAR_PIRELLI_RACE_PIT_STOPS_ASSET}"
+alt="Pirelli's full Qatar pit-stop graphic showing each driver's tyre-compound sequence and pit-in laps."
+loading="lazy" onclick="zoomImg(this)">
+<figcaption>Complete, uncropped Pirelli pit-stop graphic showing the compound
+sequence and pit-in lap markers for each listed driver; Pirelli reports 41
+stops in total. It records race strategy, not tyre wear or remaining sets.
+Copyright Pirelli 2026; the original states rights free for media use.
+<a href="../assets/{QATAR_PIRELLI_RACE_PIT_STOPS_ASSET}">Full-resolution image</a> ·
+<a href="{QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE}">Published original graphic</a> ·
+<a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli race report</a>.</figcaption>
+</figure>"""
+            observed_strategy_graphics += f"""<p><strong>Source discrepancy:</strong>
+Pirelli's report says 18 drivers started on C2 Medium, while its 22-row
+pit-stop graphic appears to show 20 first stints on that compound. Formula1.com's
+official classification lists 22 drivers with race laps. The published count is
+unreconciled, so no start-tyre total is transcribed here.
+<a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli report</a> ·
+<a href="{QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE}">Pirelli pit-stop graphic</a> ·
+<a href="{QATAR_RACE_RESULT}">official classification</a>.</p>"""
             pages["overview"]["body"] = race_result_summary + pages["overview"]["body"]
             pages["notes"]["body"] = race_result_summary + pages["notes"]["body"]
-            pages["tyres"]["body"] = observed_strategy + pages["tyres"]["body"]
+            pages["tyres"]["body"] = (
+                observed_strategy + observed_strategy_graphics + pages["tyres"]["body"]
+            )
             pages["penalties"]["body"] = contact_review + pages["penalties"]["body"]
     return pages

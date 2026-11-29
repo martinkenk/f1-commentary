@@ -858,12 +858,43 @@ class GPParityTests(unittest.TestCase):
             "Qatar Race: observed tyre strategy",
             " ".join(pages["tyres"]["body"].split()),
         )
-        self.assertIn(content_qatar.QATAR_PIRELLI_RACE_REPORT, pages["tyres"]["body"])
+        tyres = pages["tyres"]["body"]
+        normalized_tyres = " ".join(tyres.split())
+        self.assertIn(content_qatar.QATAR_PIRELLI_RACE_REPORT, tyres)
+        self.assertIn("degradation within manageable levels", normalized_tyres)
+        self.assertIn(
+            "pit-in lap markers for each listed driver", normalized_tyres
+        )
+        self.assertIn("18 drivers started on C2 Medium", normalized_tyres)
+        self.assertIn("20 first stints on that compound", normalized_tyres)
+        for asset, source in (
+            (
+                content_qatar.QATAR_PIRELLI_RACE_STINTS_ASSET,
+                content_qatar.QATAR_PIRELLI_RACE_STINTS_IMAGE,
+            ),
+            (
+                content_qatar.QATAR_PIRELLI_RACE_PIT_STOPS_ASSET,
+                content_qatar.QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE,
+            ),
+        ):
+            self.assertIn(asset, tyres)
+            self.assertIn(source, tyres)
+            self.assertTrue((Path(build.ROOT) / "assets_src" / asset).is_file())
         review = json.loads(
             (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
         )
         strategy_review = review["race_strategy"]
-        self.assertIn(content_qatar.QATAR_PIRELLI_RACE_REPORT, strategy_review["sources"])
+        self.assertIn(
+            content_qatar.QATAR_PIRELLI_RACE_REPORT, strategy_review["sources"]
+        )
+        self.assertIn(
+            content_qatar.QATAR_PIRELLI_RACE_STINTS_IMAGE,
+            strategy_review["sources"],
+        )
+        self.assertIn(
+            content_qatar.QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE,
+            strategy_review["sources"],
+        )
         self.assertIn(
             "all three podium drivers first stopped on lap 11",
             strategy_review["basis"],
