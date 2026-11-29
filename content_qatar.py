@@ -138,6 +138,10 @@ FIA_QATAR_PROVISIONAL_STARTING_GRID = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_provisional_starting_grid.pdf"
 )
+FIA_QATAR_FINAL_STARTING_GRID = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_final_starting_grid.pdf"
+)
 FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf"
@@ -669,13 +673,16 @@ Car 51 / Rafael Câmara over the same alleged impeding of Car 5 by Car 51 at
 Turn 16 at 21:32. Both drivers and team representatives were required to report
 to the Stewards at 22:30 local. Document 36 subsequently finds that Car 51 unnecessarily impeded Car 5
 in Turn 16 and imposes a three-place grid drop for the next race under Article
-B4.1.1. Formula1.com reports Camara moving from P15 to P18. FIA Document 39
-lists him P18 on its provisional grid; Formula1.com has now published its
-official Starting Grid, and all 22 positions match Document 39.
+B4.1.1. Formula1.com reports Camara moving from P15 to P18. FIA Document 44's
+final grid lists Camara P18 and Perez P22, with footnotes identifying the
+three-place Qatar penalty and Perez's five-place Las Vegas carry-over. All 22
+penalty-adjusted positions match Formula1.com's official Starting Grid;
+Document 39 remains the earlier provisional version.
 <a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 31, page 1</a> ·
 <a href="{FIA_QATAR_CAMARA_SUMMONS}#page=1">Document 32, page 1</a> ·
 <a href="{FIA_QATAR_CAMARA_DECISION}#page=1">Document 36, page 1</a> ·
 <a href="{FIA_QATAR_PROVISIONAL_STARTING_GRID}#page=2">Document 39, page 2</a> ·
+<a href="{FIA_QATAR_FINAL_STARTING_GRID}#page=2">Document 44, final grid, page 2</a> ·
 <a href="{QATAR_STARTING_GRID}">Formula1.com official Starting Grid</a>.</p>"""
     fia_decisions_summary += qualifying_summonses
     qualifying_deleted_laps = f"""<p><strong>FIA Document 34, Qualifying:</strong>
@@ -1393,16 +1400,17 @@ final classification matches Formula1.com's 22-driver result. George Russell
 set 1:21.695, 0.128 seconds ahead of Kimi Antonelli; Lando Norris was third at
 +0.480s. FIA Document 39's provisional grid places Camara P18 after his
 three-place penalty and Perez P22 after his separate five-place carry-over.
-Formula1.com has now published its official Starting Grid, and all 22
-positions match Document 39. Documents 31 and 32 summoned both drivers over
-the same incident; Document 36 records the decision. A separate Document 35
-review of Gasly and Colapinto's Q1 Safety Car-line times
-concluded with no further action.
+FIA Document 44's final grid confirms both sanctions; all 22 penalty-adjusted
+positions match Formula1.com's official Starting Grid. Documents 31 and 32 summoned both
+drivers over the same incident; Document 36 records the decision. A separate
+Document 35 review of Gasly and Colapinto's Q1 Safety Car-line times concluded
+with no further action.
 <a href="{QATAR_QUALIFYING_RESULTS}">Formula1.com classification</a> ·
 <a href="{QATAR_STARTING_GRID}">Formula1.com official Starting Grid</a> ·
 <a href="{QATAR_QUALIFYING_REPORT}">Formula1.com qualifying report</a> ·
 <a href="{FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 38, page 2</a> ·
 <a href="{FIA_QATAR_PROVISIONAL_STARTING_GRID}#page=2">FIA Document 39, page 2</a> ·
+<a href="{FIA_QATAR_FINAL_STARTING_GRID}#page=2">FIA Document 44, final grid, page 2</a> ·
 <a href="{FIA_QATAR_QUALIFYING_DELETED_LAP_TIMES}#page=2">FIA Document 34, page 2</a>.</p>"""
     fp2_procedure = f"""<p><strong>After FP2:</strong> FIA Document 22 moved
 the Drivers' Meeting to 22:43 local on Friday; cars used in FP2 were due

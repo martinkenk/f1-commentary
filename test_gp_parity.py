@@ -517,6 +517,15 @@ class GPParityTests(unittest.TestCase):
                       {s["url"] for s in session["sources"]})
         self.assertIn(content_qatar.FIA_QATAR_PROVISIONAL_STARTING_GRID + "#page=2",
                       {s["url"] for s in session["sources"]})
+        self.assertIn(content_qatar.FIA_QATAR_FINAL_STARTING_GRID + "#page=2",
+                      {s["url"] for s in session["sources"]})
+        coverage_review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )
+        self.assertEqual(
+            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_FINAL_STARTING_GRID],
+            "8c8a2d7dc4ac4ca46beff0e3fa6f902a75beddd6f1e3790adc6623fa05b344dc",
+        )
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
                       {s["url"] for s in session["sources"]})
         self.assertIn("Antonelli had asked Mercedes to send him out later", session["summary"])
@@ -938,7 +947,11 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(content_qatar.QATAR_QUALIFYING_RESULTS, body)
             self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION, body)
             self.assertIn(content_qatar.QATAR_STARTING_GRID, body)
-            self.assertIn("all 22 positions match Document 39", body)
+            self.assertIn(
+                "all 22 penalty-adjusted positions match Formula1.com's official Starting Grid",
+                body,
+            )
+            self.assertIn(content_qatar.FIA_QATAR_FINAL_STARTING_GRID + "#page=2", body)
             self.assertIn("the same incident; Document 36 records the decision", body)
             self.assertNotIn("no separate ruling on Document 32", body)
             self.assertNotIn("Starting Grid endpoint still has no table", body)

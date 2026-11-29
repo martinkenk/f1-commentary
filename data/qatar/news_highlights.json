@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T12:54:41Z",
-  "expires_at": "2026-11-29T15:45:00Z",
+  "reviewed_at": "2026-11-29T17:06:25Z",
+  "expires_at": "2026-11-29T18:10:00Z",
   "through_session": "Qualifying",
   "feed_fingerprint": "d3d2e6f15e3417884bb6db24fe26af7ccb470486a8593dd5789f7203ff054a2b",
   "items": [
@@ -8,8 +8,8 @@
       "topic": "Session outcome",
       "title": "Russell takes Qatar pole as the official grid is published",
       "date": "2026-11-28",
-      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. Antonelli had asked Mercedes to send him out later for his final Q3 run. In a new post-qualifying interview, Toto Wolff said the team instead sent him first for safety, acknowledged the call ran counter to Antonelli's request, and said Russell merited pole. Antonelli also identified Sector 2 as where he lost time; The Race's qualifying analysis describes that weakness as repeated, separate from the run-order complaint.",
-      "why_it_matters": "The official Starting Grid confirms all 22 positions. Wolff says Mercedes chose the run order despite Antonelli's request and backs Russell's pole; Sunday's result remains unknown.",
+      "summary": "George Russell took pole in 1:21.695, 0.128s ahead of Kimi Antonelli; Lando Norris was third, 0.480s back. FIA Document 38 matches Formula1.com’s 22-driver qualifying classification. Document 39’s provisional grid and Formula1.com’s official Starting Grid agree on all 22 positions, including Rafael Camara P18 after his three-place penalty and Sergio Perez P22 after his carry-over penalty. FIA Document 44’s newly published Final Starting Grid confirms the same penalty-adjusted order and its footnotes identify both sanctions; it supersedes Document 39 as the final FIA grid. Antonelli had asked Mercedes to send him out later for his final Q3 run. In a post-qualifying interview, Toto Wolff said the team instead sent him first for safety, acknowledged the call ran counter to Antonelli’s request, and said Russell merited pole. Antonelli also identified Sector 2 as where he lost time; The Race’s qualifying analysis describes that weakness as repeated, separate from the run-order complaint.",
+      "why_it_matters": "The official Starting Grid confirms all 22 positions. Wolff says Mercedes chose the run order despite Antonelli’s request and backs Russell’s pole; the official Race Result had no classification available when checked.",
       "sources": [
         {
           "label": "Formula1.com qualifying report, 28 November",
@@ -26,6 +26,10 @@
         {
           "label": "FIA Document 39 provisional starting grid, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf#page=2"
+        },
+        {
+          "label": "FIA Document 44 Final Starting Grid, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf#page=2"
         },
         {
           "label": "Formula1.com official Starting Grid",
@@ -58,7 +62,7 @@
       "title": "FIA gives Camara a three-place grid drop after Qatar qualifying",
       "date": "2026-11-28",
       "summary": "Documents 31 and 32 summon Bortoleto and Camara respectively over the same alleged impeding of Car 5 by Car 51. Document 36 finds Car 51 unnecessarily impeded Car 5 at Turn 16 and imposes a three-place drop for the next race. Formula1.com reports Camara moving from P15 to P18.",
-      "why_it_matters": "The official Starting Grid confirms Camara P18, matching FIA Document 39; the two summonses do not describe separate reciprocal allegations.",
+      "why_it_matters": "The final FIA Document 44 and official Starting Grid confirm Camara P18, matching FIA Document 39’s earlier provisional order; the two summonses do not describe separate reciprocal allegations.",
       "sources": [
         {
           "label": "FIA Document 36, page 1",
@@ -75,6 +79,10 @@
         {
           "label": "Formula1.com official Starting Grid",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid"
+        },
+        {
+          "label": "FIA Document 44 Final Starting Grid, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf#page=2"
         }
       ]
     },

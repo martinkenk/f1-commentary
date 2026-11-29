@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T11:32:09Z",
-  "expires_at": "2026-11-29T15:45:00Z",
+  "reviewed_at": "2026-11-29T17:06:25Z",
+  "expires_at": "2026-11-29T18:10:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -8,23 +8,23 @@
       "topic": "Championships settled",
       "title": "Antonelli and Mercedes have clinched both 2026 titles",
       "date": "2026-11-08",
-      "summary": "Kimi Antonelli clinched the Drivers' Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors' title in São Paulo on 8 November. Official standings checked 29 November 11:26 UTC, after Las Vegas, list Antonelli on 402 points and Mercedes on 666.",
+      "summary": "Kimi Antonelli clinched the Drivers’ Championship with third place in Mexico City on 1 November; Mercedes clinched the Constructors’ title in São Paulo on 8 November. The current official standings checked at 2026-11-29T17:06:25Z show Antonelli on 402 points and Mercedes on 666; the Qatar Race classification is not yet included.",
       "why_it_matters": "Abu Dhabi cannot change either title winner; use the finale to cover the positions that remain open.",
       "sources": [
         {
-          "label": "Formula1.com: Antonelli clinches the Drivers' title, 1 November",
+          "label": "Formula1.com: Antonelli clinches the Drivers’ title, 1 November",
           "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
         },
         {
-          "label": "Formula1.com: Mercedes clinches the Constructors' title, 8 November",
+          "label": "Formula1.com: Mercedes clinches the Constructors’ title, 8 November",
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
         },
         {
-          "label": "Formula1.com 2026 Drivers' standings, checked 29 November",
+          "label": "Formula1.com official 2026 Drivers’ standings, checked 29 November",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com 2026 Teams' standings, checked 29 November",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 29 November",
           "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
@@ -33,20 +33,12 @@
       "topic": "Haas line-up",
       "title": "Camara is confirmed for Abu Dhabi as Haas completes its 2026 line-up",
       "date": "2026-11-26",
-      "summary": "Haas confirmed Rafael Camara for its final two 2026 Grands Prix, Qatar and Abu Dhabi, after his Brazil and Las Vegas outings. Camara says he will miss the final two Formula 2 rounds to continue with Haas; the team also confirmed Oliver Bearman for 2027, completing next year’s F1 grid.",
+      "summary": "Haas confirmed Rafael Camara will drive for the team at both remaining 2026 Grands Prix, Qatar and Abu Dhabi, before his first full-time Formula 1 campaign in 2027. This confirms his Abu Dhabi race seat, not a change to any still-pending FIA event entry list.",
       "why_it_matters": "Camara is a confirmed Abu Dhabi race driver, not merely a possible practice substitute. Keep the 2026 race seat, his F2 title challenge, and the 2027 Haas pairing distinct.",
       "sources": [
         {
           "label": "Formula1.com: Haas confirms Camara for the final 2026 races, 22 November",
           "url": "https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj"
-        },
-        {
-          "label": "Formula1.com: Camara on leaving the F2 title challenge, 26 November",
-          "url": "https://www.formula1.com/en/latest/article/obviously-not-easy-camara-reacts-to-decision-to-sacrifice-f2-title-challenge-for-haas-drive.ltxdSbb5ibvHqIXHBAMId"
-        },
-        {
-          "label": "Formula1.com: Bearman stays with Haas for 2027, 26 November",
-          "url": "https://www.formula1.com/en/latest/article/bearman-to-continue-with-haas-for-2027-as-he-completes-next-years-grid.dRq9fWh9OGjhXuShgGnqE"
         }
       ]
     },
@@ -54,7 +46,7 @@
       "topic": "Championship context",
       "title": "Hamilton holds a three-point pre-Qatar advantage in the fight for third",
       "date": "2026-11-29",
-      "summary": "The official Formula1.com tables checked on 29 November 11:26 UTC, before the Qatar race, list Lewis Hamilton on 267 points, three ahead of George Russell and Lando Norris tied on 264; Charles Leclerc has 250. Red Bull are third in the Teams’ standings on 440, nine ahead of McLaren on 431. These are pre-Qatar totals, not Abu Dhabi entering-round snapshots.",
+      "summary": "The official Formula1.com tables checked at 2026-11-29T17:06:25Z, before Qatar’s Race classification, list Lewis Hamilton on 267 points, three ahead of George Russell and Lando Norris tied on 264; Charles Leclerc has 250. Red Bull are third in the Teams’ standings on 440, nine ahead of McLaren on 431. These are pre-Qatar totals, not Abu Dhabi entering-round snapshots.",
       "why_it_matters": "The Qatar Grand Prix can change the remaining-position battles before the finale. Refresh the standings after Qatar and do not carry these pre-race totals into Abu Dhabi coverage.",
       "sources": [
         {
