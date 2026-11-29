@@ -1,19 +1,23 @@
 {
-  "reviewed_at": "2026-11-29T20:14:17Z",
-  "expires_at": "2026-11-30T20:14:17Z",
+  "reviewed_at": "2026-11-29T20:25:30Z",
+  "expires_at": "2026-11-30T20:25:30Z",
   "through_session": "Race",
-  "feed_fingerprint": "bc651db152e8af500a4a7c530a42cd9ac01d1a82ea48f897182812d4677b68aa",
+  "feed_fingerprint": "da9f1952cfc5cb085a3984cec7067cf217b0c568f4035fac759f75e8ea3be3eb",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Antonelli wins Qatar as FIA publishes the final classification and points",
       "date": "2026-11-29",
-      "summary": "FIA Document 50 publishes the final 57-lap Qatar Race classification: Kimi Antonelli won in 1:23:58.209, 31.476 seconds ahead of George Russell, with Oscar Piastri third at +33.017s. The table lists 19 classified finishers and three not classified (Fernando Alonso, Lance Stroll and Arvid Lindblad); Antonelli set fastest lap in 1:25.407 on lap 37. Document 51’s four substantive points pages show post-Qatar Drivers’ totals of Antonelli 427, Verstappen 316, Russell 282, Hamilton 275 and Norris 274; Constructors’ totals are Mercedes 709, Ferrari 531, Red Bull and McLaren 456 each, Racing Bulls 116 and Alpine 87. These figures match Formula1.com’s refreshed standings. Formula1.com’s race report calls this Antonelli’s 10th win of the season and says debris damage denied Russell a chance to challenge. In later interviews, Antonelli said he offered to let Russell past to protect Russell’s position in the Drivers’ standings; Mercedes decided against it, and Russell said he would not have accepted a swap. Russell heads to Abu Dhabi seven points ahead of Hamilton and eight ahead of Norris.",
+      "summary": "FIA Document 50 publishes the final 57-lap Qatar Race classification: Kimi Antonelli won in 1:23:58.209, 31.476 seconds ahead of George Russell, with Oscar Piastri third at +33.017s. The table lists 19 classified finishers and three not classified (Fernando Alonso, Lance Stroll and Arvid Lindblad); Antonelli set fastest lap in 1:25.407 on lap 37. Document 51’s four substantive points pages show post-Qatar Drivers’ totals of Antonelli 427, Verstappen 316, Russell 282, Hamilton 275 and Norris 274; Constructors’ totals are Mercedes 709, Ferrari 531, Red Bull and McLaren 456 each, Racing Bulls 116 and Alpine 87. These figures match Formula1.com’s refreshed standings. Formula1.com’s race report calls this Antonelli’s 10th win of the season and says debris damage denied Russell a chance to challenge. Its Ferrari report says Hamilton lost a position after a steering-wheel issue as the VSC ended, Leclerc lost time to a slow pit stop, and Ferrari’s sixth and seventh secured second in the Constructors’ Championship. In later interviews, Antonelli said he offered to let Russell past to protect Russell’s position in the Drivers’ standings; Mercedes decided against it, and Russell said he would not have accepted a swap. Russell heads to Abu Dhabi seven points ahead of Hamilton and eight ahead of Norris.",
       "why_it_matters": "The final FIA classification replaces the provisional result and confirms the top-three order; the FIA points sheet verifies the post-Qatar totals. Do not describe the race result as provisional.",
       "sources": [
         {
           "label": "Formula1.com Qatar race report, 29 November",
           "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+        },
+        {
+          "label": "Formula1.com on Hamilton and Leclerc's Qatar issues and Ferrari securing P2, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc"
         },
         {
           "label": "Formula1.com official Qatar Race Result, checked 29 November 20:05 UTC",

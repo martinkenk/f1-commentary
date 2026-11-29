@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T20:20:29Z",
-  "expires_at": "2026-11-30T20:20:29Z",
+  "reviewed_at": "2026-11-29T20:25:30Z",
+  "expires_at": "2026-11-30T20:25:30Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -89,6 +89,27 @@
         {
           "label": "FIA Document 51 Championship Points, drivers, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "topic": "Team relations",
+      "title": "Ferrari secure second in Constructors after Qatar setbacks",
+      "date": "2026-11-29",
+      "summary": "Formula1.com reports Hamilton lost a position after a steering-wheel issue as the Virtual Safety Car ended; Leclerc later lost time to a slow pit stop, and the pair were asked to hold sixth and seventh. Their result secured Ferrari second in the Teams' Championship, with 531 points versus 456 each for Red Bull and McLaren. Hamilton called the final quarter painful; Leclerc said Ferrari lacked pace and still had work to do. These are attributed race accounts, not measured time-loss estimates.",
+      "why_it_matters": "Ferrari's runner-up position is settled; focus Abu Dhabi coverage on the remaining championship positions and keep reported race issues attributed.",
+      "sources": [
+        {
+          "label": "Formula1.com on Hamilton and Leclerc's Qatar issues and Ferrari securing P2, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc"
+        },
+        {
+          "label": "Formula1.com official 2026 Teams' standings after Qatar",
+          "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "FIA Document 51 Championship Points, constructors, page 4",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=4"
         }
       ]
     }

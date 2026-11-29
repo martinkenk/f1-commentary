@@ -513,6 +513,8 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("10th win of the season", session["summary"])
         self.assertIn("31.476 seconds ahead of George Russell", session["summary"])
         self.assertIn("Oscar Piastri third", session["summary"])
+        self.assertIn("Ferrari’s sixth and seventh secured second",
+                      session["summary"])
         self.assertIn("final 57-lap", session["summary"].casefold())
         self.assertNotIn("provisional", session["summary"].casefold())
         self.assertIn("57-lap", session["summary"])
@@ -531,6 +533,12 @@ class GPParityTests(unittest.TestCase):
             "2026_qatar_grand_prix_-_championship_points.pdf"
         )
         briefing_sources = {source["url"] for source in session["sources"]}
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run."
+            "4ynulgN6A4Ktl7SLfdA0kc",
+            briefing_sources,
+        )
         self.assertIn(final_race_url + "#page=2", briefing_sources)
         self.assertIn(championship_points_url + "#page=2", briefing_sources)
         review = json.loads(
