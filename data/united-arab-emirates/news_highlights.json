@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T20:25:30Z",
-  "expires_at": "2026-11-30T20:25:30Z",
+  "reviewed_at": "2026-11-29T20:33:24Z",
+  "expires_at": "2026-11-30T20:33:24Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -23,10 +23,10 @@
     },
     {
       "topic": "Constructors' standings",
-      "title": "Racing Bulls secure fifth in the Teams' Championship after Qatar",
+      "title": "Racing Bulls hold fifth, but Alpine can still catch them in Abu Dhabi",
       "date": "2026-11-29",
-      "summary": "The official Teams' standings after Qatar show Racing Bulls on 116 points and Alpine on 87. With 29 points between them and a conventional Abu Dhabi race worth at most 25, Racing Bulls have secured fifth place; the finale cannot change that position.",
-      "why_it_matters": "Do not present the fifth-place Teams' fight as still open; use the finale to focus on positions that remain mathematically undecided.",
+      "summary": "The official Teams' standings after Qatar show Racing Bulls on 116 points and Alpine on 87, a 29-point gap. Abu Dhabi has no Formula 1 Sprint, and one team can score up to 43 points in a Grand Prix (25 for a win plus 18 for second). Alpine can still pass if it outscores Racing Bulls by at least 30; fifth is not yet secured.",
+      "why_it_matters": "Keep fifth place open in the preview: Alpine can still take it with a 30-point swing, so the finale can decide the position.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams' standings after Qatar",
@@ -45,8 +45,12 @@
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=4"
         },
         {
-          "label": "Abu Dhabi schedule, conventional weekend",
-          "url": "https://martinkenk.github.io/f1-commentary/united-arab-emirates/schedule.html"
+          "label": "Formula1.com official 2026 Abu Dhabi weekend timetable",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+        },
+        {
+          "label": "Formula1.com guide to Constructors' points",
+          "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
         }
       ]
     },

@@ -122,6 +122,31 @@ class GPParityTests(unittest.TestCase):
         self.assertNotIn("Unresolved FIA classification footnote mismatch", notes)
         self.assertIn(content_las_vegas.LECLERC_PENALTY_REPORT, notes)
 
+    def test_abu_dhabi_constructors_fifth_place_remains_mathematically_open(self):
+        briefing = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json").read_text()
+        )
+        item = next(item for item in briefing["items"]
+                    if item["topic"] == "Constructors' standings")
+        self.assertIn("Racing Bulls on 116 points and Alpine on 87", item["summary"])
+        self.assertIn("no Formula 1 Sprint", item["summary"])
+        self.assertIn("up to 43 points", item["summary"])
+        self.assertIn("at least 30", item["summary"])
+        self.assertIn("fifth is not yet secured", item["summary"])
+        sources = {source["url"] for source in item["sources"]}
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "the-beginners-guide-to-the-f1-constructors-championship."
+            "66nTfWSqrUYv3bnbosPkHV",
+            sources,
+        )
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "formula-1-etihad-airways-abu-dhabi-grand-prix-2026."
+            "5mmDojxBdiltjPgeIxAKOq",
+            sources,
+        )
+
     def test_abu_dhabi_published_compounds_and_race_seat_replace_stale_placeholders(self):
         ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
