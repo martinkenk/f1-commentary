@@ -124,5 +124,19 @@
     "identity_status": "named",
     "identity_version": 1,
     "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf"
+  },
+  {
+    "doc": "Doc 47",
+    "no": "",
+    "driver": "Gabriel Bortoleto; Fernando Alonso; Isack Hadjar; Lance Stroll; Oscar Piastri; Alexander Albon; Pierre Gasly; Valtteri Bottas; George Russell; Rafael Camara",
+    "team": "",
+    "session": "Race",
+    "fact": "The F1 Cars below did not use the track at turns 4, 5, 10, 13, 14 and 15.",
+    "outcome": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "kind": "note",
+    "source_pdf": "2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf",
+    "identity_status": "named",
+    "identity_version": 1,
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_race_deleted_lap_times.pdf"
   }
 ]
