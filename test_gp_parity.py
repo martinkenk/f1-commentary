@@ -254,6 +254,11 @@ class GPParityTests(unittest.TestCase):
             self.assertIn("no mass or separate finding about that weighing", body)
             self.assertIn("Documents 25 and 37", body)
             self.assertIn("pressure measurements or car weights", body)
+            self.assertIn(content_qatar.FIA_QATAR_RACE_SCRUTINEERING, body)
+            self.assertIn("FIA Document 49, race scrutineering", body)
+            self.assertIn("0.7-litre sample", body)
+            self.assertIn("minimum 770 kg weight", body)
+            self.assertIn("not a reported defect or power-unit change", body)
         powerunit = " ".join(pages["powerunit"]["body"].split())
         for team, version in (
             ("McLaren Mastercard F1 Team", "SR1844"),
@@ -565,7 +570,12 @@ class GPParityTests(unittest.TestCase):
             coverage_review["fia_sha256"][content_qatar.FIA_QATAR_STROLL_DECISION],
             "db8924a10443c24328633ec924f182c19c4d879e7c41f19ab2bb39edf787a3be",
         )
+        self.assertEqual(
+            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_RACE_SCRUTINEERING],
+            "cc6963735b1b477bb361cb5105749ef376ecd1c9efe33494d9f118b253c9eaa2",
+        )
         self.assertIn("FIA Documents 46 and 47", coverage_review["basis"])
+        self.assertIn("FIA Document 49", coverage_review["basis"])
         self.assertIn(content_qatar.QATAR_STARTING_GRID,
                       {s["url"] for s in qualifying["sources"]})
         self.assertIn("Antonelli had asked Mercedes to send him out later",

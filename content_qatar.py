@@ -192,6 +192,10 @@ FIA_QATAR_P3_QUALIFYING_SCRUTINEERING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_p3_and_qualifying_scrutineering.pdf"
 )
+FIA_QATAR_RACE_SCRUTINEERING = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_race_scrutineering.pdf"
+)
 QATAR_RACE_WEEK_STORYLINES = (
     "https://www.formula1.com/en/latest/article/"
     "its-race-week-5-storylines-were-excited-about-ahead-of-the-2026-qatar-grand-prix."
@@ -1483,7 +1487,17 @@ change or performance claim.
 <a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=1">Document 25, page 1</a> ·
 <a href="{FIA_QATAR_FP1_FP2_SCRUTINEERING}#page=4">page 4</a> ·
 <a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=1">Document 37, page 1</a> ·
-<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=4">page 4</a>.</p>"""
+<a href="{FIA_QATAR_P3_QUALIFYING_SCRUTINEERING}#page=4">page 4</a>.</p>
+<p><strong>FIA Document 49, race scrutineering:</strong> The Technical
+Delegate's post-race report covers checks including floor and plank wear,
+fuel, energy and power-unit systems. It says all car weights and items checked
+complied with the 2026 FIA Formula One Technical Regulations. Car 27 had
+enough fuel for a 0.7-litre sample plus the fuel needed to return to the pits,
+and its minimum 770 kg weight was respected throughout the race. These are
+compliance findings, not a reported defect or power-unit change.
+<a href="{FIA_QATAR_RACE_SCRUTINEERING}#page=1">Document 49, page 1</a> ·
+<a href="{FIA_QATAR_RACE_SCRUTINEERING}#page=2">page 2</a> ·
+<a href="{FIA_QATAR_RACE_SCRUTINEERING}#page=5">page 5</a>.</p>"""
     ecu_version_table = f"""<h3>FIA Standard ECU system versions</h3>
 <p>Document 37 lists the versions used during qualifying. These identifiers
 describe standard ECU software, not power-unit element counts.</p>
