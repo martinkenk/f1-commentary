@@ -118,6 +118,20 @@ class BriefingTests(unittest.TestCase):
         self.assertEqual([item["title"] for item in upcoming],
                          [preview["title"]])
 
+    def test_review_fingerprint_uses_saved_session_results(self):
+        preview = article("What To Watch For: tyre limits in the Italian GP",
+                          "https://example.org/preview", "2026-09-05")
+        winner = article("Driver wins Italian GP", "https://example.org/win", "2026-09-06")
+        feed = [preview, winner]
+        (self.directory / "news_auto.json").write_text(json.dumps(feed))
+        ctx = dict(CTX, race_date="2026-09-06")
+        completed = [{"label": "Race"}]
+        with patch("session_results.results", return_value=completed):
+            reviewed = briefing.review_fingerprint(ctx, self.directory, NOW)
+        expected = briefing.fingerprint(feed, dict(ctx, results=completed), NOW)
+        self.assertEqual(reviewed, expected)
+        self.assertNotEqual(reviewed, briefing.fingerprint(feed, ctx, NOW))
+
     def test_bad_curated_data_is_not_silently_replaced(self):
         self.record["items"][0]["sources"][0]["url"] = "javascript:alert(1)"
         self.write()

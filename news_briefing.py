@@ -176,6 +176,17 @@ def select(ctx, directory, now=None):
             "notice": reason}
 
 
+def review_fingerprint(ctx, directory, now=None):
+    """Fingerprint the same session-aware feed that the rendered page uses."""
+    import session_results
+
+    now = (now or datetime.datetime.now(UTC)).astimezone(UTC)
+    context = dict(ctx)
+    context["results"] = session_results.results(context, now)
+    records = _read(Path(directory) / "news_auto.json", list)
+    return fingerprint(records, context, now)
+
+
 def _render_cards(items):
     escape = html.escape
     cards = []
@@ -242,5 +253,5 @@ if __name__ == "__main__":
     context = next((gp for gp in build.season_gps() if gp["dir"] == args.gp), None)
     if context is None:
         parser.error(f"Unknown GP: {args.gp}")
-    feed = _read(Path(build.ROOT) / "data" / args.gp / "news_auto.json", list)
-    print(fingerprint(feed, context, datetime.datetime.now(UTC)))
+    directory = Path(build.ROOT) / "data" / args.gp
+    print(review_fingerprint(context, directory))
