@@ -5,7 +5,7 @@
     "results_slug": "qatar",
     "gp": "qatar"
   },
-  "checked_at": "2026-11-29T17:41:35+00:00",
+  "checked_at": "2026-11-29T17:55:55+00:00",
   "sessions": [
     {
       "label": "Practice 1",
@@ -196,7 +196,7 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/1",
-      "fetched_at": "2026-11-29T17:41:35+00:00",
+      "fetched_at": "2026-11-29T17:55:55+00:00",
       "session_start": "2026-11-27T16:30:00+03:00",
       "retained": false
     },
@@ -389,7 +389,7 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/2",
-      "fetched_at": "2026-11-29T17:41:35+00:00",
+      "fetched_at": "2026-11-29T17:55:55+00:00",
       "session_start": "2026-11-27T20:00:00+03:00",
       "retained": false
     },
@@ -582,7 +582,7 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/practice/3",
-      "fetched_at": "2026-11-29T17:41:35+00:00",
+      "fetched_at": "2026-11-29T17:55:55+00:00",
       "session_start": "2026-11-28T17:30:00+03:00",
       "retained": false
     },
@@ -821,7 +821,7 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
-      "fetched_at": "2026-11-29T17:41:35+00:00",
+      "fetched_at": "2026-11-29T17:55:55+00:00",
       "session_start": "2026-11-28T21:00:00+03:00",
       "retained": false
     },
@@ -991,8 +991,224 @@
         ]
       ],
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/starting-grid",
-      "fetched_at": "2026-11-29T17:41:35+00:00",
+      "fetched_at": "2026-11-29T17:55:55+00:00",
       "session_start": "2026-11-28T22:00:00+03:00",
+      "retained": false
+    },
+    {
+      "label": "Race",
+      "headers": [
+        "Pos.",
+        "No.",
+        "Driver",
+        "Team",
+        "Laps",
+        "Time / Retired",
+        "Pts."
+      ],
+      "rows": [
+        [
+          "1",
+          "12",
+          "Kimi Antonelli ANT",
+          "Mercedes",
+          "57",
+          "1:23:58.209",
+          "25"
+        ],
+        [
+          "2",
+          "63",
+          "George Russell RUS",
+          "Mercedes",
+          "57",
+          "+31.476s",
+          "18"
+        ],
+        [
+          "3",
+          "81",
+          "Oscar Piastri PIA",
+          "McLaren",
+          "57",
+          "+33.017s",
+          "15"
+        ],
+        [
+          "4",
+          "3",
+          "Max Verstappen VER",
+          "Red Bull Racing",
+          "57",
+          "+34.254s",
+          "12"
+        ],
+        [
+          "5",
+          "1",
+          "Lando Norris NOR",
+          "McLaren",
+          "57",
+          "+39.131s",
+          "10"
+        ],
+        [
+          "6",
+          "44",
+          "Lewis Hamilton HAM",
+          "Ferrari",
+          "57",
+          "+57.518s",
+          "8"
+        ],
+        [
+          "7",
+          "16",
+          "Charles Leclerc LEC",
+          "Ferrari",
+          "57",
+          "+58.001s",
+          "6"
+        ],
+        [
+          "8",
+          "6",
+          "Isack Hadjar HAD",
+          "Red Bull Racing",
+          "57",
+          "+59.323s",
+          "4"
+        ],
+        [
+          "9",
+          "30",
+          "Liam Lawson LAW",
+          "Racing Bulls",
+          "56",
+          "+1 lap",
+          "2"
+        ],
+        [
+          "10",
+          "5",
+          "Gabriel Bortoleto BOR",
+          "Audi",
+          "56",
+          "+1 lap",
+          "1"
+        ],
+        [
+          "11",
+          "87",
+          "Oliver Bearman BEA",
+          "Haas F1 Team",
+          "56",
+          "+1 lap",
+          "0"
+        ],
+        [
+          "12",
+          "27",
+          "Nico Hulkenberg HUL",
+          "Audi",
+          "56",
+          "+1 lap",
+          "0"
+        ],
+        [
+          "13",
+          "43",
+          "Franco Colapinto COL",
+          "Alpine",
+          "56",
+          "+1 lap",
+          "0"
+        ],
+        [
+          "14",
+          "10",
+          "Pierre Gasly GAS",
+          "Alpine",
+          "56",
+          "+1 lap",
+          "0"
+        ],
+        [
+          "15",
+          "55",
+          "Carlos Sainz SAI",
+          "Williams",
+          "56",
+          "+1 lap",
+          "0"
+        ],
+        [
+          "16",
+          "51",
+          "Rafael Camara CAM",
+          "Haas F1 Team",
+          "56",
+          "+1 lap",
+          "0"
+        ],
+        [
+          "17",
+          "23",
+          "Alexander Albon ALB",
+          "Williams",
+          "55",
+          "+2 laps",
+          "0"
+        ],
+        [
+          "18",
+          "11",
+          "Sergio Perez PER",
+          "Cadillac",
+          "55",
+          "+2 laps",
+          "0"
+        ],
+        [
+          "19",
+          "77",
+          "Valtteri Bottas BOT",
+          "Cadillac",
+          "54",
+          "+3 laps",
+          "0"
+        ],
+        [
+          "NC",
+          "14",
+          "Fernando Alonso ALO",
+          "Aston Martin",
+          "34",
+          "DNF",
+          "0"
+        ],
+        [
+          "NC",
+          "18",
+          "Lance Stroll STR",
+          "Aston Martin",
+          "25",
+          "DNF",
+          "0"
+        ],
+        [
+          "NC",
+          "41",
+          "Arvid Lindblad LIN",
+          "Racing Bulls",
+          "12",
+          "DNF",
+          "0"
+        ]
+      ],
+      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+      "fetched_at": "2026-11-29T17:55:55+00:00",
+      "session_start": "2026-11-29T19:00:00+03:00",
       "retained": false
     }
   ],
@@ -1024,10 +1240,8 @@
     },
     {
       "label": "Race",
-      "state": "pending",
-      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-      "error": "Official classification table is not published",
-      "retained": false
+      "state": "available",
+      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
     }
   ]
 }
