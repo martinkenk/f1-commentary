@@ -834,13 +834,39 @@ class GPParityTests(unittest.TestCase):
         overview = " ".join(pages["overview"]["body"].split())
         penalties = " ".join(pages["penalties"]["body"].split())
         notes = " ".join(pages["notes"]["body"].split())
-        self.assertIn("Qatar Race: provisional classification", overview)
+        self.assertIn("Qatar Race: final classification", overview)
+        self.assertNotIn("Qatar Race: provisional classification", overview)
         for driver in ("Kimi Antonelli ANT", "George Russell RUS", "Oscar Piastri PIA"):
             self.assertIn(driver, overview)
         self.assertIn(content_qatar.QATAR_RACE_RESULT, overview)
         self.assertIn(
+            content_qatar.FIA_QATAR_FINAL_RACE_CLASSIFICATION + "#page=2",
+            overview,
+        )
+        self.assertIn(
             content_qatar.FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION + "#page=2",
             overview,
+        )
+        self.assertIn(content_qatar.FIA_QATAR_CHAMPIONSHIP_POINTS + "#page=2", overview)
+        self.assertIn(content_qatar.FIA_QATAR_CHAMPIONSHIP_POINTS + "#page=3", overview)
+        self.assertIn("he retired after 12 laps with damage", overview)
+        self.assertIn(content_qatar.QATAR_RACING_BULLS_CONTACT, overview)
+        self.assertIn("Stewards: no further action on Lawson–Lindblad contact", penalties)
+        self.assertIn(content_qatar.QATAR_RACING_BULLS_CONTACT, penalties)
+        self.assertIn("six stints at the 27-lap cap", overview)
+        self.assertIn(
+            "Qatar Race: observed tyre strategy",
+            " ".join(pages["tyres"]["body"].split()),
+        )
+        self.assertIn(content_qatar.QATAR_PIRELLI_RACE_REPORT, pages["tyres"]["body"])
+        review = json.loads(
+            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
+        )
+        strategy_review = review["race_strategy"]
+        self.assertIn(content_qatar.QATAR_PIRELLI_RACE_REPORT, strategy_review["sources"])
+        self.assertIn(
+            "all three podium drivers first stopped on lap 11",
+            strategy_review["basis"],
         )
         self.assertIn("14 lap-time deletions", penalties)
         self.assertIn("one entry marked PIT", penalties)

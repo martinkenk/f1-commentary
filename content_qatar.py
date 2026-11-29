@@ -19,6 +19,14 @@ PIRELLI_TYRE_LIMIT = "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-c
 QATAR_PIRELLI_QUALIFYING_STRATEGY = (
     "https://press.pirelli.com/mercedes-lock-out-front-row-at-lusail-where-tyre-wear-will-drive-strategy/"
 )
+QATAR_PIRELLI_RACE_REPORT = (
+    "https://press.pirelli.com/antonelli-claims-tenth-win-of-the-season-in-qatar/"
+)
+QATAR_RACING_BULLS_CONTACT = (
+    "https://www.formula1.com/en/latest/article/"
+    "a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp."
+    "4tmtUZKAYLopoDac84M87o"
+)
 QATAR_TYRE_RACE_AVAILABILITY = (
     "https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/"
 )
@@ -60,6 +68,14 @@ QATAR_RACE_RESULT = (
 FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_provisional_race_classification.pdf"
+)
+FIA_QATAR_FINAL_RACE_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_final_race_classification.pdf"
+)
+FIA_QATAR_CHAMPIONSHIP_POINTS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_qatar_grand_prix_-_championship_points.pdf"
 )
 FIA_QATAR_RACE_DELETED_LAP_TIMES = (
     "https://www.fia.com/system/files/decision-document/"
@@ -1668,15 +1684,57 @@ or sporting penalty.
                 f"<li>{html.escape(driver)}</li>" for _position, driver in podium
             )
             race_result_summary = card(
-                "Qatar Race: provisional classification",
-                f"""<p>FIA Document 46's Provisional Race Classification lists:</p>
+                "Qatar Race: final classification",
+                f"""<p>FIA Document 50's Final Race Classification confirms:</p>
 <ol>{podium_html}</ol>
 <p><a href="{QATAR_RACE_RESULT}">Formula1.com Race Result</a> ·
+<a href="{FIA_QATAR_FINAL_RACE_CLASSIFICATION}#page=2">
+FIA Document 50, page 2</a> ·
 <a href="{FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION}#page=2">
-FIA Document 46, page 2</a>.</p>""",
+earlier provisional Document 46</a>.</p>
+<p>FIA Document 51's visually checked championship-points table agrees with
+Formula1.com's current standings after Qatar: Antonelli 427, Verstappen 316
+and Russell 282; Mercedes 709, Ferrari 531, Red Bull and McLaren 456 each.
+<a href="{FIA_QATAR_CHAMPIONSHIP_POINTS}#page=2">FIA Document 51, driver points</a> ·
+<a href="{FIA_QATAR_CHAMPIONSHIP_POINTS}#page=3">constructor points</a> ·
+<a href="https://www.formula1.com/en/results/2026/drivers">official drivers' standings</a> ·
+<a href="https://www.formula1.com/en/results/2026/team">official teams' standings</a>.</p>
+<p><strong>Opening-lap incident:</strong> Formula1.com reports that contact between
+Liam Lawson and Arvid Lindblad sent Lindblad into the gravel; he retired after
+12 laps with damage, and the Stewards took no further action.
+<a href="{QATAR_RACING_BULLS_CONTACT}">Race incident report</a>.</p>
+<p><strong>Pirelli's race review:</strong> no Soft was used; every driver who
+finished made two stops, and the six stints at the 27-lap cap were all C1 Hard.
+The podium's first stops were on lap 11 under VSC. Antonelli and Russell later
+used a second C1 set, while Piastri finished on C2.
+<a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli's 29 November race report</a>.</p>""",
                 "bi-flag-checkered",
+                "accent",
+            )
+            contact_review = card(
+                "Stewards: no further action on Lawson–Lindblad contact",
+                f"""<p>Formula1.com reports that the Stewards reviewed the opening-lap
+contact between Liam Lawson and Arvid Lindblad and took no further action.
+Lindblad retired after 12 laps with damage sustained in the contact.
+<a href="{QATAR_RACING_BULLS_CONTACT}">Formula1.com incident report, 29 November</a>.</p>""",
+                "bi-flag",
+                "accent",
+            )
+            observed_strategy = card(
+                "Qatar Race: observed tyre strategy",
+                f"""<p>Pirelli reports that no Softs were used; every driver who
+reached the chequered flag made two stops, and the six stints that reached the
+27-lap limit were all on the C1 Hard. All three podium finishers made their
+first stop on lap 11 under the Virtual Safety Car. Antonelli and Russell then
+used a second C1 set, while Piastri finished on C2; Pirelli says its fastest
+strategy was based on two Hard sets. These are observed race details, distinct
+from the pre-race strategy windows below.
+<a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli's 29 November race report</a>.</p>""",
+                "bi-stopwatch",
                 "accent",
             )
             pages["overview"]["body"] = race_result_summary + pages["overview"]["body"]
             pages["notes"]["body"] = race_result_summary + pages["notes"]["body"]
+            pages["tyres"]["body"] = observed_strategy + pages["tyres"]["body"]
+            pages["penalties"]["body"] = contact_review + pages["penalties"]["body"]
     return pages

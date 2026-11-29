@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-11-29T20:25:30Z",
-  "expires_at": "2026-11-30T20:25:30Z",
+  "reviewed_at": "2026-11-29T21:02:40Z",
+  "expires_at": "2026-11-30T09:02:40Z",
   "through_session": "Race",
-  "feed_fingerprint": "da9f1952cfc5cb085a3984cec7067cf217b0c568f4035fac759f75e8ea3be3eb",
+  "feed_fingerprint": "60733156b1eba5cae9a84bf9b48f60f47ce758c0b80cb3eb6ca4c752253fc950",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Antonelli wins Qatar as FIA publishes the final classification and points",
       "date": "2026-11-29",
-      "summary": "FIA Document 50 publishes the final 57-lap Qatar Race classification: Kimi Antonelli won in 1:23:58.209, 31.476 seconds ahead of George Russell, with Oscar Piastri third at +33.017s. The table lists 19 classified finishers and three not classified (Fernando Alonso, Lance Stroll and Arvid Lindblad); Antonelli set fastest lap in 1:25.407 on lap 37. Document 51’s four substantive points pages show post-Qatar Drivers’ totals of Antonelli 427, Verstappen 316, Russell 282, Hamilton 275 and Norris 274; Constructors’ totals are Mercedes 709, Ferrari 531, Red Bull and McLaren 456 each, Racing Bulls 116 and Alpine 87. These figures match Formula1.com’s refreshed standings. Formula1.com’s race report calls this Antonelli’s 10th win of the season and says debris damage denied Russell a chance to challenge. Its Ferrari report says Hamilton lost a position after a steering-wheel issue as the VSC ended, Leclerc lost time to a slow pit stop, and Ferrari’s sixth and seventh secured second in the Constructors’ Championship. In later interviews, Antonelli said he offered to let Russell past to protect Russell’s position in the Drivers’ standings; Mercedes decided against it, and Russell said he would not have accepted a swap. Russell heads to Abu Dhabi seven points ahead of Hamilton and eight ahead of Norris.",
+      "summary": "FIA Document 50 publishes the final 57-lap Qatar Race classification: Kimi Antonelli won in 1:23:58.209, 31.476 seconds ahead of George Russell, with Oscar Piastri third at +33.017s. The table lists 19 classified finishers and three not classified (Fernando Alonso, Lance Stroll and Arvid Lindblad); Antonelli set fastest lap in 1:25.407 on lap 37. Document 51’s four substantive points pages show post-Qatar Drivers’ totals of Antonelli 427, Verstappen 316, Russell 282, Hamilton 275 and Norris 274; Constructors’ totals are Mercedes 709, Ferrari 531, Red Bull and McLaren 456 each, Racing Bulls 116 and Alpine 87. These figures match Formula1.com’s refreshed standings. Formula1.com’s race report calls this Antonelli’s 10th win of the season and says debris damage denied Russell a chance to challenge. Its Ferrari report says Hamilton lost a position after a steering-wheel issue as the VSC ended, Leclerc lost time to a slow pit stop, and Ferrari’s sixth and seventh secured second in the Constructors’ Championship. Antonelli said he offered Russell the win, but Wolff said the team had not asked him to do so. Wolff said he halted their early battle when it became too close to protect Mercedes’ 1–2, after which they were free to race. Russell can no longer catch Verstappen for P2 and can secure P3 in Abu Dhabi; he is seven points ahead of Hamilton and eight ahead of Norris. Formula1.com later reported that opening-lap contact between Liam Lawson and Arvid Lindblad sent Lindblad into the gravel; he retired after 12 laps with damage, and the Stewards reviewed the incident with no further action.",
       "why_it_matters": "The final FIA classification replaces the provisional result and confirms the top-three order; the FIA points sheet verifies the post-Qatar totals. Do not describe the race result as provisional.",
       "sources": [
         {
@@ -36,8 +36,8 @@
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=2"
         },
         {
-          "label": "FIA Document 51 Championship Points, constructors, pages 4–5",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=4"
+          "label": "FIA Document 51 Championship Points, constructors, page 3",
+          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=3"
         },
         {
           "label": "Formula1.com 2026 Drivers’ standings, checked after Qatar at 20:05 UTC",
@@ -54,6 +54,18 @@
         {
           "label": "Formula1.com on Russell’s response, 29 November",
           "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
+        },
+        {
+          "label": "Formula1.com on Wolff's intervention in the Mercedes battle, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr"
+        },
+        {
+          "label": "Formula1.com on Lawson–Lindblad contact and the stewards’ no-further-action outcome, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o"
+        },
+        {
+          "label": "The Race Qatar race result, 29 November",
+          "url": "https://www.the-race.com/formula-1/f1-2026-qatar-grand-prix-race-result-with-post-race-penalties/"
         }
       ]
     },
@@ -210,9 +222,9 @@
     },
     {
       "topic": "Tyres",
-      "title": "Pirelli’s pre-race Qatar graphic mapped possible tyre strategies",
+      "title": "Pirelli’s post-race report separates observed stints from pre-race strategy windows",
       "date": "2026-11-29",
-      "summary": "Pre-race context: The Race reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. Several teams asked Pirelli to lower the 27-lap cap, but after laboratory analysis Pirelli said no data justified a change. Its 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium, without order or lap windows. The complete Pirelli graphic reproduced by Coffee Corner Motorsport shows three possible routes: C2–C1–C1 with stops L15–21/L34–40; C2–C1–C2 with L16–22/L36–42; and C3–C1–C2 with L10–16/L30–36. The article calls the first route fastest and separately describes an L3 Safety Car scenario; L3 is not printed as a graphic stop window. The separate race-sets chart shows all 22 drivers in its new/used C1, C2 and C3 categories; its image-bound counts were visually reviewed and checked against the official grid. Formula1.com’s strategy guide remains access-restricted beyond its public opening; no protected access was attempted. These routes are pre-race projections, not observed race stints. Pirelli’s newsroom search for the 2026 Qatar Grand Prix, checked at 18:19 UTC, surfaced the Friday and Saturday reports but no post-race strategy analysis; actual stints are not inferred here.",
+      "summary": "Pre-race context: The Race reported localized front-left wear indicators at 100% after 15 practice laps; that is an indicator reading, not whole-tyre failure. Several teams asked Pirelli to lower the 27-lap cap, but after laboratory analysis Pirelli said no data justified a change. Its 28 November report says the strongest simulation on paper uses two C1 Hard stints and one C2 Medium, without order or lap windows. The complete Pirelli graphic reproduced by Coffee Corner Motorsport shows three possible routes: C2–C1–C1 with stops L15–21/L34–40; C2–C1–C2 with L16–22/L36–42; and C3–C1–C2 with L10–16/L30–36. The article calls the first route fastest and separately describes an L3 Safety Car scenario; L3 is not printed as a graphic stop window. The separate race-sets chart shows all 22 drivers in its new/used C1, C2 and C3 categories; its image-bound counts were visually reviewed and checked against the official grid. Formula1.com’s strategy guide remains access-restricted beyond its public opening; no protected access was attempted. These routes are pre-race projections, not observed race stints. Pirelli’s 29 November race report confirms that no Softs were used, every finisher made two stops, six stints reached the 27-lap cap on C1 Hard, and all three podium drivers first stopped on lap 11 under the VSC. Antonelli and Russell fitted another C1 at their final stops, while Piastri chose C2 because no new Hard remained; Pirelli identifies two Hard sets as the fastest strategy. These observed outcomes are distinct from the pre-race route windows above.",
       "why_it_matters": "The 57-lap distance and 27-lap maximum require at least two stops in the pre-race model, but the printed routes are not observed stints. The 22-driver race-set counts are verified against the unchanged chart image hash; keep that inventory separate from actual race strategy.",
       "sources": [
         {
@@ -260,8 +272,8 @@
           "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT"
         },
         {
-          "label": "Pirelli newsroom search for the 2026 Qatar Grand Prix, checked 29 November 18:19 UTC",
-          "url": "https://press.pirelli.com/?h=1&t=2026%20qatar%20grand%20prix"
+          "label": "Pirelli Qatar race report, 29 November",
+          "url": "https://press.pirelli.com/antonelli-claims-tenth-win-of-the-season-in-qatar/"
         }
       ]
     }
