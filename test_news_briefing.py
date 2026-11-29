@@ -105,6 +105,19 @@ class BriefingTests(unittest.TestCase):
             article("Madrid circuit challenges", "https://example.org/madrid")], ctx, NOW)
         self.assertEqual([item["title"] for item in items], ["Driver wins Italian GP"])
 
+    def test_completed_event_drops_its_own_pre_race_preview(self):
+        preview = article(
+            "What To Watch For in the 2026 Qatar Grand Prix: Tyre limits, and can anyone stop Mercedes?",
+            "https://example.org/qatar-preview", "2026-09-05")
+        ctx = dict(CTX, race_date="2026-09-06", results=[{"label": "Race"}])
+        items = briefing.automatic_items([
+            preview, article("Driver wins Italian GP", date="2026-09-06")], ctx, NOW)
+        self.assertEqual([item["title"] for item in items], ["Driver wins Italian GP"])
+
+        upcoming = briefing.automatic_items([preview], CTX, NOW)
+        self.assertEqual([item["title"] for item in upcoming],
+                         [preview["title"]])
+
     def test_bad_curated_data_is_not_silently_replaced(self):
         self.record["items"][0]["sources"][0]["url"] = "javascript:alert(1)"
         self.write()

@@ -87,11 +87,17 @@ def candidates(records, ctx, now):
     race_date = datetime.date.fromisoformat(ctx["race_date"])
     end = min(now.date(), race_date + datetime.timedelta(days=2))
     start = max(end - datetime.timedelta(days=7), race_date - datetime.timedelta(days=10))
+    race_completed = any(
+        block.get("label") == "Race" for block in ctx.get("results", [])
+        if isinstance(block, dict)
+    )
     selected = []
     urls = set()
     for record in records:
         title = record.get("title", "")
         if not isinstance(title, str) or PROMOTIONS.search(title):
+            continue
+        if race_completed and re.search(r"\b(?:preview|what to watch for)\b", title, re.I):
             continue
         raw_date = record.get("date")
         if not raw_date:
