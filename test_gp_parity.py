@@ -549,7 +549,10 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("10th win of the season", session["summary"])
         self.assertIn("31.476 seconds", session["summary"])
         self.assertIn("Russell started from pole", session["summary"])
-        self.assertIn("The final classification is available", session["why_it_matters"])
+        self.assertIn("Verstappen said debris", session["summary"])
+        self.assertIn("Hadjar reported a damaged front wing", session["summary"])
+        self.assertIn("could not pinpoint their cause", session["summary"])
+        self.assertIn("tie with McLaren for third", session["why_it_matters"])
         session_sources = {source["url"] for source in session["sources"]}
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
@@ -559,6 +562,12 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn(
             "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+            session_sources,
+        )
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp."
+            "3XStNIU82DrcciAJSGb8de",
             session_sources,
         )
         self.assertNotIn(

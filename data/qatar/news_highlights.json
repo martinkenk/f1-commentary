@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-11-29T22:29:18Z",
-  "expires_at": "2026-11-30T06:29:18Z",
+  "reviewed_at": "2026-11-29T23:22:10Z",
+  "expires_at": "2026-11-30T06:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "54ffc4894de9c25946ffdd96adb9e199d0e27c02fb7d4655a7860be71fbc7565",
   "items": [
     {
       "topic": "Session outcome",
-      "title": "Antonelli wins Qatar as Russell loses ground after debris damages his Mercedes",
+      "title": "Antonelli wins after debris damage blunts Russell and Red Bull",
       "date": "2026-11-29",
-      "summary": "Kimi Antonelli took his 10th win of the season by 31.476 seconds. George Russell started from pole and led into the second half despite damage from debris; a long second stop then cost him the lead.",
-      "why_it_matters": "The final classification is available; this replaces pre-race projections with the race outcome.",
+      "summary": "Kimi Antonelli took his 10th win of the season by 31.476 seconds. George Russell started from pole and led into the second half before damage and a long second stop cost him. Max Verstappen said debris after Isack Hadjar ran wide damaged his front wing and sidepod; Hadjar reported a damaged front wing and further problems but could not pinpoint their cause.",
+      "why_it_matters": "The damage context helps explain Red Bull's P4/P8 and its tie with McLaren for third entering Abu Dhabi; keep Hadjar's damage cause uncertain.",
       "sources": [
         {
           "label": "Formula1.com Qatar race report, 29 November",
@@ -18,6 +18,10 @@
         {
           "label": "Formula1.com official Qatar Race Result",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "Formula1.com on Verstappen and Hadjar's Qatar damage, 29 November",
+          "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de"
         }
       ]
     },
