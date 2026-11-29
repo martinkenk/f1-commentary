@@ -865,14 +865,14 @@ class GPParityTests(unittest.TestCase):
         hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
         expected = (
             (
-                "Qatar Doc 31",
+                "Qatar Doc 32",
                 "Rafael Câmara",
                 content_qatar.FIA_QATAR_CAMARA_SUMMONS,
                 "fia-qatar-83f8b557b590-500f489f24cb86b6-p1.png",
                 "500f489f24cb86b6a74c5060b18d9220cf49a97e9f07505e1a687fecbf2f7e3b",
             ),
             (
-                "Qatar Doc 32",
+                "Qatar Doc 31",
                 "Gabriel Bortoleto",
                 content_qatar.FIA_QATAR_BORTOLETO_SUMMONS,
                 "fia-qatar-845db1f1e9fe-889d1baf8dc1cb62-p1.png",
@@ -887,7 +887,9 @@ class GPParityTests(unittest.TestCase):
             )
             self.assertIn(driver, row)
             self.assertIn("alleged impeding", row.lower())
+            self.assertIn("Car 5 by Car 51", row)
             self.assertIn("not a finding or penalty", row)
+            self.assertIn("Document 36 records the subsequent decision", row)
             self.assertIn(source, row)
             self.assertIn('<details class="penalty-document"', row)
             self.assertIn("data-document-reader", row)
@@ -895,6 +897,9 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(source, notes)
             self.assertEqual(hashes[source], digest)
             self.assertEqual(review["fia_sha256"].get(source), digest)
+        self.assertIn("same alleged impeding of Car 5 by Car 51", notes)
+        self.assertNotIn("reciprocal alleged impeding", notes)
+        self.assertNotIn("unresolved impeding summonses", notes)
 
     def test_qatar_qualifying_and_starting_grid_match_sources(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
@@ -934,6 +939,8 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION, body)
             self.assertIn(content_qatar.QATAR_STARTING_GRID, body)
             self.assertIn("all 22 positions match Document 39", body)
+            self.assertIn("the same incident; Document 36 records the decision", body)
+            self.assertNotIn("no separate ruling on Document 32", body)
             self.assertNotIn("Starting Grid endpoint still has no table", body)
         self.assertIn("Alexander Albon's 1:27.224 lap", notes)
         self.assertIn("Carlos Sainz's 1:24.913 lap", notes)

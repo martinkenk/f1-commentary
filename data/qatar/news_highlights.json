@@ -57,8 +57,8 @@
       "topic": "Stewards and grid",
       "title": "FIA gives Camara a three-place grid drop after Qatar qualifying",
       "date": "2026-11-28",
-      "summary": "Document 36 finds Car 51 unnecessarily impeded Car 5 at Turn 16 and imposes a three-place drop for the next race. Formula1.com reports Camara moving from P15 to P18; the latest FIA index has no separate ruling on Bortoleto's Document 32 summons.",
-      "why_it_matters": "The official Starting Grid now confirms Camara P18, matching FIA Document 39; the separate reciprocal Document 32 allegation remains unruled.",
+      "summary": "Documents 31 and 32 summon Bortoleto and Camara respectively over the same alleged impeding of Car 5 by Car 51. Document 36 finds Car 51 unnecessarily impeded Car 5 at Turn 16 and imposes a three-place drop for the next race. Formula1.com reports Camara moving from P15 to P18.",
+      "why_it_matters": "The official Starting Grid confirms Camara P18, matching FIA Document 39; the two summonses do not describe separate reciprocal allegations.",
       "sources": [
         {
           "label": "FIA Document 36, page 1",
@@ -69,7 +69,7 @@
           "url": "https://www.formula1.com/en/latest/article/camara-handed-penalty-after-qatar-qualifying-incident-with-bortoleto.7x7J1uorVBmypRfRZA9QNz"
         },
         {
-          "label": "FIA Document 32 summons, page 1 (no later ruling listed)",
+          "label": "FIA Document 31 Bortoleto summons, page 1",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
         },
         {
@@ -82,8 +82,8 @@
       "topic": "FIA decisions",
       "title": "Qatar qualifying lap deletions are separate from Camara's grid penalty",
       "date": "2026-11-28",
-      "summary": "Document 34 deletes Albon's 1:27.224 lap at Turn 4 and Sainz's 1:24.913 lap at Turn 16. Document 35 takes no further action on Gasly and Colapinto's Q1 Safety Car-line times. Document 36 separately penalizes Camara; the reciprocal Document 32 summons still has no separate ruling in the latest FIA listing.",
-      "why_it_matters": "Do not confuse lap-time deletions or Document 35's no-action decision with the Document 36 grid penalty or the unresolved reciprocal summons.",
+      "summary": "Document 34 deletes Albon's 1:27.224 lap at Turn 4 and Sainz's 1:24.913 lap at Turn 16. Document 35 takes no further action on Gasly and Colapinto's Q1 Safety Car-line times. Document 36 separately penalizes Camara for impeding Bortoleto, the incident covered by the summonses in Documents 31 and 32.",
+      "why_it_matters": "Do not confuse lap-time deletions or Document 35's no-action decision with Camara's Document 36 grid penalty.",
       "sources": [
         {
           "label": "FIA Document 34, page 2",
@@ -98,7 +98,7 @@
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf#page=1"
         },
         {
-          "label": "FIA Document 32 summons, page 1",
+          "label": "FIA Document 31 Bortoleto summons, page 1",
           "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf#page=1"
         }
       ]

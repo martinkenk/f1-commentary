@@ -664,19 +664,16 @@ collapsed FIA reader on the matching table row.
 <a href="{FIA_QATAR_FP3_DELETED_LAP_TIMES}#page=2">Original FIA Document 29, pages 2–3</a>.</p>"""
     fia_decisions_summary += fp3_deleted_laps
     qualifying_summonses = f"""<p><strong>Qualifying stewards' decisions — FIA Documents 31, 32 and 36:</strong>
-Document 31 summons Car 51 / Rafael Câmara for allegedly impeding Car 5 at
-Turn 16 at 21:32; Document 32 summons Car 5 / Gabriel Bortoleto for the
-reciprocal alleged impeding of Car 51 at the same time and corner. Both drivers
-and team representatives were required to report to the Stewards at 22:30
-local. Document 36 subsequently finds that Car 51 unnecessarily impeded Car 5
+Document 31 summons Car 5 / Gabriel Bortoleto and Document 32 summons
+Car 51 / Rafael Câmara over the same alleged impeding of Car 5 by Car 51 at
+Turn 16 at 21:32. Both drivers and team representatives were required to report
+to the Stewards at 22:30 local. Document 36 subsequently finds that Car 51 unnecessarily impeded Car 5
 in Turn 16 and imposes a three-place grid drop for the next race under Article
 B4.1.1. Formula1.com reports Camara moving from P15 to P18. FIA Document 39
 lists him P18 on its provisional grid; Formula1.com has now published its
-official Starting Grid, and all 22 positions match Document 39. The latest FIA
-listing has no separate ruling on Document 32; that reciprocal allegation
-remains unresolved.
-<a href="{FIA_QATAR_CAMARA_SUMMONS}#page=1">Document 31, page 1</a> ·
-<a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 32, page 1</a> ·
+official Starting Grid, and all 22 positions match Document 39.
+<a href="{FIA_QATAR_BORTOLETO_SUMMONS}#page=1">Document 31, page 1</a> ·
+<a href="{FIA_QATAR_CAMARA_SUMMONS}#page=1">Document 32, page 1</a> ·
 <a href="{FIA_QATAR_CAMARA_DECISION}#page=1">Document 36, page 1</a> ·
 <a href="{FIA_QATAR_PROVISIONAL_STARTING_GRID}#page=2">Document 39, page 2</a> ·
 <a href="{QATAR_STARTING_GRID}">Formula1.com official Starting Grid</a>.</p>"""
@@ -692,8 +689,8 @@ Pierre Gasly and Franco Colapinto exceeded the 1:41.0 Safety Car-line interval
 on Q1 Lap 4 at 21:10:44 and 21:10:53 local, respectively. After reviewing
 timing, positioning, onboard and CCTV evidence,
 the Stewards found they took appropriate steps to let other drivers pass and
-took no further action. This is separate from the unresolved impeding
-summonses in Documents 31 and 32.
+took no further action. This is separate from the impeding incident in
+Documents 31, 32 and 36.
 <a href="{FIA_QATAR_DOC35}#page=2">Original FIA Document 35, page 2</a>.</p>"""
     fia_decisions_summary += sc_time_decision
     pages["penalties"] = dict(
@@ -741,7 +738,7 @@ summonses in Documents 31 and 32.
                     source_url=FIA_QATAR_PEREZ_SUMMONS,
                 ),
                 dict(
-                    doc="Qatar Doc 31",
+                    doc="Qatar Doc 32",
                     source_event="qatar",
                     no="51",
                     driver="Rafael Câmara",
@@ -753,25 +750,25 @@ summonses in Documents 31 and 32.
                     outcome=(
                         "The driver and team representative were required to report "
                         "to the Stewards at 22:30 local. This is an allegation, not "
-                        "a finding or penalty."
+                        "a finding or penalty; Document 36 records the subsequent decision."
                     ),
                     kind="note",
                     source_url=FIA_QATAR_CAMARA_SUMMONS,
                 ),
                 dict(
-                    doc="Qatar Doc 32",
+                    doc="Qatar Doc 31",
                     source_event="qatar",
                     no="5",
                     driver="Gabriel Bortoleto",
                     team="Audi Revolut F1 Team",
                     session="Qatar Grand Prix — Qualifying",
                     fact=(
-                        "Alleged impeding of Car 51 by Car 5 at Turn 16 at 21:32."
+                        "Alleged impeding of Car 5 by Car 51 at Turn 16 at 21:32."
                     ),
                     outcome=(
                         "The driver and team representative were required to report "
                         "to the Stewards at 22:30 local. This is an allegation, not "
-                        "a finding or penalty."
+                        "a finding or penalty; Document 36 records the subsequent decision."
                     ),
                     kind="note",
                     source_url=FIA_QATAR_BORTOLETO_SUMMONS,
@@ -1397,9 +1394,9 @@ set 1:21.695, 0.128 seconds ahead of Kimi Antonelli; Lando Norris was third at
 +0.480s. FIA Document 39's provisional grid places Camara P18 after his
 three-place penalty and Perez P22 after his separate five-place carry-over.
 Formula1.com has now published its official Starting Grid, and all 22
-positions match Document 39. Documents 31 and 32 are summonses, not findings;
-no separate ruling on Document 32 was listed at the latest FIA check. A
-separate Document 35 review of Gasly and Colapinto's Q1 Safety Car-line times
+positions match Document 39. Documents 31 and 32 summoned both drivers over
+the same incident; Document 36 records the decision. A separate Document 35
+review of Gasly and Colapinto's Q1 Safety Car-line times
 concluded with no further action.
 <a href="{QATAR_QUALIFYING_RESULTS}">Formula1.com classification</a> ·
 <a href="{QATAR_STARTING_GRID}">Formula1.com official Starting Grid</a> ·
