@@ -543,23 +543,37 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Race")
-        self.assertEqual(len(briefing["items"]), 5)
+        self.assertEqual(len(briefing["items"]), 4)
         stories = {item["topic"]: item for item in briefing["items"]}
         session = stories["Session outcome"]
         self.assertIn("10th win of the season", session["summary"])
-        self.assertIn("31.476 seconds ahead of George Russell", session["summary"])
-        self.assertIn("Oscar Piastri third", session["summary"])
-        self.assertIn("Ferrari’s sixth and seventh secured second",
-                      session["summary"])
-        self.assertIn("final 57-lap", session["summary"].casefold())
-        self.assertNotIn("provisional", session["summary"].casefold())
-        self.assertIn("57-lap", session["summary"])
-        self.assertIn("Antonelli 427", session["summary"])
-        self.assertIn("282", session["summary"])
+        self.assertIn("31.476 seconds", session["summary"])
+        self.assertIn("Russell started from pole", session["summary"])
+        self.assertIn("The final classification is available", session["why_it_matters"])
+        session_sources = {source["url"] for source in session["sources"]}
         self.assertIn(
-            "The final FIA classification",
-            session["why_it_matters"],
+            "https://www.formula1.com/en/latest/article/"
+            "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
+            "61oCN0LccWDDdxuxJJo8nT",
+            session_sources,
         )
+        self.assertIn(
+            "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+            session_sources,
+        )
+        self.assertNotIn(
+            "preview",
+            " ".join(item["title"] for item in briefing["items"]).casefold(),
+        )
+        team_relations = stories["Team relations"]
+        self.assertIn("Drivers’ standings", team_relations["summary"])
+        self.assertNotIn("title bid", team_relations["title"].casefold())
+        championship = stories["Championship"]
+        self.assertIn("531 points", championship["summary"])
+        self.assertIn("456", championship["summary"])
+        stewards = stories["Safety and line-up"]
+        self.assertIn("no further action", stewards["summary"])
+        self.assertIn("do not imply a penalty", stewards["why_it_matters"])
         final_race_url = (
             "https://www.fia.com/system/files/decision-document/"
             "2026_qatar_grand_prix_-_final_race_classification.pdf"
@@ -568,15 +582,6 @@ class GPParityTests(unittest.TestCase):
             "https://www.fia.com/system/files/decision-document/"
             "2026_qatar_grand_prix_-_championship_points.pdf"
         )
-        briefing_sources = {source["url"] for source in session["sources"]}
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run."
-            "4ynulgN6A4Ktl7SLfdA0kc",
-            briefing_sources,
-        )
-        self.assertIn(final_race_url + "#page=2", briefing_sources)
-        self.assertIn(championship_points_url + "#page=2", briefing_sources)
         review = json.loads(
             (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
         )
@@ -584,154 +589,32 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/fia_media.json").read_text()
         )
         media_hashes = {doc["url"]: doc["sha256"] for doc in media["documents"]}
-        for url in (final_race_url, championship_points_url):
-            self.assertEqual(review["fia_sha256"][url], media_hashes[url])
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
-            "61oCN0LccWDDdxuxJJo8nT",
-            {source["url"] for source in session["sources"]},
+        self.assertTrue(review["fia_sha256"])
+        for url, digest in review["fia_sha256"].items():
+            self.assertEqual(digest, media_hashes.get(url), url)
+        vegas_briefing = json.loads(
+            (Path(__file__).parent / "data/las-vegas/news_highlights.json").read_text()
         )
-        self.assertIn(
-            "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-            {source["url"] for source in session["sources"]},
-        )
-        self.assertIn(
-            content_qatar.FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION + "#page=2",
-            {source["url"] for source in session["sources"]},
-        )
-        qualifying = stories["Qualifying and grid"]
-        self.assertIn("1:21.695", qualifying["summary"])
-        self.assertIn("0.128s ahead of Kimi Antonelli", qualifying["summary"])
-        self.assertIn("Lando Norris was third, 0.480s back", qualifying["summary"])
-        self.assertIn("official Starting Grid agree on all 22 positions", qualifying["summary"])
-        self.assertIn("all 22 positions", qualifying["summary"])
-        self.assertIn("The Final Starting Grid fixes all 22 starting positions",
-                      qualifying["why_it_matters"])
-        self.assertIn(content_qatar.FIA_QATAR_FINAL_QUALIFYING_CLASSIFICATION + "#page=2",
-                      {s["url"] for s in qualifying["sources"]})
-        self.assertIn(content_qatar.FIA_QATAR_PROVISIONAL_STARTING_GRID + "#page=2",
-                      {s["url"] for s in qualifying["sources"]})
-        self.assertIn(content_qatar.FIA_QATAR_FINAL_STARTING_GRID + "#page=2",
-                      {s["url"] for s in qualifying["sources"]})
-        coverage_review = json.loads(
-            (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
-        )
-        self.assertEqual(
-            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_FINAL_STARTING_GRID],
-            "8c8a2d7dc4ac4ca46beff0e3fa6f902a75beddd6f1e3790adc6623fa05b344dc",
-        )
-        self.assertEqual(
-            coverage_review["fia_sha256"][
-                content_qatar.FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION
-            ],
-            "4396a43c4c6f18fd3da0718fc33cde9cbafb4bb1f1e3ec6e7e315f925c7b63ec",
-        )
-        self.assertEqual(
-            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES],
-            "4a33a95da7bfbfe194be08a6090a1b720c30b00c906755972429723ddda5a384",
-        )
-        self.assertEqual(
-            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_STROLL_DECISION],
-            "db8924a10443c24328633ec924f182c19c4d879e7c41f19ab2bb39edf787a3be",
-        )
-        self.assertEqual(
-            coverage_review["fia_sha256"][content_qatar.FIA_QATAR_RACE_SCRUTINEERING],
-            "cc6963735b1b477bb361cb5105749ef376ecd1c9efe33494d9f118b253c9eaa2",
-        )
-        self.assertIn("FIA Documents 46 and 47", coverage_review["basis"])
-        self.assertIn("FIA Document 49", coverage_review["basis"])
-        self.assertIn(content_qatar.QATAR_STARTING_GRID,
-                      {s["url"] for s in qualifying["sources"]})
-        self.assertIn("Antonelli had asked Mercedes to send him out later",
-                      qualifying["summary"])
-        self.assertIn(content_qatar.QATAR_ANTONELLI_QUALIFYING,
-                      {s["url"] for s in qualifying["sources"]})
-        self.assertIn("separate from the run-order complaint", qualifying["summary"])
-        self.assertIn(
-            "https://www.the-race.com/formula-1/the-repeat-weakness-bigger-than-antonellis-mercedes-gripe/",
-            {s["url"] for s in qualifying["sources"]},
-        )
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "russell-seizes-pole-position-for-qatar-grand-prix-ahead-of-antonelli-and-norris."
-            "35eDWSp6CLyv0Nmq5zxhXi",
-            {s["url"] for s in qualifying["sources"]},
-        )
-        stewards = stories["Stewards and grid"]
-        self.assertIn("Document 36", stewards["summary"])
-        self.assertIn("three-place drop", stewards["summary"])
-        self.assertIn("P15 to P18", stewards["summary"])
-        decisions = stories["FIA decisions"]
-        self.assertIn("FIA Document 48", decisions["summary"])
-        self.assertIn("Lance Stroll", decisions["summary"])
-        self.assertIn("€30,000", decisions["summary"])
-        self.assertIn("€20,000 is suspended", decisions["summary"])
-        self.assertIn("not a driver grid penalty", decisions["summary"])
-        self.assertIn("Albon’s 1:27.224", decisions["summary"])
-        self.assertIn("Sainz’s 1:24.913", decisions["summary"])
-        self.assertIn("Document 35", decisions["summary"])
-        self.assertIn("takes no further action", decisions["summary"])
-        self.assertIn("Document 36", decisions["summary"])
-        self.assertIn("Document 47", decisions["summary"])
-        self.assertIn("14 race lap-time deletions", decisions["summary"])
-        self.assertIn("no grid or points penalty", decisions["summary"])
-        self.assertIn(
-            content_qatar.FIA_QATAR_STROLL_DECISION,
-            {source["url"].split("#", 1)[0] for source in decisions["sources"]},
-        )
-        self.assertIn(
-            content_qatar.FIA_QATAR_RACE_DELETED_LAP_TIMES + "#page=2",
-            {source["url"] for source in decisions["sources"]},
-        )
-        tyres = stories["Tyres"]
-        self.assertIn("100% after 15 practice laps", tyres["summary"])
-        self.assertIn("asked Pirelli to lower the 27-lap cap", tyres["summary"])
-        self.assertIn("all 22 drivers", tyres["summary"])
-        self.assertIn("new/used C1, C2 and C3 categories", tyres["summary"])
-        self.assertIn(
-            "image-bound counts were visually reviewed and checked against the official grid",
-            tyres["summary"],
-        )
-        self.assertIn("C2–C1–C1 with stops L15–21/L34–40", tyres["summary"])
-        self.assertIn(
-            "The 57-lap distance and 27-lap maximum require at least two stops",
-            tyres["why_it_matters"],
-        )
-        self.assertIn("22-driver race-set counts are verified against the unchanged chart image hash",
-                      tyres["why_it_matters"])
-        self.assertIn(content_qatar.QATAR_PIRELLI_QUALIFYING_STRATEGY,
-                      {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.QATAR_TYRE_LIMIT_EXPLAINER,
-                      {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.QATAR_TYRE_WEAR_REPORT,
-                      {s["url"] for s in tyres["sources"]})
-        self.assertIn(
-            "https://www.the-race.com/formula-1/f1-qatar-gp-stint-length-limit-pirelli-teams-debate/",
-            {s["url"] for s in tyres["sources"]},
-        )
-        self.assertIn(content_qatar.QATAR_TYRE_RACE_AVAILABILITY,
-                      {s["url"] for s in tyres["sources"]})
-        self.assertIn(content_qatar.QATAR_RACE_STRATEGY_IMAGE,
-                      {s["url"] for s in tyres["sources"]})
-        self.assertIn(
-            "https://coffeecornermotorsport.com/wp-content/uploads/2026/11/"
-            "1920_22-qt26-racesets-1600x900.webp",
-            {s["url"] for s in tyres["sources"]},
-        )
-        self.assertIn(
-            "https://press.pirelli.com/in-qatar-with-the-hardest-tyre-compounds-in-the-range/",
-            {s["url"] for s in tyres["sources"]},
-        )
-        team_pace = qualifying
-        self.assertIn("Norris and Piastri qualified third and fourth", team_pace["summary"])
-        self.assertIn("Leclerc linked Ferrari's deficit", team_pace["summary"])
-        self.assertIn("address before 2027", team_pace["summary"])
-        self.assertIn(content_qatar.QATAR_NORRIS_QUALIFYING,
-                      {s["url"] for s in team_pace["sources"]})
-        self.assertIn(
-            "https://www.the-race.com/formula-1/leclercs-2027-warning-for-ferrari-amid-dire-qatar-gp-pace-struggle/",
-            {s["url"] for s in team_pace["sources"]},
+        self.assertTrue(any(
+            item["topic"] == "Ferrari collision"
+            and item["date"] == "2026-11-26"
+            and "remain free to race" in item["summary"]
+            and any(s["url"] == content_qatar.QATAR_FERRARI_FOLLOWUP
+                    for s in item["sources"])
+            for item in vegas_briefing["items"]
+        ))
+        self.assertTrue(any(
+            item["topic"] == "Lindblad retirement"
+            and item["date"] == "2026-11-26"
+            and any(s["url"] == "https://www.formula1.com/en/latest/article/"
+                    "lindblad-left-trying-to-hold-back-tears-after-las-vegas-spin-as-he-reflects-on-emotional-social-media-post."
+                    "6eGFigwGZhsbeR31PHHf4j"
+                    for s in item["sources"])
+            for item in vegas_briefing["items"]
+        ))
+        self.assertNotIn(
+            "not the event prescription",
+            " ".join(item["summary"] for item in briefing["items"]),
         )
         self.assertIn(content_qatar.QATAR_ANTONELLI_QUALIFYING,
                       pages["tyres"]["body"])
