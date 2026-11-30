@@ -756,10 +756,19 @@ Documents 31, 32 and 36.
 <a href="{FIA_QATAR_DOC35}#page=2">Original FIA Document 35, page 2</a>.</p>"""
     fia_decisions_summary += sc_time_decision
     pages["penalties"] = dict(
-        kicker="Confirmed carry-over sanction",
+        kicker=(
+            "Served carry-over sanction"
+            if race_result_available
+            else "Confirmed carry-over sanction"
+        ),
         title="Penalties & Stewards",
-        sub=("Las Vegas Document 61 applies a five-place grid drop to Sergio Perez "
-             "at this event; the confirmed Qatar rulings are listed separately below."),
+        sub=(
+            "Las Vegas Document 61's five-place grid drop was served; Perez started "
+            "22nd on the official Qatar grid. Qatar's own rulings are listed separately below."
+            if race_result_available
+            else "Las Vegas Document 61 applies a five-place grid drop to Sergio Perez "
+            "at this event; the confirmed Qatar rulings are listed separately below."
+        ),
         body=render_penalties(
             ctx,
             decisions=[
@@ -893,9 +902,16 @@ Documents 31, 32 and 36.
                 )
             ],
             intro_html=(
-                '<div class="callout accent"><strong>Confirmed carry-over:</strong> '
-                'Las Vegas Document 61 is the source of this Qatar grid sanction; '
-                'Formula1.com confirms it applies here. This is not a Qatar ruling; '
+                '<div class="callout accent"><strong>'
+                + (
+                    'Served carry-over:</strong> Las Vegas Document 61 imposed the '
+                    'five-place grid drop for Qatar; Formula1.com’s official Starting Grid '
+                    'shows Perez started 22nd. '
+                    if race_result_available
+                    else 'Confirmed carry-over:</strong> Las Vegas Document 61 is the '
+                    'source of this Qatar grid sanction; Formula1.com confirms it applies here. '
+                )
+                + 'This is not a Qatar ruling; '
                 'Qatar decisions are listed separately with their original FIA documents. '
                 f'<a href="{PEREZ_PENALTY_ARTICLE}">Official Formula1.com report</a>.</div>'
                 f'<div class="callout"><strong>Qatar Document 10: no action.</strong> '

@@ -1679,9 +1679,18 @@ def render_penalties(ctx, decisions=None, intro_html="", fia_url=""):
             seen.add(doc_key(a))
     decisions.sort(key=lambda d: (_doc_num(d.get("doc", "")), doc_key(d)[0]))
     if not decisions:
-        out.append('<div class="callout watch"><strong>No stewards\' decisions logged yet.</strong> '
-                   "This tracker is populated from the FIA event decision documents on each rebuild — "
-                   "infringements, penalties, fines and 'no further action' rulings.</div>")
+        discovery = _load_fia_record(ctx, "fia_discovery_status")
+        if discovery.get("ok") is False:
+            out.append(
+                '<div class="callout watch"><strong>No stewards\' decisions are listed '
+                'from the current retained data.</strong> The latest FIA discovery '
+                'failed, so publication status could not be verified; this is not '
+                'evidence that no decisions have been published.</div>'
+            )
+        else:
+            out.append('<div class="callout watch"><strong>No stewards\' decisions logged yet.</strong> '
+                       "This tracker is populated from the FIA event decision documents on each rebuild — "
+                       "infringements, penalties, fines and 'no further action' rulings.</div>")
         if fia_url:
             out.append(f'<p class="src">Source: <a href="{fia_url}" target="_blank" rel="noopener">'
                        f'FIA — {ctx.get("name", "event")} documents</a>.</p>')

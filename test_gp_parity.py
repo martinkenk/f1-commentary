@@ -100,6 +100,9 @@ class GPParityTests(unittest.TestCase):
         for slug in ("overview", "teams", "notes"):
             self.assertIn("Perez started 22nd in Qatar", pages[slug]["body"])
             self.assertNotIn("Perez carries a five-place grid drop", pages[slug]["body"])
+        self.assertEqual(pages["penalties"]["kicker"], "Served carry-over sanction")
+        self.assertIn("started 22nd", pages["penalties"]["sub"])
+        self.assertNotIn("expected to be Qatar", pages["penalties"]["body"])
 
         qatar.update(status="past", results=[])
         post_race_pages = content_qatar.build_pages(qatar, self.env)
@@ -110,6 +113,12 @@ class GPParityTests(unittest.TestCase):
         pre_race_pages = content_qatar.build_pages(qatar, self.env)
         for slug in ("overview", "notes", "schedule"):
             self.assertIn("Verified Las Vegas carry-over", pre_race_pages[slug]["body"])
+        self.assertEqual(
+            pre_race_pages["penalties"]["kicker"], "Confirmed carry-over sanction"
+        )
+        self.assertIn(
+            "applies a five-place grid drop", pre_race_pages["penalties"]["sub"]
+        )
 
     def test_las_vegas_mclaren_update_is_not_mislabeled_as_an_fia_filing(self):
         ctx = dict(self.contexts["las-vegas"], status="future")

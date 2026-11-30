@@ -133,6 +133,18 @@ class PenaltyReaderTests(unittest.TestCase):
         self.assertLess(body.index("</details>"), body.index("</tbody>"))
         self.assertIn('data-sort="No penalty is applied."', body)
 
+    def test_empty_tracker_after_failed_discovery_does_not_claim_no_publication(self):
+        self.save("fia_discovery_status", {
+            "ok": False,
+            "checked_at": "2026-11-30T04:39:44Z",
+            "error": "HTTP 500",
+        })
+        body = f1lib.render_penalties(CTX, [], fia_url="https://www.fia.com/documents")
+        self.assertIn("current retained data", body)
+        self.assertIn("publication status could not be verified", body)
+        self.assertIn("not evidence that no decisions have been published", body)
+        self.assertNotIn("No stewards' decisions logged yet", body)
+
     def test_exact_url_matching_and_pdf_fallback(self):
         self.document["url"] = URL + "?other=1"
         self.save("fia_media", {"documents": [self.document]})
