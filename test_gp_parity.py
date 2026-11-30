@@ -97,6 +97,9 @@ class GPParityTests(unittest.TestCase):
         for slug in ("overview", "notes", "schedule"):
             self.assertNotIn("Verified Las Vegas carry-over", pages[slug]["body"])
             self.assertNotIn("expected to be Qatar", pages[slug]["body"])
+        for slug in ("overview", "teams", "notes"):
+            self.assertIn("Perez started 22nd in Qatar", pages[slug]["body"])
+            self.assertNotIn("Perez carries a five-place grid drop", pages[slug]["body"])
 
         qatar.update(status="past", results=[])
         post_race_pages = content_qatar.build_pages(qatar, self.env)

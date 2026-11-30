@@ -527,7 +527,7 @@ CIRCUITS = {
         ],
         "storylines": [
             "The FIA's Qatar power-unit map is published and reviewed: use its 1.0-second Overtake detection gap, and keep electrical Overtake separate from the four Straight Mode zones.",
-            "Sergio Perez carries a five-place grid drop from Las Vegas; keep that separate from Qatar's own event sanctions.",
+            "Sergio Perez started 22nd in Qatar after serving the five-place Las Vegas penalty; keep that separate from Qatar's own event sanctions.",
         ],
     },
     "united-arab-emirates": {
