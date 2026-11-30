@@ -10,6 +10,7 @@ import build
 import content_azerbaijan
 import content_bahrain
 import content_brazil
+import content_abu_dhabi
 import content_generic
 import content_las_vegas
 import content_italy
@@ -294,6 +295,33 @@ class GPParityTests(unittest.TestCase):
             "https://www.formula1.com/en/results/2024/races/1252/abudhabi/fastest-laps",
             circuit,
         )
+
+    def test_abu_dhabi_team_watch_covers_current_constructor_fights(self):
+        ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        self.assertIs(build.BESPOKE["united-arab-emirates"], content_abu_dhabi.build_pages)
+
+        pages = content_abu_dhabi.build_pages(ctx, self.env)
+        body = " ".join(pages["teams"]["body"].split())
+        for detail in (
+            "McLaren and Red Bull are level on 456 points for third",
+            "Racing Bulls lead Alpine 116–87 for fifth",
+            "Haas lead Audi 31–29 for seventh",
+            "Haas (31), Audi (29), Williams (16), Aston Martin (7) and Cadillac (0)",
+            "those positions remain mathematically open",
+            "George Russell (282), Lewis Hamilton (275) and Lando Norris (274)",
+            content_abu_dhabi.STELLA_REPORT,
+            content_abu_dhabi.AUDI_REPORT,
+            content_abu_dhabi.HAAS_REPORT,
+            content_abu_dhabi.ABU_DHABI_SCHEDULE,
+            content_abu_dhabi.CONSTRUCTORS_GUIDE,
+        ):
+            self.assertIn(detail, body)
+
+        past_pages = content_abu_dhabi.build_pages(
+            dict(ctx, status="past"), self.env
+        )
+        self.assertNotIn("Constructor places still open", past_pages["teams"]["body"])
 
     def test_las_vegas_moments_cite_a_historic_race(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "las-vegas")
