@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-11-30T17:52:40Z",
+  "reviewed_at": "2026-11-30T19:35:14Z",
   "expires_at": "2026-11-30T21:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "29d5427c2ff00c09020f842bd8240223df60345902ba151868582e8b4da62b5f",
@@ -97,6 +97,27 @@
         {
           "label": "Formula1.com on the Racing Bulls drivers’ Qatar contact, 29 November",
           "url": "https://www.formula1.com/en/latest/article/a-bit-rude-to-say-the-least-racing-bulls-drivers-offer-verdict-on-opening-lap-contact-in-qatar-gp.4tmtUZKAYLopoDac84M87o"
+        }
+      ]
+    },
+    {
+      "topic": "Ferrari’s championship position",
+      "title": "Vasseur hails ‘perfect execution’ as Ferrari secure P2 in the Teams’ Championship",
+      "date": "2026-11-30",
+      "summary": "Ferrari’s P6-P7 in Qatar secured second in the 2026 Teams’ Championship. Fred Vasseur said Hamilton and Leclerc followed orders to hold station late in the race, then praised their execution and said the team could go to Abu Dhabi focused on performance rather than points.",
+      "why_it_matters": "Ferrari’s runner-up position is settled; attribute the account of team orders and the drivers’ response to Vasseur.",
+      "sources": [
+        {
+          "label": "Formula1.com on Vasseur and Ferrari’s Qatar result, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/vasseur-praises-drivers-for-perfect-execution-as-ferrari-secure-p2-in-the-teams-championship.3gMUldNB2c7mZeKMvGBAip"
+        },
+        {
+          "label": "Formula1.com official Qatar Race Result",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "Formula1.com official 2026 Teams’ standings",
+          "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
     }

@@ -592,8 +592,18 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Race")
-        self.assertEqual(len(briefing["items"]), 4)
+        self.assertEqual(len(briefing["items"]), 5)
         stories = {item["topic"]: item for item in briefing["items"]}
+        ferrari = stories["Ferrari’s championship position"]
+        self.assertIn("P6-P7 in Qatar", ferrari["summary"])
+        self.assertIn("followed orders to hold station", ferrari["summary"])
+        self.assertTrue(any(
+            source["url"].endswith(
+                "vasseur-praises-drivers-for-perfect-execution-as-ferrari-secure-p2-in-the-teams-championship."
+                "3gMUldNB2c7mZeKMvGBAip"
+            )
+            for source in ferrari["sources"]
+        ))
         session = stories["Session outcome"]
         self.assertIn("10th win of the season", session["summary"])
         self.assertIn("31.476 seconds", session["summary"])
