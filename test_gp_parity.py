@@ -592,27 +592,17 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Race")
-        self.assertEqual(len(briefing["items"]), 5)
+        self.assertEqual(len(briefing["items"]), 4)
         stories = {item["topic"]: item for item in briefing["items"]}
-        ferrari = stories["Ferrari’s championship position"]
-        self.assertIn("P6-P7 in Qatar", ferrari["summary"])
-        self.assertIn("followed orders to hold station", ferrari["summary"])
-        self.assertTrue(any(
-            source["url"].endswith(
-                "vasseur-praises-drivers-for-perfect-execution-as-ferrari-secure-p2-in-the-teams-championship."
-                "3gMUldNB2c7mZeKMvGBAip"
-            )
-            for source in ferrari["sources"]
-        ))
+        self.assertEqual(
+            set(stories),
+            {"Session outcome", "Team relations", "Championship", "Audi-Haas fight"},
+        )
         session = stories["Session outcome"]
-        self.assertIn("10th win of the season", session["summary"])
-        self.assertIn("31.476 seconds", session["summary"])
-        self.assertIn("Russell started from pole", session["summary"])
-        self.assertIn("Verstappen said debris", session["summary"])
-        self.assertIn("Hadjar reported a damaged front wing", session["summary"])
-        self.assertIn("could not pinpoint their cause", session["summary"])
-        self.assertIn("rival front-wing dive plane", session["summary"])
-        self.assertIn("tie with McLaren for third", session["why_it_matters"])
+        self.assertIn("won by 31.476 seconds", session["summary"])
+        self.assertIn("gravel from Isack Hadjar's Lap 1 run-wide", session["summary"])
+        self.assertIn("front wing, sidepod and rear wing", session["summary"])
+        self.assertNotIn("rival front-wing dive plane", session["summary"])
         session_sources = {source["url"] for source in session["sources"]}
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
@@ -624,48 +614,32 @@ class GPParityTests(unittest.TestCase):
             "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
             session_sources,
         )
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp."
-            "3XStNIU82DrcciAJSGb8de",
-            session_sources,
-        )
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti",
-            session_sources,
-        )
+        self.assertTrue(any("an-unfortunate-sequence-mekies-clarifies" in url
+                            for url in session_sources))
         self.assertNotIn(
             "preview",
             " ".join(item["title"] for item in briefing["items"]).casefold(),
         )
         team_relations = stories["Team relations"]
-        self.assertIn("Drivers’ standings", team_relations["summary"])
-        self.assertIn("would not have accepted a pass", team_relations["summary"])
+        self.assertIn("too far behind", team_relations["summary"])
+        self.assertIn("early battle was too close", team_relations["summary"])
         self.assertNotIn("title bid", team_relations["title"].casefold())
         championship = stories["Championship"]
         self.assertIn("531 points", championship["summary"])
-        self.assertIn("456", championship["summary"])
-        self.assertIn("Audi two points behind Haas", championship["title"])
-        self.assertIn("29", championship["summary"])
-        self.assertIn("31", championship["summary"])
+        self.assertIn("tied on 456 for third", championship["summary"])
+        self.assertIn("29 ahead of Alpine (87)", championship["summary"])
+        self.assertIn("no Sprint", championship["summary"])
+        self.assertIn("Ferrari secured second", championship["title"])
+        audi = stories["Audi-Haas fight"]
+        self.assertIn("Audi's total of 29", audi["summary"])
+        self.assertIn("Haas, who have 31", audi["summary"])
+        self.assertIn("two points from Haas", audi["title"])
         self.assertTrue(any(
             source["url"].endswith(
                 "bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
             )
-            for source in championship["sources"]
+            for source in audi["sources"]
         ))
-        stewards = stories["Safety and line-up"]
-        self.assertIn("no further action", stewards["summary"])
-        self.assertIn("do not imply a penalty", stewards["why_it_matters"])
-        final_race_url = (
-            "https://www.fia.com/system/files/decision-document/"
-            "2026_qatar_grand_prix_-_final_race_classification.pdf"
-        )
-        championship_points_url = (
-            "https://www.fia.com/system/files/decision-document/"
-            "2026_qatar_grand_prix_-_championship_points.pdf"
-        )
         review = json.loads(
             (Path(__file__).parent / "data/qatar/coverage_review.json").read_text()
         )
