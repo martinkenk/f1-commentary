@@ -461,6 +461,11 @@ def weather_cards(ctx):
         name, wd, date, local = _normalise_session(session)
         w = weather.get(name)
         if not w:
+            cards.append(f"""<div class="wx-card wx-missing">
+      <div class="wx-head">{name} <span class="wx-tag">unavailable</span></div>
+      <div class="wx-day">{wd} · {local} / {_east_cell(date, local, off)}</div>
+      <div class="wx-desc">Weather data unavailable for this session; confirm conditions on air.</div>
+    </div>""")
             continue
         wet = (w["pop"] is not None and w["pop"] >= 40) or (
             w["actual"] and w["pop_txt"] not in ("-", "0.0 mm"))

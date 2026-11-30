@@ -271,6 +271,25 @@ class HistoryRenderTests(unittest.TestCase):
                       pages["facts"]["body"])
 
 
+class WeatherRenderTests(unittest.TestCase):
+    def test_missing_session_weather_is_explicit_when_other_sessions_have_data(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx["weather"] = {
+            "Practice 2": {
+                "temp": 25, "pop": None, "pop_txt": "0.0 mm", "wind": 7,
+                "desc": "Clear", "icon": "bi-sun", "actual": True,
+            },
+        }
+
+        body = f1lib.weather_cards(ctx)
+
+        self.assertIn("Practice 1", body)
+        self.assertIn("unavailable", body)
+        self.assertIn("Weather data unavailable for this session", body)
+        self.assertIn("25°C", body)
+        self.assertEqual(body.count('class="wx-card'), len(ctx["sessions"]))
+
+
 class PublishedHistoryIntegrationTests(unittest.TestCase):
     def test_hungary_does_not_duplicate_incorrect_manually_maintained_driver_totals(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "hungary")
