@@ -555,7 +555,8 @@ def build_pages(ctx, env):
     P["schedule"] = dict(
         kicker="Timing",
         title="Schedule & Weather",
-        sub=f"All sessions in {tz_local} and {tz_east}, with the live forecast attached to each.",
+        sub=(f"All sessions in {tz_local} and {tz_east}; completed-session archive estimates "
+             "and upcoming forecasts are labelled separately."),
         body=f"""
 <div class="callout">{fmt_line}</div>
 

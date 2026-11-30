@@ -270,6 +270,13 @@ class HistoryRenderTests(unittest.TestCase):
         self.assertIn("Past winners, polesitters and weekend-specific trivia: awaiting",
                       pages["facts"]["body"])
 
+    def test_schedule_weather_subtitle_distinguishes_archives_from_forecasts(self):
+        env = {"schedule_rows": lambda: "", "weather_cards": lambda: "", "weather_ok": False}
+        subtitle = content_generic.build_pages(self.ctx, env)["schedule"]["sub"]
+        self.assertIn("completed-session archive estimates", subtitle)
+        self.assertIn("upcoming forecasts are labelled separately", subtitle)
+        self.assertNotIn("live forecast attached to each", subtitle)
+
 
 class WeatherRenderTests(unittest.TestCase):
     def test_missing_session_weather_is_explicit_when_other_sessions_have_data(self):
@@ -288,6 +295,20 @@ class WeatherRenderTests(unittest.TestCase):
         self.assertIn("Weather data unavailable for this session", body)
         self.assertIn("25°C", body)
         self.assertEqual(body.count('class="wx-card'), len(ctx["sessions"]))
+
+    def test_archive_reanalysis_is_not_labelled_as_track_actuals(self):
+        ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        ctx["weather"] = {
+            "Practice 2": {
+                "temp": 25, "pop": None, "pop_txt": "0.0 mm", "wind": 7,
+                "desc": "Clear", "icon": "bi-sun", "actual": True, "archive": True,
+            },
+        }
+
+        body = f1lib.weather_cards(ctx)
+
+        self.assertIn('Practice 2 <span class="wx-tag">archive estimate</span>', body)
+        self.assertNotIn('Practice 2 <span class="wx-tag">actual</span>', body)
 
 
 class PublishedHistoryIntegrationTests(unittest.TestCase):

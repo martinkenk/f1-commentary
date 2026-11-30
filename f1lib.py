@@ -381,7 +381,8 @@ def fetch_weather(ctx):
 
     Hourly data is requested in the Eastern-European (Tallinn) timezone so the
     indices line up with the on-air clock. Past sessions use the ERA5 archive
-    (actual conditions); upcoming ones use the forecast.
+    (a reanalysis estimate, not track-sensor observations); upcoming ones use
+    the forecast.
     """
     lat, lon = ctx["lat"], ctx["lon"]
     off = ctx.get("tz_offset", 1)
@@ -428,7 +429,7 @@ def fetch_weather(ctx):
                 "temp": round(temp) if temp is not None else "-",
                 "pop": pop, "pop_txt": pop_txt,
                 "wind": round(wind) if wind is not None else "-",
-                "desc": desc, "icon": icon, "actual": past,
+                "desc": desc, "icon": icon, "actual": past, "archive": past,
             }
         except Exception:
             continue
@@ -470,7 +471,7 @@ def weather_cards(ctx):
         wet = (w["pop"] is not None and w["pop"] >= 40) or (
             w["actual"] and w["pop_txt"] not in ("-", "0.0 mm"))
         cls = "wx-wet" if wet else ""
-        tag = "actual" if w["actual"] else "forecast"
+        tag = "archive estimate" if w.get("archive") else ("actual" if w["actual"] else "forecast")
         cards.append(f"""<div class="wx-card {cls}">
       <div class="wx-head"><i class="bi {w['icon']}"></i> {name} <span class="wx-tag">{tag}</span></div>
       <div class="wx-day">{wd} · {local} / {_east_cell(date, local, off)}</div>

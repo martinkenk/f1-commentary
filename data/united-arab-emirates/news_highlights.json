@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-29T20:33:24Z",
-  "expires_at": "2026-11-30T20:33:24Z",
+  "reviewed_at": "2026-11-30T12:40:33Z",
+  "expires_at": "2026-12-01T12:40:33Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -97,23 +97,19 @@
       ]
     },
     {
-      "topic": "Team relations",
-      "title": "Ferrari secure second in Constructors after Qatar setbacks",
-      "date": "2026-11-29",
-      "summary": "Formula1.com reports Hamilton lost a position after a steering-wheel issue as the Virtual Safety Car ended; Leclerc later lost time to a slow pit stop, and the pair were asked to hold sixth and seventh. Their result secured Ferrari second in the Teams' Championship, with 531 points versus 456 each for Red Bull and McLaren. Hamilton called the final quarter painful; Leclerc said Ferrari lacked pace and still had work to do. These are attributed race accounts, not measured time-loss estimates.",
-      "why_it_matters": "Ferrari's runner-up position is settled; focus Abu Dhabi coverage on the remaining championship positions and keep reported race issues attributed.",
+      "topic": "Team form",
+      "title": "McLaren and Red Bull level for Abu Dhabi showdown",
+      "date": "2026-11-30",
+      "summary": "McLaren and Red Bull enter Abu Dhabi tied on 456 points for third; Ferrari's second place is secure on 531. Andrea Stella said McLaren should have planned for two Hard sets rather than focusing on Mediums in Qatar. He also credited recent upgrades with improving the MCL40's predictability and attributed Lando Norris's poor launch to a technical issue the team must address before Abu Dhabi.",
+      "why_it_matters": "Third is level heading into the finale. Stella's explanations are team-attributed context, not proof of either team's Abu Dhabi performance advantage.",
       "sources": [
         {
-          "label": "Formula1.com on Hamilton and Leclerc's Qatar issues and Ferrari securing P2, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc"
+          "label": "Formula1.com on Stella and McLaren's Abu Dhabi showdown with Red Bull, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/why-stella-is-encouraged-ahead-of-mclarens-championship-showdown-with-red-bull.5kp23twZUrWJh6Ez8FdhOE"
         },
         {
           "label": "Formula1.com official 2026 Teams' standings after Qatar",
           "url": "https://www.formula1.com/en/results/2026/team"
-        },
-        {
-          "label": "FIA Document 51 Championship Points, constructors, page 4",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=4"
         }
       ]
     }
