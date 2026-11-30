@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T16:24:29.217672+00:00",
-  "run_id": "46460671462",
-  "refresh_key": "20261130T162000Z",
-  "refresh_mode": "pre-session",
-  "collection_gp": "",
+  "generated_at": "2026-11-30T17:01:58.936580+00:00",
+  "run_id": "46468041998",
+  "refresh_key": "",
+  "refresh_mode": "results",
+  "collection_gp": "united-arab-emirates",
   "collection": {
-    "calendar": "success",
-    "enrichment": "failure",
-    "fia_media": "failure",
-    "race_tyres": "success",
+    "calendar": "skipped",
+    "enrichment": "skipped",
+    "fia_media": "skipped",
+    "race_tyres": "skipped",
     "session_results": "success",
     "standings": "success"
   },
@@ -35,13 +35,13 @@
     },
     "session_results": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-11-30T16:22:05.657526+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-11-30T17:00:03.733480+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-11-30T16:22:05.657526+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-11-30T17:00:03.733480+00:00"
     }
   },
   "events": {
