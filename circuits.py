@@ -553,7 +553,12 @@ CIRCUITS = {
         ],
         "overtaking": (
             "Improved since the reprofile but still not easy; the long straights into heavy "
-            "braking zones are where it happens, helped by two DRS zones."
+            "braking zones provide passing opportunities. For 2026, "
+            '<a href="https://www.formula1.com/en/latest/article/'
+            'everything-you-need-to-know-about-the-new-f1-rules-for-2026.'
+            '48bv0VTxhIlhrQXmxercXk">active aero replaces DRS</a>; electrical '
+            "Overtake is a separate aid. Abu Dhabi's event-specific activation points "
+            "await verification."
         ),
         "tyre_notes": (
             "Falling track temperature through the race means graining early and better grip "

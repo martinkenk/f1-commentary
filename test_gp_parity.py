@@ -284,6 +284,11 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("1.2km straight to Turn 6", circuit)
         self.assertIn(abu_dhabi_guide, circuit)
         self.assertIn(abu_dhabi_guide, pages["notes"]["body"])
+        for page in ("overview", "circuit", "tyres"):
+            self.assertIn("active aero replaces DRS", pages[page]["body"])
+            self.assertIn("Overtake is a separate aid", pages[page]["body"])
+            self.assertIn("await verification", pages[page]["body"])
+            self.assertNotIn("helped by two DRS zones", pages[page]["body"])
         self.assertIn("1:25.637 — Kevin Magnussen, 2024", circuit)
         self.assertIn(
             "https://www.formula1.com/en/results/2024/races/1252/abudhabi/fastest-laps",
