@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-30T01:01:36Z",
-  "expires_at": "2026-11-30T06:00:00Z",
+  "reviewed_at": "2026-11-30T06:21:43Z",
+  "expires_at": "2026-12-01T06:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "99633be83aa281e8bb6653a9c81dd2849bdd2da99312f88bfb30b630330c45a0",
   "items": [
@@ -8,7 +8,7 @@
       "topic": "Session outcome",
       "title": "Antonelli wins after debris damage blunts Russell and Red Bull",
       "date": "2026-11-29",
-      "summary": "Kimi Antonelli took his 10th win of the season by 31.476 seconds. George Russell started from pole and led into the second half before damage and a long second stop cost him. Russell said the debris damaged his floor and cost downforce; Mercedes later identified it as a rival front-wing dive plane, not the polystyrene initially suspected. Max Verstappen said debris after Isack Hadjar ran wide damaged his front wing and sidepod; Hadjar reported a damaged front wing and further problems but could not pinpoint their cause.",
+      "summary": "Kimi Antonelli took his 10th win of the season by 31.476 seconds. George Russell started from pole and led into the second half before damage and a long second stop to clear debris cost him. Russell said the debris damaged his floor and cost downforce; Mercedes later identified it as a rival front-wing dive plane, not the polystyrene initially suspected. Max Verstappen said debris after Isack Hadjar ran wide damaged his front wing and sidepod; Hadjar reported a damaged front wing and further problems but could not pinpoint their cause.",
       "why_it_matters": "The damage context helps explain Red Bull's P4/P8 and its tie with McLaren for third entering Abu Dhabi; keep Hadjar's damage cause uncertain.",
       "sources": [
         {
@@ -35,10 +35,10 @@
     },
     {
       "topic": "Team relations",
-      "title": "Antonelli says he offered to hand Russell the win to protect his championship position",
+      "title": "Antonelli offered Qatar win to help Russell in Drivers’ standings",
       "date": "2026-11-29",
-      "summary": "Antonelli said he was willing to give Russell the lead to protect his place in the Drivers’ standings, but the team decided the gap was too large for a late swap. Russell said he would not have accepted a pass, saying the Mercedes 1-2 mattered. Wolff had earlier told both cars to stop racing.",
-      "why_it_matters": "Separate a proposed team decision from the classified result and the team principal’s earlier instruction.",
+      "summary": "Antonelli said he was willing to yield to help Russell in the Drivers’ standings, while Wolff said he had earlier told both cars to stop racing. Russell said he would not have accepted a pass and valued the Mercedes 1–2. Russell left Qatar third on 282 points, seven ahead of Hamilton and eight ahead of Norris; one round remains.",
+      "why_it_matters": "The title and runner-up place are settled, but Russell’s third place remains contested in Abu Dhabi. Separate the proposed late swap from the classified result.",
       "sources": [
         {
           "label": "Formula1.com on Antonelli’s offer, 29 November",
@@ -51,6 +51,10 @@
         {
           "label": "Formula1.com on Russell's reaction, 29 November",
           "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
+        },
+        {
+          "label": "Formula1.com official 2026 Drivers’ standings",
+          "url": "https://www.formula1.com/en/results/2026/drivers"
         }
       ]
     },
