@@ -145,6 +145,12 @@ class PenaltyReaderTests(unittest.TestCase):
         self.assertIn("not evidence that no decisions have been published", body)
         self.assertNotIn("No stewards' decisions logged yet", body)
 
+    def test_empty_tracker_after_successful_discovery_keeps_existing_empty_state(self):
+        self.save("fia_discovery_status", {"ok": True})
+        body = f1lib.render_penalties(CTX, [])
+        self.assertIn("No stewards' decisions logged yet", body)
+        self.assertNotIn("publication status could not be verified", body)
+
     def test_exact_url_matching_and_pdf_fallback(self):
         self.document["url"] = URL + "?other=1"
         self.save("fia_media", {"documents": [self.document]})
