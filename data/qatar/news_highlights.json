@@ -1,8 +1,8 @@
 {
-  "reviewed_at": "2026-11-30T14:06:13Z",
-  "expires_at": "2026-12-01T06:00:00Z",
+  "reviewed_at": "2026-11-30T15:03:05Z",
+  "expires_at": "2026-12-01T03:00:00Z",
   "through_session": "Race",
-  "feed_fingerprint": "99633be83aa281e8bb6653a9c81dd2849bdd2da99312f88bfb30b630330c45a0",
+  "feed_fingerprint": "79b8bea15646a3cbb2f4ae487c7290bc32c72aede69d4cf88077cda8801845c2",
   "items": [
     {
       "topic": "Session outcome",
@@ -64,18 +64,26 @@
     },
     {
       "topic": "Championship",
-      "title": "Ferrari secures second in the Constructors’ standings at Qatar",
-      "date": "2026-11-29",
-      "summary": "Hamilton finished sixth and Leclerc seventh, enough to secure Ferrari second behind Mercedes. The official teams’ table now shows Ferrari on 531 points and Red Bull Racing and McLaren level on 456.",
-      "why_it_matters": "Ferrari’s position is settled before Abu Dhabi; the remaining constructors’ places are still live.",
+      "title": "Qatar leaves Audi two points behind Haas in P7 fight",
+      "date": "2026-11-30",
+      "summary": "Gabriel Bortoleto's P10 added one point to lift Audi to 29; Oliver Bearman finished P11 and said Haas lost a point-scoring chance after Audi's early undercut. The official standings put Audi two points behind Haas (31) for seventh with Abu Dhabi to come. Ferrari's second place is secure on 531 points, while Red Bull and McLaren are tied third on 456.",
+      "why_it_matters": "The finale can still decide seventh. The drivers' separate post-race accounts explain the strategic stakes without treating either assessment as an independent finding.",
       "sources": [
         {
-          "label": "Formula1.com on Hamilton and Leclerc, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/hamilton-and-leclerc-explain-qatar-gp-issues-as-ferrari-secure-p2-in-constructors-despite-painful-run.4ynulgN6A4Ktl7SLfdA0kc"
+          "label": "Formula1.com on Bortoleto's Qatar point, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
+        },
+        {
+          "label": "Formula1.com on Bearman's Qatar strategy assessment, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
         },
         {
           "label": "Formula1.com official 2026 Teams’ standings",
           "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com official Qatar Race Result",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },

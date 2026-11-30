@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-11-30T12:40:33Z",
-  "expires_at": "2026-12-01T12:40:33Z",
+  "reviewed_at": "2026-11-30T15:08:21Z",
+  "expires_at": "2026-12-01T03:00:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -55,15 +55,27 @@
       ]
     },
     {
-      "topic": "Haas line-up",
-      "title": "Camara is confirmed for Abu Dhabi as Haas completes its 2026 race line-up",
-      "date": "2026-11-22",
-      "summary": "Haas confirmed Rafael Camara for both remaining 2026 Grands Prix before his full-time F1 campaign in 2027. He is a confirmed Abu Dhabi race driver, not merely a possible FP1 substitute; the event-specific FIA entry list remains unavailable.",
-      "why_it_matters": "Keep the race line-up separate from mandatory rookie FP1 substitutions and from the 2027 pairing.",
+      "topic": "Audi-Haas P7 fight",
+      "title": "Qatar leaves Audi two points behind Haas for P7",
+      "date": "2026-11-30",
+      "summary": "Bortoleto finished P10 for one point, lifting Audi to 29; Bearman was P11 for Haas and said the team lost a points chance after Audi's early undercut. The official Teams' table has Haas on 31 and Audi on 29 with one race remaining.",
+      "why_it_matters": "The two-point gap leaves seventh open in the finale. Keep Bearman's explanation attributed as his assessment, not an official finding.",
       "sources": [
         {
-          "label": "Formula1.com: Haas confirms Camara for the final 2026 races, 22 November",
-          "url": "https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj"
+          "label": "Formula1.com on Bortoleto's Qatar point, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
+        },
+        {
+          "label": "Formula1.com on Bearman's Qatar strategy assessment, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
+        },
+        {
+          "label": "Formula1.com official 2026 Teams' standings",
+          "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com official Qatar Race Result",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },

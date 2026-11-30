@@ -189,6 +189,12 @@ class GPParityTests(unittest.TestCase):
             "5mmDojxBdiltjPgeIxAKOq",
             sources,
         )
+        audi = next(item for item in briefing["items"]
+                    if item["topic"] == "Audi-Haas P7 fight")
+        self.assertIn("two points behind Haas", audi["title"])
+        self.assertIn("Haas on 31 and Audi on 29", audi["summary"])
+        self.assertTrue(any("bortoleto-hopeful-for-audi" in source["url"]
+                            for source in audi["sources"]))
 
     def test_las_vegas_briefing_keeps_constructors_fifth_open(self):
         briefing = json.loads(
@@ -630,6 +636,15 @@ class GPParityTests(unittest.TestCase):
         championship = stories["Championship"]
         self.assertIn("531 points", championship["summary"])
         self.assertIn("456", championship["summary"])
+        self.assertIn("Audi two points behind Haas", championship["title"])
+        self.assertIn("29", championship["summary"])
+        self.assertIn("31", championship["summary"])
+        self.assertTrue(any(
+            source["url"].endswith(
+                "bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
+            )
+            for source in championship["sources"]
+        ))
         stewards = stories["Safety and line-up"]
         self.assertIn("no further action", stewards["summary"])
         self.assertIn("do not imply a penalty", stewards["why_it_matters"])
