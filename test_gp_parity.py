@@ -77,6 +77,37 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Crawford drove Fernando Alonso's car in FP1", schedule)
         self.assertNotIn("confirmed he will drive Fernando Alonso's car", schedule)
 
+    def test_qatar_carryover_is_removed_after_race_classification(self):
+        qatar = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
+        qatar.update(
+            status="live",
+            results=[{
+                "label": "Race",
+                "headers": [
+                    "Pos.", "No.", "Driver", "Team", "Laps", "Time / Retired", "Pts."
+                ],
+                "rows": [[
+                    "1", "12", "Kimi Antonelli ANT", "Mercedes", "57",
+                    "1:23:58.209", "25",
+                ]],
+            }],
+            extra={}, weather={}, weather_ok=False,
+        )
+        pages = content_qatar.build_pages(qatar, self.env)
+        for slug in ("overview", "notes", "schedule"):
+            self.assertNotIn("Verified Las Vegas carry-over", pages[slug]["body"])
+            self.assertNotIn("expected to be Qatar", pages[slug]["body"])
+
+        qatar.update(status="past", results=[])
+        post_race_pages = content_qatar.build_pages(qatar, self.env)
+        for slug in ("overview", "notes", "schedule"):
+            self.assertNotIn("Verified Las Vegas carry-over", post_race_pages[slug]["body"])
+
+        qatar.update(status="future", results=[])
+        pre_race_pages = content_qatar.build_pages(qatar, self.env)
+        for slug in ("overview", "notes", "schedule"):
+            self.assertIn("Verified Las Vegas carry-over", pre_race_pages[slug]["body"])
+
     def test_las_vegas_mclaren_update_is_not_mislabeled_as_an_fia_filing(self):
         ctx = dict(self.contexts["las-vegas"], status="future")
         self.assertIs(build.BESPOKE["las-vegas"], content_las_vegas.build_pages)

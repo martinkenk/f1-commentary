@@ -682,8 +682,13 @@ belong to that event; do not carry them forward again.
 Qatar's own energy limits, tyre prescriptions and upgrades must come from
 Qatar publications, not copied Las Vegas figures. Published source readers
 appear on the relevant pages as collection succeeds; discovery failures stay visible.</p>"""
-    for slug in ("overview", "notes", "schedule"):
-        pages[slug]["body"] = carryover + pages[slug]["body"]
+    race_result_available = any(
+        result.get("label") == "Race" and result.get("rows")
+        for result in ctx.get("results", [])
+    )
+    if ctx.get("status") != "past" and not race_result_available:
+        for slug in ("overview", "notes", "schedule"):
+            pages[slug]["body"] = carryover + pages[slug]["body"]
     pages["notes"]["body"] += f"""<p><strong>PU-use baseline:</strong>
 FIA Document 8 lists season-to-date elements used by all 22 drivers before
 Qatar running. It is not a local penalty list; see the full table and source
