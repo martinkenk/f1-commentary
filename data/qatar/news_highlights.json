@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-11-30T06:21:43Z",
+  "reviewed_at": "2026-11-30T14:06:13Z",
   "expires_at": "2026-12-01T06:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "99633be83aa281e8bb6653a9c81dd2849bdd2da99312f88bfb30b630330c45a0",
@@ -8,7 +8,7 @@
       "topic": "Session outcome",
       "title": "Antonelli wins after debris damage blunts Russell and Red Bull",
       "date": "2026-11-29",
-      "summary": "Kimi Antonelli took his 10th win of the season by 31.476 seconds. George Russell started from pole and led into the second half before damage and a long second stop to clear debris cost him. Russell said the debris damaged his floor and cost downforce; Mercedes later identified it as a rival front-wing dive plane, not the polystyrene initially suspected. Max Verstappen said debris after Isack Hadjar ran wide damaged his front wing and sidepod; Hadjar reported a damaged front wing and further problems but could not pinpoint their cause.",
+      "summary": "Kimi Antonelli took his 10th win of the season by 31.476 seconds. George Russell started from pole and led into the second half before damage and a long second stop to clear debris cost him. Russell said the debris damaged his floor and cost downforce; Mercedes later identified it as a rival front-wing dive plane, not the polystyrene initially suspected. Max Verstappen said debris after Isack Hadjar ran wide damaged his front wing and sidepod; Red Bull principal Laurent Mekies later said gravel from Hadjar's Lap 1 run-wide struck Verstappen across multiple areas, including the front wing, sidepod and rear wing, leaving extensive damage. Hadjar reported a damaged front wing and further problems but could not pinpoint their cause.",
       "why_it_matters": "The damage context helps explain Red Bull's P4/P8 and its tie with McLaren for third entering Abu Dhabi; keep Hadjar's damage cause uncertain.",
       "sources": [
         {
@@ -22,6 +22,10 @@
         {
           "label": "Formula1.com on Verstappen and Hadjar's Qatar damage, 29 November",
           "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de"
+        },
+        {
+          "label": "Formula1.com on Mekies's damage explanation, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
         },
         {
           "label": "Formula1.com on Russell's Qatar damage, 29 November",
