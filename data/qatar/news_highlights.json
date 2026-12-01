@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-01T17:28:30Z",
-  "expires_at": "2026-12-01T18:45:00Z",
+  "reviewed_at": "2026-12-01T19:00:23Z",
+  "expires_at": "2026-12-02T08:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "08b15ef9fd013de75f75283d14a688378efd5fb18bbc514120c3ad7fc8b696e3",
   "items": [
@@ -8,8 +8,8 @@
       "topic": "Session outcome",
       "title": "Antonelli wins as debris costs Russell a shot at victory",
       "date": "2026-12-01",
-      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell's car was damaged by debris and Mercedes spent extra time trying to remove it. Separately, Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth. Formula1.com reported on 1 December that the Qatar win was Antonelli’s tenth of 2026, joining the ten-wins-in-a-season club.",
-      "why_it_matters": "Keep the official result separate from Mercedes and Red Bull’s damage accounts; the latest F1.com feature confirms this was Antonelli’s tenth victory of 2026.",
+      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell's car was damaged by debris and Mercedes spent extra time trying to remove it. Pirelli said all finishers made two stops and the podium drivers first stopped on lap 11 under the VSC; its written C2 starter count conflicts with its graphic, so no start-tyre total is repeated. Red Bull principal Laurent Mekies separately attributed damage to Verstappen and Hadjar. Formula1.com confirmed Antonelli's tenth win of 2026.",
+      "why_it_matters": "Keep the official result separate from team damage accounts and Pirelli's unresolved start-tyre count; the race strategy and safety follow-ups remain relevant to the finale.",
       "sources": [
         {
           "label": "Formula1.com Qatar race report, 29 November",
@@ -26,6 +26,10 @@
         {
           "label": "Formula1.com on Antonelli’s tenth 2026 victory, 1 December",
           "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
+        },
+        {
+          "label": "Pirelli official Qatar post-race report, 29 November",
+          "url": "https://press.pirelli.com/antonelli-claims-tenth-win-of-the-season-in-qatar/"
         }
       ]
     },

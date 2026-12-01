@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-01T17:11:18Z",
-  "expires_at": "2026-12-01T18:45:00Z",
+  "reviewed_at": "2026-12-01T19:00:23Z",
+  "expires_at": "2026-12-02T08:00:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -101,19 +101,19 @@
       ]
     },
     {
-      "topic": "Team form",
-      "title": "McLaren and Red Bull remain level; Stella reviews Qatar tyre call",
-      "date": "2026-11-30",
-      "summary": "Red Bull and McLaren enter Abu Dhabi tied on 456 points for third. Andrea Stella said two Hard sets would have been the better Qatar race choice and that a car issue caused Norris’s poor launch; these are McLaren’s post-race assessments, not evidence of an Abu Dhabi performance advantage.",
-      "why_it_matters": "Third is level heading into the finale. Attribute McLaren’s tyre and launch explanations to the team, not as settled causes of future performance.",
+      "topic": "Abu Dhabi timetable",
+      "title": "Final-weekend F1 schedule confirmed for Abu Dhabi",
+      "date": "2026-12-01",
+      "summary": "Formula1.com published the Yas Marina timetable: FP1 Friday 4 December at 13:30 GST, FP2 at 17:00; FP3 Saturday at 14:30, qualifying at 18:00; and the 58-lap Grand Prix Sunday 6 December at 17:00. GST is four hours ahead of UTC.",
+      "why_it_matters": "Use the circuit-local session times and the separately labelled Tallinn conversions; do not confuse support-race times with the F1 schedule.",
       "sources": [
         {
-          "label": "Formula1.com on Stella and McLaren’s Abu Dhabi showdown, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/why-stella-is-encouraged-ahead-of-mclarens-championship-showdown-with-red-bull.5kp23twZUrWJh6Ez8FdhOE"
+          "label": "Formula1.com official 2026 Abu Dhabi timetable, published 1 December",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
         },
         {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
-          "url": "https://www.formula1.com/en/results/2026/team"
+          "label": "Formula1.com Abu Dhabi schedule and venue guide, 1 December",
+          "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7"
         }
       ]
     }
