@@ -175,6 +175,12 @@ _EVENT_MARKERS = {
     "united-arab-emirates": {"abu dhabi", "yas marina", "emirates"},
 }
 
+_DEMONYM_MARKERS = {
+    "australian", "chinese", "japanese", "malaysian", "canadian",
+    "austrian", "british", "belgian", "hungarian", "italian", "mexican",
+    "brazilian",
+}
+
 
 def _keywords_for(ctx):
     """Lower-case tokens that mark an article as belonging to this GP."""
@@ -555,7 +561,7 @@ def relevant(article, ctx):
     )).lower()
     target = _EVENT_MARKERS.get(ctx.get("dir", ""), set())
     other_in_headline = any(
-        other != ctx.get("dir") and any(k in headline for k in markers)
+        other != ctx.get("dir") and any(_event_marker_in_text(headline, k) for k in markers)
         for other, markers in _EVENT_MARKERS.items()
     )
     if target and not any(k in headline for k in target) and other_in_headline:
@@ -587,10 +593,22 @@ def relevant(article, ctx):
 
 def _competing_event_in_body(ctx, body):
     text = body.lower()
+    target = _EVENT_MARKERS.get(ctx.get("dir", ""), set())
+    lead = re.split(r"(?<=[.!?])\s+", text, maxsplit=1)[0]
+    if any(marker in lead for marker in target):
+        text = lead
     return any(
-        other != ctx.get("dir") and any(k in text for k in markers)
+        other != ctx.get("dir") and any(_event_marker_in_text(text, k) for k in markers)
         for other, markers in _EVENT_MARKERS.items()
     )
+
+
+def _event_marker_in_text(text, marker):
+    if marker in _DEMONYM_MARKERS:
+        return bool(re.search(rf"\b{marker}\s+(?:grand prix|gp)\b", text))
+    if marker == "saudi":
+        return bool(re.search(r"\bsaudi(?: arabian)?\s+(?:grand prix|gp)\b", text))
+    return marker in text
 
 
 def _upgrade_f1_meta(article):

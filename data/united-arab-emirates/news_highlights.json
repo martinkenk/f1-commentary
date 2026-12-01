@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-01T09:58:30Z",
-  "expires_at": "2026-12-01T10:58:30Z",
+  "reviewed_at": "2026-12-01T13:34:01Z",
+  "expires_at": "2026-12-01T17:00:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
     {
       "topic": "Championships settled",
       "title": "Antonelli wins Qatar as both 2026 titles are settled",
-      "date": "2026-11-29",
-      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his 10th victory of the season. He had secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Abu Dhabi cannot change either title winner.",
+      "date": "2026-12-01",
+      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026, a milestone confirmed by Formula1.com on 1 December. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Abu Dhabi cannot change either title winner.",
       "why_it_matters": "The finale decides the remaining positions, not either championship winner.",
       "sources": [
         {
@@ -22,47 +22,35 @@
         {
           "label": "Formula1.com official Qatar race result, 29 November",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "Formula1.com on Antonelli’s tenth 2026 win, 1 December",
+          "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
         }
       ]
     },
     {
       "topic": "Constructors' standings",
       "title": "Racing Bulls hold fifth, but Alpine can still catch them in Abu Dhabi",
-      "date": "2026-11-29",
-      "summary": "After Qatar, the official Teams' table has Racing Bulls on 116 points and Alpine on 87. Formula1.com reported Gasly calling Alpine's Qatar weekend worse than expected; both Alpine drivers finished outside the top ten. Abu Dhabi has no Sprint and up to 43 team points are available, so Alpine can still take fifth with a 30-point swing.",
-      "why_it_matters": "Keep fifth place open in the preview: Alpine can still overturn the deficit, but its Qatar result brought no points.",
+      "date": "2026-12-01",
+      "summary": "After Qatar, the official Teams' table has Racing Bulls on 116 points and Alpine on 87. Red Bull and McLaren are level on 456 for third, while Haas lead Audi 31–29 for seventh. Abu Dhabi has no Sprint and up to 43 team points are available, so Alpine can still take fifth with a 30-point swing.",
+      "why_it_matters": "Keep fifth place open: Alpine can still overturn the deficit, while the tied fight for third and the two-point gap for seventh are also live. The 43-point maximum is not a forecast.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Teams' standings after Qatar",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com Qatar Race Result, rechecked 29 November 20:05 UTC",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-        },
-        {
-          "label": "FIA Document 50 final Race Classification, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf#page=2"
-        },
-        {
-          "label": "FIA Document 51 Championship Points, constructors, pages 4–5",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=4"
-        },
-        {
-          "label": "Formula1.com official 2026 Abu Dhabi weekend timetable",
+          "label": "Formula1.com official Abu Dhabi timetable, checked 1 December",
           "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
         },
         {
-          "label": "Formula1.com guide to Constructors' points",
+          "label": "Formula1.com guide to Constructors’ points",
           "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
         },
         {
-          "label": "Formula1.com on Alpine's Qatar struggles, 30 November",
+          "label": "Formula1.com on Alpine’s Qatar form, 30 November",
           "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
-        },
-        {
-          "label": "Formula1.com official Qatar Race Result",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },
@@ -70,19 +58,19 @@
       "topic": "Audi-Haas P7 fight",
       "title": "Qatar leaves Audi two points behind Haas for P7",
       "date": "2026-11-30",
-      "summary": "Bortoleto finished P10 for one point, lifting Audi to 29; Bearman was P11 for Haas and said the team lost a points chance after Audi's early undercut. The official Teams' table has Haas on 31 and Audi on 29 with one race remaining.",
+      "summary": "Bortoleto finished P10 for one point, lifting Audi to 29; Bearman was P11 for Haas and said the team lost a points chance after Audi’s early undercut. The official post-Qatar Teams’ table has Haas on 31 and Audi on 29 with one race remaining.",
       "why_it_matters": "The two-point gap leaves seventh open in the finale. Keep Bearman's explanation attributed as his assessment, not an official finding.",
       "sources": [
         {
-          "label": "Formula1.com on Bortoleto's Qatar point, 30 November",
+          "label": "Formula1.com on Bortoleto’s Qatar point, 30 November",
           "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
         },
         {
-          "label": "Formula1.com on Bearman's Qatar strategy assessment, 30 November",
+          "label": "Formula1.com on Bearman’s Qatar strategy assessment, 30 November",
           "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
         },
         {
-          "label": "Formula1.com official 2026 Teams' standings",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
@@ -94,50 +82,38 @@
     {
       "topic": "Championship context",
       "title": "Russell leads Hamilton by seven points for third entering the finale",
-      "date": "2026-11-29",
-      "summary": "Official post-Qatar standings checked on 29 November list Russell on 282 points, Hamilton on 275, Norris on 274 and Leclerc on 256. Red Bull and McLaren are level on 456 constructors’ points. These are current post-Qatar totals, not a copied pre-weekend snapshot.",
+      "date": "2026-12-01",
+      "summary": "Official Drivers’ standings checked 1 December list Russell on 282 points, Hamilton on 275, Norris on 274 and Leclerc on 256. Red Bull and McLaren are level on 456 Constructors’ points. These are current post-Qatar totals, not a copied pre-weekend snapshot.",
       "why_it_matters": "The Drivers’ fight for third and open Constructors’ positions remain live for Abu Dhabi; both title winners are already settled.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Drivers’ standings after Qatar",
+          "label": "Formula1.com official 2026 Drivers’ standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com official 2026 Teams’ standings after Qatar",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com Qatar Race Result, rechecked 29 November 20:05 UTC",
+          "label": "Formula1.com official Qatar Race Result",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-        },
-        {
-          "label": "FIA Document 50 final Race Classification, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_race_classification.pdf#page=2"
-        },
-        {
-          "label": "FIA Document 51 Championship Points, drivers, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf#page=2"
         }
       ]
     },
     {
       "topic": "Team form",
-      "title": "McLaren and Red Bull level for Abu Dhabi showdown",
+      "title": "McLaren and Red Bull remain level; Stella reviews Qatar tyre call",
       "date": "2026-11-30",
-      "summary": "Red Bull and McLaren enter Abu Dhabi tied on 456 points for third. Andrea Stella said McLaren's Qatar choice to save only one Hard set per driver proved suboptimal and that a car issue caused Lando Norris's poor launch. Separately, Red Bull's Laurent Mekies attributed Max Verstappen's P4 to extensive left-side damage after gravel from Isack Hadjar's Lap 1 run-wide; these are team accounts about Qatar, not Abu Dhabi performance predictions.",
-      "why_it_matters": "Third is level heading into the finale. Stella's explanations are team-attributed context, not proof of either team's Abu Dhabi performance advantage.",
+      "summary": "Red Bull and McLaren enter Abu Dhabi tied on 456 points for third. Andrea Stella said two Hard sets would have been the better Qatar race choice and that a car issue caused Norris’s poor launch; these are McLaren’s post-race assessments, not evidence of an Abu Dhabi performance advantage.",
+      "why_it_matters": "Third is level heading into the finale. Attribute McLaren’s tyre and launch explanations to the team, not as settled causes of future performance.",
       "sources": [
         {
-          "label": "Formula1.com on Stella and McLaren's Abu Dhabi showdown with Red Bull, 30 November",
+          "label": "Formula1.com on Stella and McLaren’s Abu Dhabi showdown, 30 November",
           "url": "https://www.formula1.com/en/latest/article/why-stella-is-encouraged-ahead-of-mclarens-championship-showdown-with-red-bull.5kp23twZUrWJh6Ez8FdhOE"
         },
         {
-          "label": "Formula1.com official 2026 Teams' standings after Qatar",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/team"
-        },
-        {
-          "label": "Formula1.com: Mekies explains Red Bull damage in Qatar, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
         }
       ]
     }

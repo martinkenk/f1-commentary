@@ -158,6 +158,24 @@ class EnrichmentTests(unittest.TestCase):
         }
         self.assertFalse(enrich.relevant(article, spain))
 
+    def test_relevant_keeps_target_lead_in_multi_event_article(self):
+        qatar = {"dir": "qatar", "keywords": {"qatar", "lusail"}}
+        article = {
+            "title": "F1 drivers who won at least 10 Grands Prix in a single season",
+            "url": "https://www.formula1.com/en/latest/article/season-wins",
+            "source": "Formula1.com",
+            "src_kind": "f1",
+        }
+        body = (
+            "Kimi Antonelli's victory in the Qatar Grand Prix was his tenth of 2026. "
+            "The young Italian's win at Lusail put him in the ten-wins-in-a-season club. "
+            "The achievement joined an exclusive group. "
+            "Earlier victories came in China, Japan and Miami."
+        )
+        with patch.object(enrich, "_f1_body_cached", return_value=body), \
+                patch.object(enrich, "_upgrade_f1_meta"):
+            self.assertTrue(enrich.relevant(article, qatar))
+
     def test_relevant_rejects_competing_event_after_deferred_body_fetch(self):
         spain = {
             "dir": "spain",

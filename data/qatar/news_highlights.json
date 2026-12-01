@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-12-01T09:58:30Z",
-  "expires_at": "2026-12-01T10:58:30Z",
+  "reviewed_at": "2026-12-01T13:32:29Z",
+  "expires_at": "2026-12-01T17:00:00Z",
   "through_session": "Race",
-  "feed_fingerprint": "a02d0d8aca035c94e2cdef61d4785b3cae634ca6905181eb8984f44edee159d2",
+  "feed_fingerprint": "38b5e8c7a5f5e0ed5399e0fadd1518e2c28b46732703b4cdd8b3797f89900b3c",
   "items": [
     {
       "topic": "Session outcome",
       "title": "Antonelli wins as debris costs Russell a shot at victory",
-      "date": "2026-11-29",
-      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell's car was damaged by debris and Mercedes spent extra time trying to remove it. Separately, Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth.",
-      "why_it_matters": "Keep the official finishing order separate from Mercedes and Red Bull's post-race accounts.",
+      "date": "2026-12-01",
+      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell's car was damaged by debris and Mercedes spent extra time trying to remove it. Separately, Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth. Formula1.com reported on 1 December that the Qatar win was Antonelli’s tenth of 2026, joining the ten-wins-in-a-season club.",
+      "why_it_matters": "Keep the official result separate from Mercedes and Red Bull’s damage accounts; the latest F1.com feature confirms this was Antonelli’s tenth victory of 2026.",
       "sources": [
         {
           "label": "Formula1.com Qatar race report, 29 November",
@@ -22,6 +22,10 @@
         {
           "label": "Formula1.com on Mekies's damage explanation, 30 November",
           "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
+        },
+        {
+          "label": "Formula1.com on Antonelli’s tenth 2026 victory, 1 December",
+          "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
         }
       ]
     },
