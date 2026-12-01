@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-01T05:46:28Z",
-  "expires_at": "2026-12-01T07:46:28Z",
+  "reviewed_at": "2026-12-01T08:12:47Z",
+  "expires_at": "2026-12-01T09:12:47Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
     {
       "topic": "Championships settled",
-      "title": "Antonelli and Mercedes have clinched both 2026 titles",
-      "date": "2026-11-08",
-      "summary": "Kimi Antonelli secured the Drivers’ Championship in Mexico City on 1 November; Mercedes clinched the Constructors’ title in São Paulo on 8 November. Abu Dhabi cannot change either title winner.",
+      "title": "Antonelli wins Qatar as both 2026 titles are settled",
+      "date": "2026-11-29",
+      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his 10th victory of the season. He had secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Abu Dhabi cannot change either title winner.",
       "why_it_matters": "The finale decides the remaining positions, not either championship winner.",
       "sources": [
         {
@@ -18,6 +18,10 @@
         {
           "label": "Formula1.com: Mercedes clinches Constructors’ title, 8 November",
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
+        },
+        {
+          "label": "Formula1.com official Qatar race result, 29 November",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },
@@ -120,7 +124,7 @@
       "topic": "Team form",
       "title": "McLaren and Red Bull level for Abu Dhabi showdown",
       "date": "2026-11-30",
-      "summary": "McLaren and Red Bull enter Abu Dhabi tied on 456 points for third; Ferrari's second place is secure on 531. Andrea Stella said McLaren should have planned for two Hard sets rather than focusing on Mediums in Qatar. He also credited recent upgrades with improving the MCL40's predictability and attributed Lando Norris's poor launch to a technical issue the team must address before Abu Dhabi.",
+      "summary": "Red Bull and McLaren enter Abu Dhabi tied on 456 points for third. Andrea Stella said McLaren's Qatar choice to save only one Hard set per driver proved suboptimal and that a car issue caused Lando Norris's poor launch. Separately, Red Bull's Laurent Mekies attributed Max Verstappen's P4 to extensive left-side damage after gravel from Isack Hadjar's Lap 1 run-wide; these are team accounts about Qatar, not Abu Dhabi performance predictions.",
       "why_it_matters": "Third is level heading into the finale. Stella's explanations are team-attributed context, not proof of either team's Abu Dhabi performance advantage.",
       "sources": [
         {
@@ -130,6 +134,10 @@
         {
           "label": "Formula1.com official 2026 Teams' standings after Qatar",
           "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com: Mekies explains Red Bull damage in Qatar, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
         }
       ]
     }
