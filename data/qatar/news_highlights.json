@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-01T05:46:28Z",
-  "expires_at": "2026-12-01T07:46:28Z",
+  "reviewed_at": "2026-12-01T08:43:37Z",
+  "expires_at": "2026-12-01T09:55:00Z",
   "through_session": "Race",
   "feed_fingerprint": "a02d0d8aca035c94e2cdef61d4785b3cae634ca6905181eb8984f44edee159d2",
   "items": [
     {
       "topic": "Session outcome",
-      "title": "Antonelli wins as damage shapes Qatar's race aftermath",
+      "title": "Antonelli wins as debris costs Russell a shot at victory",
       "date": "2026-11-29",
-      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell had aerodynamic damage and a long stop while Mercedes tried to remove debris; its Monday debrief revisited the lost lap time. Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth.",
+      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell's car was damaged by debris and Mercedes spent extra time trying to remove it. Separately, Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth.",
       "why_it_matters": "Keep the official finishing order separate from Mercedes and Red Bull's post-race accounts.",
       "sources": [
         {
@@ -20,48 +20,28 @@
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         },
         {
-          "label": "Formula1.com on Verstappen and Hadjar's Qatar damage, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/it-definitely-hurt-my-pace-verstappen-and-hadjar-detail-damage-caused-to-red-bull-cars-in-qatar-gp.3XStNIU82DrcciAJSGb8de"
-        },
-        {
           "label": "Formula1.com on Mekies's damage explanation, 30 November",
           "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
-        },
-        {
-          "label": "Formula1.com Monday debrief on Russell's Qatar damage, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/the-true-cost-of-russells-race-losing-damage-in-qatar.1MJUQE9fUOGsCbYJMhSHhU"
-        },
-        {
-          "label": "Formula1.com on Russell's Qatar damage, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
-        },
-        {
-          "label": "Formula1.com team reports from Qatar Race day, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-race-day-in-qatar-2026.g6YbgxKkDW7Udph8h1Yti"
         }
       ]
     },
     {
       "topic": "Team relations",
-      "title": "Antonelli offered Qatar win to help Russell in Drivers’ standings",
+      "title": "Antonelli offered Russell the win, but no swap was needed",
       "date": "2026-11-29",
-      "summary": "Antonelli said he was willing to let Russell pass after Russell's damage, but the team told him to continue because Russell was too far behind. Wolff said he intervened when their early battle was too close, then later allowed them to race again. Russell finished second.",
-      "why_it_matters": "Separate Antonelli's offer and Wolff's early intervention from a completed team-order swap: the classified result stayed unchanged.",
+      "summary": "Antonelli said he was willing to let Russell pass after Russell's damage, but Mercedes told him to continue because Russell was too far behind. Wolff said he intervened when their early battle was too close, then later allowed them to race again. Russell finished second.",
+      "why_it_matters": "This was an unexecuted offer, not a change to the result; Russell remains third in the Drivers' standings going into Abu Dhabi.",
       "sources": [
         {
-          "label": "Formula1.com on Antonelli’s offer, 29 November",
+          "label": "Formula1.com on Antonelli's offer, 29 November",
           "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD"
         },
         {
-          "label": "Formula1.com on Wolff’s intervention, 29 November",
+          "label": "Formula1.com on Wolff's intervention, 29 November",
           "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr"
         },
         {
-          "label": "Formula1.com on Russell's reaction, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
-        },
-        {
-          "label": "Formula1.com official 2026 Drivers’ standings",
+          "label": "Formula1.com official 2026 Drivers' standings",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         }
       ]
@@ -70,23 +50,19 @@
       "topic": "Championship",
       "title": "Ferrari secured second; Abu Dhabi still has constructor fights",
       "date": "2026-11-30",
-      "summary": "The official post-Qatar Teams' standings put Ferrari on 531 points in second, Red Bull and McLaren tied on 456 for third, and Racing Bulls (116) 29 ahead of Alpine (87) for fifth. Abu Dhabi has no Sprint, so up to 43 points are available to a team in the Grand Prix; Alpine can still pass with a 30-point swing.",
+      "summary": "The official post-Qatar Teams' standings put Ferrari on 531 points in second, Red Bull and McLaren tied on 456 for third, with Red Bull ranked ahead on the current table; Racing Bulls (116) are 29 ahead of Alpine (87) for fifth. Abu Dhabi has no Sprint in Formula 1, so up to 43 points are available to a team in the Grand Prix; Alpine can still pass with a 30-point swing.",
       "why_it_matters": "P2 is settled; the tied P3 contest and the 29-point P5 gap can still change in the finale.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Teams’ standings",
+          "label": "Formula1.com official 2026 Teams' standings",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com on Ferrari securing second in the Teams' Championship, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/vasseur-praises-drivers-for-perfect-execution-as-ferrari-secure-p2-in-the-teams-championship.3gMUldNB2c7mZeKMvGBAip"
+          "label": "Formula1.com official Abu Dhabi weekend schedule",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
         },
         {
-          "label": "Formula1.com Abu Dhabi 2026 weekend schedule",
-          "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
-        },
-        {
-          "label": "Formula1.com Constructors’ Championship points guide",
+          "label": "Formula1.com Constructors' Championship points guide",
           "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
         }
       ]
@@ -107,12 +83,8 @@
           "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
         },
         {
-          "label": "Formula1.com official 2026 Teams’ standings",
+          "label": "Formula1.com official 2026 Teams' standings",
           "url": "https://www.formula1.com/en/results/2026/team"
-        },
-        {
-          "label": "Formula1.com official Qatar Race Result",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },
@@ -134,10 +106,6 @@
         {
           "label": "Formula1.com official 2026 Teams' standings",
           "url": "https://www.formula1.com/en/results/2026/team"
-        },
-        {
-          "label": "Formula1.com official Abu Dhabi weekend schedule",
-          "url": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
         }
       ]
     }
