@@ -1,8 +1,8 @@
 {
-  "reviewed_at": "2026-12-01T13:32:29Z",
-  "expires_at": "2026-12-01T17:00:00Z",
+  "reviewed_at": "2026-12-01T17:11:18Z",
+  "expires_at": "2026-12-01T18:45:00Z",
   "through_session": "Race",
-  "feed_fingerprint": "38b5e8c7a5f5e0ed5399e0fadd1518e2c28b46732703b4cdd8b3797f89900b3c",
+  "feed_fingerprint": "1ac71f964e08af353cb4db2c1d8062a38b005804af0ff0bf5d296451ce64e71c",
   "items": [
     {
       "topic": "Session outcome",
@@ -30,86 +30,57 @@
       ]
     },
     {
-      "topic": "Team relations",
-      "title": "Antonelli offered Russell the win, but no swap was needed",
-      "date": "2026-11-29",
-      "summary": "Antonelli said he was willing to let Russell pass after Russell's damage, but Mercedes told him to continue because Russell was too far behind. Wolff said he intervened when their early battle was too close, then later allowed them to race again. Russell finished second.",
-      "why_it_matters": "This was an unexecuted offer, not a change to the result; Russell remains third in the Drivers' standings going into Abu Dhabi.",
+      "topic": "Start safety",
+      "title": "FIA reinforces start procedures after Qatar grid-running marshal scare",
+      "date": "2026-12-01",
+      "summary": "The Race reports that the marshal assigned to signal when the final cars were on the grid left the back of the field early and ran along the pit wall as the start sequence began. The article says the FIA and circuit reviewed the incident and reinforced the procedure; it is a secondary report, not a cited FIA notice.",
+      "why_it_matters": "The exposed marshal movement raises a start-procedure safety question for future rounds. Attribute the account to The Race and do not imply a separate public FIA ruling.",
       "sources": [
         {
-          "label": "Formula1.com on Antonelli's offer, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/antonelli-clarifies-offer-to-hand-russell-qatar-gp-win-as-he-celebrates-unbelievable-pace.2Ucz4CubLoz1Q6DmN4K9sD"
+          "label": "The Race report on the Qatar grid marshal incident, 1 December",
+          "url": "https://www.the-race.com/formula-1/fia-reinforces-procedures-after-qatar-grid-running-marshal-scare/"
+        }
+      ]
+    },
+    {
+      "topic": "Raceability",
+      "title": "Drivers renew calls for Lusail changes after sparse passing",
+      "date": "2026-12-01",
+      "summary": "The Race reports only a handful of overtakes after a frenetic opening lap and quotes Lando Norris and Oliver Bearman describing passing as effectively impossible. Carlos Sainz and Lewis Hamilton suggested layout changes; these are driver views, not an announced circuit redesign.",
+      "why_it_matters": "Any discussion of a Lusail redesign must balance Formula 1 racing with the circuit's other uses. Keep the complaints attributed and separate from an official change.",
+      "sources": [
+        {
+          "label": "The Race report on drivers' calls for Qatar changes, 1 December",
+          "url": "https://www.the-race.com/formula-1/overtaking-is-impossible-f1-drivers-renew-calls-for-qatar-gp-changes/"
+        }
+      ]
+    },
+    {
+      "topic": "Championship picture",
+      "title": "Titles are settled; Qatar leaves the final driver and team positions open",
+      "date": "2026-12-01",
+      "summary": "Kimi Antonelli's Drivers' title and Mercedes' Constructors' title are settled, and Ferrari secured Teams' P2. After Qatar, the official Drivers' table has George Russell on 282, Lewis Hamilton on 275, Lando Norris on 274 and Charles Leclerc on 256; the Teams' table has Red Bull and McLaren tied on 456 for third, Racing Bulls ahead of Alpine 116–87, and Haas ahead of Audi 31–29.",
+      "why_it_matters": "Abu Dhabi decides the remaining positions, not either title. Keep all point totals dated to the post-Qatar tables.",
+      "sources": [
+        {
+          "label": "Formula1.com on Antonelli winning the Drivers' title, 1 November",
+          "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
         },
         {
-          "label": "Formula1.com on Wolff's intervention, 29 November",
-          "url": "https://www.formula1.com/en/latest/article/too-much-of-a-2016-reminder-wolff-explains-the-call-to-stop-antonelli-racing-russell-in-qatar.5H1v50NYMmYnvuKmJNHVnr"
+          "label": "Formula1.com on Mercedes clinching the Constructors' title, 8 November",
+          "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
         },
         {
-          "label": "Formula1.com official 2026 Drivers' standings",
+          "label": "Formula1.com official 2026 Drivers' standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/drivers"
-        }
-      ]
-    },
-    {
-      "topic": "Championship",
-      "title": "Ferrari secured second; Abu Dhabi still has constructor fights",
-      "date": "2026-11-30",
-      "summary": "The official post-Qatar Teams' standings put Ferrari on 531 points in second, Red Bull and McLaren tied on 456 for third, with Red Bull ranked ahead on the current table; Racing Bulls (116) are 29 ahead of Alpine (87) for fifth. Abu Dhabi has no Sprint in Formula 1, so up to 43 points are available to a team in the Grand Prix; Alpine can still pass with a 30-point swing.",
-      "why_it_matters": "P2 is settled; the tied P3 contest and the 29-point P5 gap can still change in the finale.",
-      "sources": [
+        },
         {
-          "label": "Formula1.com official 2026 Teams' standings",
+          "label": "Formula1.com official 2026 Teams' standings, checked 1 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com official Abu Dhabi weekend schedule",
+          "label": "Formula1.com official Abu Dhabi timetable, checked 1 December",
           "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
-        },
-        {
-          "label": "Formula1.com Constructors' Championship points guide",
-          "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
-        }
-      ]
-    },
-    {
-      "topic": "Audi-Haas fight",
-      "title": "Bortoleto's point leaves Audi two points from Haas for P7",
-      "date": "2026-11-30",
-      "summary": "Gabriel Bortoleto's P10 added one point to Audi's total of 29; Oliver Bearman finished P11 for Haas, who have 31. Bearman said Audi's early undercut cost him a points chance; that is his assessment, not an official finding.",
-      "why_it_matters": "The two-point deficit keeps the P7 fight open for Abu Dhabi; distinguish the drivers' accounts from the official classification and totals.",
-      "sources": [
-        {
-          "label": "Formula1.com on Bortoleto's Qatar point, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
-        },
-        {
-          "label": "Formula1.com on Bearman's Qatar strategy assessment, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
-        },
-        {
-          "label": "Formula1.com official 2026 Teams' standings",
-          "url": "https://www.formula1.com/en/results/2026/team"
-        }
-      ]
-    },
-    {
-      "topic": "Alpine form",
-      "title": "Alpine's Qatar struggle leaves its fifth-place fight unresolved",
-      "date": "2026-11-30",
-      "summary": "Formula1.com reported Pierre Gasly describing Alpine's Qatar weekend as worse than expected; the official classification lists Gasly 14th and Franco Colapinto 13th. After Qatar, Alpine remain 29 points behind Racing Bulls for fifth, with one race still to come.",
-      "why_it_matters": "The result provides context, not a forecast: Alpine can still overturn the 29-point deficit in Abu Dhabi, but Qatar brought neither driver points.",
-      "sources": [
-        {
-          "label": "Formula1.com on Alpine's Qatar struggles, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
-        },
-        {
-          "label": "Formula1.com official Qatar Race Result",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-        },
-        {
-          "label": "Formula1.com official 2026 Teams' standings",
-          "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
     }
