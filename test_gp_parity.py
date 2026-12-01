@@ -173,10 +173,10 @@ class GPParityTests(unittest.TestCase):
         item = next(item for item in briefing["items"]
                     if item["topic"] == "Constructors' standings")
         self.assertIn("Racing Bulls on 116 points and Alpine on 87", item["summary"])
-        self.assertIn("no Formula 1 Sprint", item["summary"])
-        self.assertIn("up to 43 points", item["summary"])
-        self.assertIn("at least 30", item["summary"])
-        self.assertIn("fifth is not yet secured", item["summary"])
+        self.assertIn("no Sprint", item["summary"])
+        self.assertIn("up to 43 team points", item["summary"])
+        self.assertIn("30-point swing", item["summary"])
+        self.assertIn("fifth", item["why_it_matters"])
         sources = {source["url"] for source in item["sources"]}
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
@@ -190,6 +190,7 @@ class GPParityTests(unittest.TestCase):
             "5mmDojxBdiltjPgeIxAKOq",
             sources,
         )
+        self.assertTrue(any("it-was-far-worse-than-we-thought" in url for url in sources))
         audi = next(item for item in briefing["items"]
                     if item["topic"] == "Audi-Haas P7 fight")
         self.assertIn("two points behind Haas", audi["title"])
@@ -625,12 +626,18 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Race")
-        self.assertEqual(len(briefing["items"]), 4)
+        self.assertEqual(len(briefing["items"]), 5)
         stories = {item["topic"]: item for item in briefing["items"]}
         self.assertEqual(
             set(stories),
-            {"Session outcome", "Team relations", "Championship", "Audi-Haas fight"},
+            {"Session outcome", "Team relations", "Championship", "Audi-Haas fight",
+             "Alpine form"},
         )
+        alpine = stories["Alpine form"]
+        self.assertIn("Gasly 14th and Franco Colapinto 13th", alpine["summary"])
+        self.assertIn("29 points behind Racing Bulls", alpine["summary"])
+        self.assertTrue(any("it-was-far-worse-than-we-thought" in source["url"]
+                            for source in alpine["sources"]))
         session = stories["Session outcome"]
         self.assertIn("won by 31.476 seconds", session["summary"])
         self.assertIn("gravel from Isack Hadjar's Lap 1 run-wide", session["summary"])
