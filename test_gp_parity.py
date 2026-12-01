@@ -626,12 +626,17 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/qatar/news_highlights.json").read_text()
         )
         self.assertEqual(briefing["through_session"], "Race")
-        self.assertEqual(len(briefing["items"]), 4)
+        self.assertEqual(len(briefing["items"]), 5)
         stories = {item["topic"]: item for item in briefing["items"]}
         self.assertEqual(
             set(stories),
-            {"Session outcome", "Start safety", "Raceability", "Championship picture"},
+            {"Session outcome", "Ferrari team agreement", "Start safety", "Raceability",
+             "Championship picture"},
         )
+        ferrari = stories["Ferrari team agreement"]
+        self.assertIn("The agreement remains private", ferrari["summary"])
+        self.assertTrue(any("leclerc-hints-hamilton" in source["url"]
+                            for source in ferrari["sources"]))
         safety = stories["Start safety"]
         self.assertIn("FIA and circuit reviewed the incident", safety["summary"])
         self.assertTrue(any("fia-reinforces-procedures-after-qatar" in source["url"]
