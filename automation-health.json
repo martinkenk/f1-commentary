@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-01T06:41:16.774316+00:00",
-  "run_id": "46591703664",
-  "refresh_key": "20261201T063600Z",
-  "refresh_mode": "pre-session",
-  "collection_gp": "",
+  "generated_at": "2026-12-01T06:50:05.189676+00:00",
+  "run_id": "46593022774",
+  "refresh_key": "",
+  "refresh_mode": "full",
+  "collection_gp": "qatar",
   "collection": {
     "calendar": "success",
-    "enrichment": "failure",
-    "fia_media": "failure",
-    "race_tyres": "failure",
+    "enrichment": "success",
+    "fia_media": "success",
+    "race_tyres": "success",
     "session_results": "success",
     "standings": "success"
   },
   "last_collection_checks": {
     "calendar": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-01T06:38:12.986624+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-01T06:48:08.930121+00:00"
     },
     "enrichment": {
-      "outcome": "failure",
-      "gp": "",
-      "checked_at": "2026-12-01T06:38:12.986624+00:00"
+      "outcome": "success",
+      "gp": "qatar",
+      "checked_at": "2026-12-01T06:48:08.930121+00:00"
     },
     "fia_media": {
-      "outcome": "failure",
-      "gp": "",
-      "checked_at": "2026-12-01T06:38:12.986624+00:00"
+      "outcome": "success",
+      "gp": "qatar",
+      "checked_at": "2026-12-01T06:48:08.930121+00:00"
     },
     "race_tyres": {
-      "outcome": "failure",
-      "gp": "",
-      "checked_at": "2026-12-01T06:38:12.986624+00:00"
+      "outcome": "success",
+      "gp": "qatar",
+      "checked_at": "2026-12-01T06:48:08.930121+00:00"
     },
     "session_results": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-01T06:38:12.986624+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-01T06:48:08.930121+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-01T06:38:12.986624+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-01T06:48:08.930121+00:00"
     }
   },
   "events": {
@@ -470,36 +470,36 @@
       "sessions": {
         "Practice 1": {
           "digest": "cfc1c6690caf6ecc4e788bc0e4d7b543da03bee6178ff997fe89a4f17cf3aa9f",
-          "fetched_at": "2026-12-01T06:38:01+00:00",
+          "fetched_at": "2026-12-01T06:48:08+00:00",
           "retained": false
         },
         "Practice 2": {
           "digest": "f89af34956c9f6fb62506006a06232c7b7dd13e24d9d7a5d1a6c33a7ef2520c3",
-          "fetched_at": "2026-12-01T06:38:01+00:00",
+          "fetched_at": "2026-12-01T06:48:08+00:00",
           "retained": false
         },
         "Practice 3": {
           "digest": "278a499291503b806b8123f457828f6bb9501185e6fdff047efe9d9db22a2071",
-          "fetched_at": "2026-12-01T06:38:01+00:00",
+          "fetched_at": "2026-12-01T06:48:08+00:00",
           "retained": false
         },
         "Qualifying": {
           "digest": "ac0b04b2c265813b416cdcefb735d49b057394f4284c9dccfb5d1603319820c6",
-          "fetched_at": "2026-12-01T06:38:01+00:00",
+          "fetched_at": "2026-12-01T06:48:08+00:00",
           "retained": false
         },
         "Starting Grid": {
           "digest": "e4944f25d4477b5bb79676a60d1adddf1bbd9cef2adedab07d6030a7d8fab642",
-          "fetched_at": "2026-12-01T06:38:01+00:00",
+          "fetched_at": "2026-12-01T06:48:08+00:00",
           "retained": false
         },
         "Race": {
           "digest": "84e76bcf6263c1eeb7a9c37246e85179bdd00c99337ac57e3d03230e64ccb7e6",
-          "fetched_at": "2026-12-01T06:38:01+00:00",
+          "fetched_at": "2026-12-01T06:48:08+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-12-01T06:38:01+00:00"
+      "results_checked_at": "2026-12-01T06:48:08+00:00"
     },
     "united-arab-emirates": {
       "sessions": {},
@@ -510,7 +510,7 @@
     {
       "gp": "qatar",
       "kind": "source_error",
-      "message": "Race tyre collection: https://coffeecornermotorsport.com/feed/: Unsupported publisher feed format: invalid XML; https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT: Published article is access-restricted; no login or protected API attempted; https://coffeecornermotorsport.com/qatar-grand-prix-2026-tyre-strategy/: Missing or unsupported article publication date"
+      "message": "Race tyre collection: https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-qatar-gp.5jG6npXHmc1nInAyTc1ybT: Published article is access-restricted; no login or protected API attempted"
     },
     {
       "gp": "united-arab-emirates",
@@ -521,21 +521,6 @@
       "gp": "united-arab-emirates",
       "kind": "source_error",
       "message": "FIA screenshot collection: {'url': 'https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix', 'error': 'No saved FIA discovery manifest'}"
-    },
-    {
-      "gp": "collection",
-      "kind": "source_error",
-      "message": "enrichment collector failed; retained data is not fresh"
-    },
-    {
-      "gp": "collection",
-      "kind": "source_error",
-      "message": "fia_media collector failed; retained data is not fresh"
-    },
-    {
-      "gp": "collection",
-      "kind": "source_error",
-      "message": "race_tyres collector failed; retained data is not fresh"
     }
   ]
 }
