@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-11-30T21:50:32Z",
-  "expires_at": "2026-12-01T03:00:00Z",
+  "reviewed_at": "2026-12-01T00:59:59Z",
+  "expires_at": "2026-12-01T02:59:59Z",
   "through_session": "Race",
-  "feed_fingerprint": "29d5427c2ff00c09020f842bd8240223df60345902ba151868582e8b4da62b5f",
+  "feed_fingerprint": "a02d0d8aca035c94e2cdef61d4785b3cae634ca6905181eb8984f44edee159d2",
   "items": [
     {
       "topic": "Session outcome",
-      "title": "Antonelli wins as damage shapes Russell and Red Bull's Qatar races",
+      "title": "Antonelli wins as damage shapes Qatar's race aftermath",
       "date": "2026-11-29",
-      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell had aerodynamic damage and a long stop while Mercedes tried to remove debris. Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth.",
-      "why_it_matters": "Attribute the damage explanations to the report and team principal; the official classification remains Antonelli, Russell, Piastri.",
+      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Russell said damage affected his Mercedes, and Formula1.com's Monday debrief returned to the cost of that incident. Red Bull principal Laurent Mekies separately described how gravel after Isack Hadjar's Lap 1 run-wide compromised Max Verstappen's race. These are attributed team accounts, not FIA findings.",
+      "why_it_matters": "Keep the official finishing order separate from Mercedes and Red Bull's post-race accounts.",
       "sources": [
         {
           "label": "Formula1.com Qatar race report, 29 November",
@@ -26,6 +26,10 @@
         {
           "label": "Formula1.com on Mekies's damage explanation, 30 November",
           "url": "https://www.formula1.com/en/latest/article/an-unfortunate-sequence-mekies-clarifies-how-friendly-fire-from-hadjar-compromised-verstappens-race-in-qatar.6FXQdF8JzPNNbJwlEBjsOK"
+        },
+        {
+          "label": "Formula1.com Monday debrief on Russell's Qatar damage, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/the-true-cost-of-russells-race-losing-damage-in-qatar.1MJUQE9fUOGsCbYJMhSHhU"
         },
         {
           "label": "Formula1.com on Russell's Qatar damage, 29 November",
@@ -72,6 +76,10 @@
         {
           "label": "Formula1.com official 2026 Teams’ standings",
           "url": "https://www.formula1.com/en/results/2026/team"
+        },
+        {
+          "label": "Formula1.com on Ferrari securing second in the Teams' Championship, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/vasseur-praises-drivers-for-perfect-execution-as-ferrari-secure-p2-in-the-teams-championship.3gMUldNB2c7mZeKMvGBAip"
         },
         {
           "label": "Formula1.com Abu Dhabi 2026 weekend schedule",
