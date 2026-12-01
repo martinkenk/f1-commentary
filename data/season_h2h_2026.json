@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "checked_at": "2026-12-01T21:50:51+00:00",
+  "checked_at": "2026-12-01T22:52:05+00:00",
   "expected": [
     "australia/qualifying",
     "australia/race-result",
@@ -7537,7 +7537,7 @@
       "label": "Qualifying",
       "date": "2026-11-20",
       "url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/qualifying",
-      "fetched_at": "2026-12-01T21:50:51+00:00",
+      "fetched_at": "2026-12-01T22:52:05+00:00",
       "drivers": [
         {
           "code": "ANT",
@@ -7725,7 +7725,7 @@
       "label": "Race",
       "date": "2026-11-21",
       "url": "https://www.formula1.com/en/results/2026/races/1300/las-vegas/race-result",
-      "fetched_at": "2026-12-01T21:50:51+00:00",
+      "fetched_at": "2026-12-01T22:52:05+00:00",
       "drivers": [
         {
           "code": "VER",
@@ -7913,7 +7913,7 @@
       "label": "Qualifying",
       "date": "2026-11-28",
       "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
-      "fetched_at": "2026-12-01T21:50:51+00:00",
+      "fetched_at": "2026-12-01T22:52:05+00:00",
       "drivers": [
         {
           "code": "RUS",
@@ -8101,7 +8101,7 @@
       "label": "Race",
       "date": "2026-11-29",
       "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-      "fetched_at": "2026-12-01T21:50:51+00:00",
+      "fetched_at": "2026-12-01T22:52:05+00:00",
       "drivers": [
         {
           "code": "ANT",
