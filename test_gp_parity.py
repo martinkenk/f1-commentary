@@ -395,6 +395,15 @@ class GPParityTests(unittest.TestCase):
             "will run Freddie Slater in the Young Driver Test at Yas Marina",
             "does not specify his test day",
             content_abu_dhabi.SLATER_TEST,
+            "FIA Timetable V2, Document 3, issued 2 December",
+            "standard non-Sprint format",
+            "FIA Formula 2 Sprint Race is scheduled for Saturday at 16:15",
+            "Friday 4 December has FP1 at 13:30 and FP2 at 17:00",
+            "Saturday 5 December has FP3 at 14:30 and Qualifying at 18:00",
+            "Grand Prix starts Sunday 6 December at 17:00 local time",
+            content_abu_dhabi.FIA_TIMETABLE + "#page=3",
+            content_abu_dhabi.FIA_TIMETABLE + "#page=4",
+            content_abu_dhabi.FIA_TIMETABLE + "#page=5",
         ):
             self.assertIn(detail, schedule)
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])

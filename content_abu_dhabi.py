@@ -38,6 +38,10 @@ FIA_COMPETITION_VISA = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_competition_visa.pdf"
 )
+FIA_TIMETABLE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_timetable_v2.pdf"
+)
 SLATER_TEST = (
     "https://www.formula1.com/en/latest/article/"
     "slater-to-drive-for-audi-in-abu-dhabi-post-season-test."
@@ -110,6 +114,23 @@ def _fia_visa_summary():
 """
 
 
+def _fia_timetable_summary():
+    return f"""
+<h2 class="sec">Revised FIA weekend timetable</h2>
+<p>FIA Timetable V2, Document 3, issued 2 December, confirms Formula 1's
+standard non-Sprint format: Friday 4 December has FP1 at 13:30 and FP2 at
+17:00; Saturday 5 December has FP3 at 14:30 and Qualifying at 18:00; the
+Grand Prix starts Sunday 6 December at 17:00 local time. A separate FIA
+Formula 2 Sprint Race is scheduled for Saturday at 16:15. These F1 session
+times match the calendar above.</p>
+<p class="src">FIA Timetable V2: <a href="{FIA_TIMETABLE}#page=3" target="_blank"
+rel="noopener">Friday, page 3</a> · <a href="{FIA_TIMETABLE}#page=4"
+target="_blank" rel="noopener">Saturday, page 4</a> ·
+<a href="{FIA_TIMETABLE}#page=5" target="_blank" rel="noopener">Sunday, page 5</a>.
+</p>
+"""
+
+
 def build_pages(ctx, env):
     pages = content_generic.build_pages(ctx, env)
     if ctx.get("status") not in ("future", "live"):
@@ -118,6 +139,7 @@ def build_pages(ctx, env):
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
+        + _fia_timetable_summary()
         + f'<p><strong>Post-season test:</strong> Formula1.com reports that Audi '
         f'will run Freddie Slater in the Young Driver Test at Yas Marina, but does '
         f'not specify his test day. This is separate from the Grand Prix and its '
