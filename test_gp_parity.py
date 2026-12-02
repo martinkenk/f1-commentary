@@ -1353,7 +1353,7 @@ class GPParityTests(unittest.TestCase):
         ctx.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         reliability = content_qatar.build_pages(ctx, self.env)["reliability"]["body"]
 
-        self.assertIn("FP2 reliability watch", reliability)
+        self.assertIn("FP2 incident (cause unconfirmed)", reliability)
         self.assertIn("does not establish a cause", reliability)
         self.assertIn("do not label this a confirmed power-unit failure", reliability)
 

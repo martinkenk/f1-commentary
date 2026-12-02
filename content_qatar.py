@@ -1571,8 +1571,8 @@ a virus, then handed his Aston Martin to Jak Crawford for FP1 before driving
 in FP2. Crawford's practice outing did not change the race entry.
 <a href="{QATAR_FP2_REPORT}">Formula1.com FP2 report</a> ·
 <a href="{FIA_QATAR_ENTRY_LIST}#page=2">FIA entry list, page 2</a>.</p>"""
-    hamilton_fp2 = f"""<p><strong>FP2 reliability watch:</strong> Lewis
-Hamilton stopped off track after reporting a loss of power, prompting a
+    hamilton_fp2 = f"""<p><strong>FP2 incident (cause unconfirmed):</strong>
+Lewis Hamilton stopped off track after reporting a loss of power, prompting a
 Virtual Safety Car. The official session report does not establish a cause;
 do not label this a confirmed power-unit failure.
 <a href="{QATAR_FP2_REPORT}">Formula1.com FP2 report</a>.</p>"""
