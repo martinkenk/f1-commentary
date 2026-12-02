@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-02T08:23:05Z",
-  "expires_at": "2026-12-02T09:45:00Z",
+  "reviewed_at": "2026-12-02T09:39:44Z",
+  "expires_at": "2026-12-02T10:30:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -37,11 +37,11 @@
       "why_it_matters": "Keep fifth place open: Alpine can still overturn the deficit, while the tied fight for third and the two-point gap for seventh are also live. The 43-point maximum is not a forecast.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 2 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com official Abu Dhabi timetable, checked 1 December",
+          "label": "Formula1.com official Abu Dhabi timetable, checked 2 December",
           "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
         },
         {
@@ -70,7 +70,7 @@
           "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
         },
         {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 2 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
@@ -87,11 +87,11 @@
       "why_it_matters": "The Drivers’ fight for third and open Constructors’ positions remain live for Abu Dhabi; both title winners are already settled.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Drivers’ standings, checked 1 December",
+          "label": "Formula1.com official 2026 Drivers’ standings, checked 2 December",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 1 December",
+          "label": "Formula1.com official 2026 Teams’ standings, checked 2 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {

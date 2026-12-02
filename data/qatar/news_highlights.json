@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-02T08:23:05Z",
-  "expires_at": "2026-12-02T09:45:00Z",
+  "reviewed_at": "2026-12-02T09:39:44Z",
+  "expires_at": "2026-12-02T10:30:00Z",
   "through_session": "Race",
   "feed_fingerprint": "08b15ef9fd013de75f75283d14a688378efd5fb18bbc514120c3ad7fc8b696e3",
   "items": [
@@ -92,15 +92,15 @@
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
         },
         {
-          "label": "Formula1.com official 2026 Drivers' standings, checked 1 December",
+          "label": "Formula1.com official 2026 Drivers' standings, checked 2 December",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com official 2026 Teams' standings, checked 1 December",
+          "label": "Formula1.com official 2026 Teams' standings, checked 2 December",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com official Abu Dhabi timetable, checked 1 December",
+          "label": "Formula1.com official Abu Dhabi timetable, checked 2 December",
           "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
         }
       ]
