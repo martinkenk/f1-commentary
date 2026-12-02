@@ -342,11 +342,69 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.CONSTRUCTORS_GUIDE,
         ):
             self.assertIn(detail, body)
-
         past_pages = content_abu_dhabi.build_pages(
             dict(ctx, status="past"), self.env
         )
         self.assertNotIn("Constructor places still open", past_pages["teams"]["body"])
+
+    def test_abu_dhabi_fia_documents_are_visually_reviewed_and_summarized(self):
+        ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(ctx, self.env)
+
+        tyres = pages["tyres"]["body"]
+        for detail in (
+            "FIA tyre prescriptions",
+            "Mandatory race tyres are C3 and C4",
+            "25.0 psi",
+            "≥26.0 psi",
+            "26.0 psi",
+            "≥27.0 psi",
+            "−3.25°",
+            "−2.25°",
+            "Maximum tyre heating time is 2 hours",
+            content_abu_dhabi.FIA_PIRELLI_PREVIEW + "#page=2",
+        ):
+            self.assertIn(detail, tyres)
+
+        schedule = " ".join(pages["schedule"]["body"].split())
+        for detail in (
+            "Visa 23F1/301126",
+            "5.281 km",
+            "58-lap / 120-minute Grand Prix",
+            "Sunday 6 December at 17:00",
+            content_abu_dhabi.FIA_COMPETITION_VISA + "#page=3",
+            content_abu_dhabi.FIA_COMPETITION_VISA + "#page=4",
+            content_abu_dhabi.FIA_COMPETITION_VISA + "#page=9",
+            "post-season tests for 8–10 December",
+            content_abu_dhabi.FIA_COMPETITION_VISA + "#page=10",
+            "will run Freddie Slater in the Young Driver Test at Yas Marina",
+            "does not specify his test day",
+            content_abu_dhabi.SLATER_TEST,
+        ):
+            self.assertIn(detail, schedule)
+        self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
+
+        review = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/coverage_review.json")
+            .read_text()
+        )
+        media = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/fia_media.json")
+            .read_text()
+        )
+        self.assertTrue(review["reviewed_at"])
+        self.assertIn("Visually reviewed", review["basis"])
+        self.assertEqual(
+            review["fia_sha256"],
+            {
+                doc["url"]: doc["sha256"]
+                for doc in media["documents"]
+            },
+        )
+        visa = next(doc for doc in media["documents"]
+                    if doc["url"] == content_abu_dhabi.FIA_COMPETITION_VISA)
+        self.assertEqual([page["page"] for page in visa["pages"]], list(range(2, 11)))
 
     def test_las_vegas_moments_cite_a_historic_race(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "las-vegas")

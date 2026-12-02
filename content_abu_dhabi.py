@@ -30,6 +30,64 @@ HAAS_REPORT = (
     "why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar."
     "4z71PZoWFlMnLYn1z7yFJW"
 )
+FIA_PIRELLI_PREVIEW = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_competition_notes_-_pirelli_preview.pdf"
+)
+FIA_COMPETITION_VISA = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_competition_visa.pdf"
+)
+SLATER_TEST = (
+    "https://www.formula1.com/en/latest/article/"
+    "slater-to-drive-for-audi-in-abu-dhabi-post-season-test."
+    "vpzPMVWHL9FedzM0uZF9m"
+)
+
+
+def _fia_tyre_prescriptions():
+    return f"""
+<h2 class="sec">FIA tyre prescriptions — Competition Notes, Document 2</h2>
+<p>The FIA's version 5, Issue A Pirelli preview confirms the slick limits and also
+publishes intermediate and wet prescriptions. Mandatory race tyres are C3 and C4;
+C5 is the Q3 tyre. These are operating limits, not a driver-by-driver remaining-set
+inventory.</p>
+<div class="table-wrap"><table class="data compact">
+  <thead><tr><th>Tyre</th><th>Axle</th><th class="num">Minimum starting pressure</th>
+    <th class="num">Expected stabilized pressure</th><th class="num">Camber limit</th></tr></thead>
+  <tbody>
+    <tr><td>Slick</td><td>Front</td><td class="num">25.0 psi</td><td class="num">≥26.0 psi</td><td class="num">−3°</td></tr>
+    <tr><td>Slick</td><td>Rear</td><td class="num">25.0 psi</td><td class="num">≥26.0 psi</td><td class="num">−2.00°</td></tr>
+    <tr><td>Intermediate</td><td>Front</td><td class="num">26.0 psi</td><td class="num">≥27.0 psi</td><td class="num">−3.25°</td></tr>
+    <tr><td>Intermediate</td><td>Rear</td><td class="num">26.0 psi</td><td class="num">≥27.0 psi</td><td class="num">−2.25°</td></tr>
+    <tr><td>Wet</td><td>Front</td><td class="num">24.0 psi</td><td class="num">≥27.0 psi</td><td class="num">−3.25°</td></tr>
+    <tr><td>Wet</td><td>Rear</td><td class="num">24.0 psi</td><td class="num">≥27.0 psi</td><td class="num">−2.25°</td></tr>
+  </tbody>
+</table></div>
+<p>Maximum tyre heating time is 2 hours for slicks, intermediates and wets. The FIA
+defines the temperature checks at the tread and sidewall, not at blanket or controller
+set-points; its note allows prescriptions to be revised during the event.</p>
+<p class="src">Source: <a href="{FIA_PIRELLI_PREVIEW}#page=2" target="_blank" rel="noopener">
+FIA Competition Notes — Pirelli Preview, Document 2, version 5 Issue A, page 2</a>.
+Values were visually checked against the original page image.</p>
+"""
+
+
+def _fia_visa_summary():
+    return f"""
+<div class="callout accent">
+  <strong>FIA Competition Visa:</strong> Visa 23F1/301126 covers 3–6 December at
+  Yas Marina. It lists a 5.281 km lap and a 58-lap / 120-minute Grand Prix, starting
+  Sunday 6 December at 17:00 local time. Appendix B3 also schedules post-season
+  tests for 8–10 December. The weekend timetable below gives the Formula 1 session
+  schedule.
+  <span class="src">Source: <a href="{FIA_COMPETITION_VISA}#page=3" target="_blank" rel="noopener">
+  FIA Competition Visa, Appendix B3, page 3</a>;
+  <a href="{FIA_COMPETITION_VISA}#page=4" target="_blank" rel="noopener">page 4</a>;
+  <a href="{FIA_COMPETITION_VISA}#page=9" target="_blank" rel="noopener">Sunday timetable, page 9</a>;
+  <a href="{FIA_COMPETITION_VISA}#page=10" target="_blank" rel="noopener">post-season test timetable, page 10</a>.</span>
+</div>
+"""
 
 
 def build_pages(ctx, env):
@@ -37,6 +95,22 @@ def build_pages(ctx, env):
     if ctx.get("status") not in ("future", "live"):
         return pages
 
+    pages["tyres"]["body"] += _fia_tyre_prescriptions()
+    pages["schedule"]["body"] = (
+        _fia_visa_summary()
+        + f'<p><strong>Post-season test:</strong> Formula1.com reports that Audi '
+        f'will run Freddie Slater in the Young Driver Test at Yas Marina, but does '
+        f'not specify his test day. This is separate from the Grand Prix and its '
+        f'FP1 line-up. '
+        f'<a href="{SLATER_TEST}">Official announcement</a>.</p>'
+        + pages["schedule"]["body"]
+    )
+    pages["notes"]["body"] = (
+        '<div class="callout accent"><strong>FIA tyre check:</strong> '
+        'the event prescription now confirms slick, intermediate and wet limits; '
+        '<a href="tyres.html">see the full table on Tyres &amp; Strategy</a>.</div>'
+        + pages["notes"]["body"]
+    )
     pages["teams"]["body"] = card(
         "Constructor places still open",
         f"""<p>Mercedes have clinched the title and Ferrari are secured in second.
