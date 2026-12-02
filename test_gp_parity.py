@@ -236,6 +236,20 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("C3/C4 for the Race", tyres)
         self.assertNotIn("Pirelli's compound allocation: awaiting", tyres)
         self.assertIn(
+            "pirelli-abu-dhabi-2026-technical-preview.jpg",
+            tyres,
+        )
+        self.assertIn(
+            "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/",
+            tyres,
+        )
+        self.assertIn("minimum starting pressures of 25.0 psi front and rear", tyres)
+        self.assertIn("at least 26.0 psi front and rear", tyres)
+        self.assertIn("-3.00 degrees front and -2.00 degrees rear", tyres)
+        self.assertIn("subject to change after FP2", tyres)
+        self.assertIn("last year's race sat on the one-/two-stop borderline", tyres)
+        self.assertIn("cooler evening temperatures this year could make C5 more attractive", tyres)
+        self.assertNotIn(
             "Full Pirelli pressure-and-camber preview graphic for Abu Dhabi: awaiting",
             tyres,
         )
@@ -243,10 +257,18 @@ class GPParityTests(unittest.TestCase):
             tyres.count('src="../assets/pirelli-abu-dhabi-2026-tyre-nominations.jpg"'),
             1,
         )
+        self.assertEqual(
+            tyres.count('src="../assets/pirelli-abu-dhabi-2026-technical-preview.jpg"'),
+            1,
+        )
         self.assertIn("Full-resolution original", tyres)
         self.assertTrue(
             (Path(build.ROOT) / "assets_src"
              / "pirelli-abu-dhabi-2026-tyre-nominations.jpg").is_file()
+        )
+        self.assertTrue(
+            (Path(build.ROOT) / "assets_src"
+             / "pirelli-abu-dhabi-2026-technical-preview.jpg").is_file()
         )
 
         for page in ("overview", "teams", "notes"):
@@ -255,9 +277,11 @@ class GPParityTests(unittest.TestCase):
                 "title, constructors' places and driver farewells",
                 pages[page]["body"],
             )
-        self.assertIn("Pirelli selected C3/C4/C5", pages["notes"]["body"])
+        self.assertIn("Pirelli’s 1 December preview", pages["notes"]["body"])
+        self.assertIn("25.0 psi minimum starting pressure", pages["notes"]["body"])
+        self.assertIn("-3.00° front / -2.00° rear", pages["notes"]["body"])
         self.assertIn(
-            "https://press.pirelli.com/tyre-compounds-selected",
+            "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/",
             pages["notes"]["body"],
         )
         moments = pages["moments"]["body"]

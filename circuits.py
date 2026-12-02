@@ -562,7 +562,12 @@ CIRCUITS = {
         ),
         "tyre_notes": (
             "Falling track temperature through the race means graining early and better grip "
-            "later — the classic Yas Marina strategy question is when to give up track position."
+            "later — the classic Yas Marina strategy question is when to give up track position. "
+            '<a href="https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/">'
+            "Pirelli's 1 December preview</a> says last year's race sat on the one-/two-stop "
+            "borderline; cooler evening temperatures this year could make C5 more attractive "
+            "as a race tyre. Turn 9 most stresses the left-hand tyres, and the more abrasive "
+            "surface than Qatar helps limit graining. This is pre-weekend guidance, not a strategy forecast."
         ),
         "tyre_compounds": ("C3 Hard", "C4 Medium", "C5 Soft"),
         "tyre_compounds_source": (
@@ -575,8 +580,16 @@ CIRCUITS = {
         "tyre_nomination_source": (
             "https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season/"
         ),
-        "tyre_preview_pending": (
-            "Full Pirelli pressure-and-camber preview graphic for Abu Dhabi"
+        "tyre_preview_asset": "pirelli-abu-dhabi-2026-technical-preview.jpg",
+        "tyre_preview_source": (
+            "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
+        ),
+        "tyre_preview_source_label": "Pirelli technical preview, 1 December 2026",
+        "tyre_preview_details": (
+            "For slicks, Pirelli lists minimum starting pressures of 25.0 psi front "
+            "and rear, expected stabilized running pressure of at least 26.0 psi "
+            "front and rear, and end-of-stint camber limits of -3.00 degrees front "
+            "and -2.00 degrees rear. The figures are subject to change after FP2."
         ),
         "lineup_updates": [
             {
@@ -616,12 +629,12 @@ CIRCUITS = {
             "the current race lap record.",
             "Both 2026 titles are settled before this finale; check the current standings for any remaining-place battles.",
             '<a href="https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj">Haas confirmed Rafael Camara</a> for the final two 2026 Grands Prix, including Abu Dhabi; this does not confirm an FP1 rookie outing.',
-            '<a href="https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season/">Pirelli selected C3/C4/C5</a>; its Abu Dhabi graphic marks C5 for Qualifying and C3/C4 for the Race.',
+            '<a href="https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/">Pirelli’s 1 December preview</a> confirms C3/C4/C5, 25.0 psi minimum starting pressure and at least 26.0 psi expected running pressure front and rear, with -3.00° front / -2.00° rear end-of-stint camber limits. Pirelli says the figures may change after FP2.',
         ],
         "storylines": [
             "Both 2026 titles are settled; use the live standings to identify the final positions still mathematically open.",
             '<a href="https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj">Haas confirmed Rafael Camara</a> for Abu Dhabi; FP1 rookie entries remain a separate question.',
-            '<a href="https://press.pirelli.com/tyre-compounds-selected-for-the-final-three-races-of-the-season/">Pirelli selected C3/C4/C5</a>; the nomination graphic is not a pressure-and-camber preview.',
+            '<a href="https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/">Pirelli’s 1 December preview</a> confirms 25.0 psi minimum starting pressure and 26.0 psi expected running pressure on both axles, with -3.00° front / -2.00° rear end-of-stint camber limits; subject to change after FP2.',
             "Falling temperatures make the second half of the race quicker; expect late strategy gambles.",
         ],
     },
