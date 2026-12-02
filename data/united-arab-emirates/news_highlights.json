@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-12-02T10:41:42Z",
-  "expires_at": "2026-12-02T15:00:00Z",
+  "reviewed_at": "2026-12-02T11:13:55Z",
+  "expires_at": "2026-12-03T08:30:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
     {
       "topic": "Championships settled",
-      "title": "Antonelli wins Qatar as both 2026 titles are settled",
-      "date": "2026-12-01",
-      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026, a milestone confirmed by Formula1.com on 1 December. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Abu Dhabi cannot change either title winner.",
-      "why_it_matters": "The finale decides the remaining positions, not either championship winner.",
+      "title": "Antonelli wins Qatar as both titles settle; Russell leads the P3 fight",
+      "date": "2026-12-02",
+      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. The official 2 December Drivers’ table has Russell on 282 points, Hamilton on 275, Norris on 274 and Leclerc on 256. Abu Dhabi cannot change either title winner but decides the remaining positions.",
+      "why_it_matters": "The finale decides the remaining positions, including third, not either championship winner.",
       "sources": [
         {
           "label": "Formula1.com: Antonelli clinches Drivers’ title, 1 November",
@@ -22,6 +22,10 @@
         {
           "label": "Formula1.com official Qatar race result, 29 November",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+        },
+        {
+          "label": "Formula1.com official 2026 Drivers’ standings, checked 2 December",
+          "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
           "label": "Formula1.com on Antonelli’s tenth 2026 win, 1 December",
@@ -80,27 +84,6 @@
       ]
     },
     {
-      "topic": "Championship context",
-      "title": "Russell leads Hamilton by seven points for third entering the finale",
-      "date": "2026-12-01",
-      "summary": "Official Drivers’ standings checked 1 December list Russell on 282 points, Hamilton on 275, Norris on 274 and Leclerc on 256. Red Bull and McLaren are level on 456 Constructors’ points. These are current post-Qatar totals, not a copied pre-weekend snapshot.",
-      "why_it_matters": "The Drivers’ fight for third and open Constructors’ positions remain live for Abu Dhabi; both title winners are already settled.",
-      "sources": [
-        {
-          "label": "Formula1.com official 2026 Drivers’ standings, checked 2 December",
-          "url": "https://www.formula1.com/en/results/2026/drivers"
-        },
-        {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 2 December",
-          "url": "https://www.formula1.com/en/results/2026/team"
-        },
-        {
-          "label": "Formula1.com official Qatar Race Result",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
-        }
-      ]
-    },
-    {
       "topic": "Pirelli technical preview",
       "title": "Pirelli selects C3/C4/C5 for the Yas Marina finale",
       "date": "2026-12-01",
@@ -109,11 +92,24 @@
       "sources": [
         {
           "label": "Pirelli official Abu Dhabi technical preview, 1 December",
-          "url": "https://press.pirelli.com/abu-dhabi-grand-prix--the-finale-at-yas-marina/"
+          "url": "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
         },
         {
           "label": "Pirelli full Abu Dhabi technical preview graphic",
-          "url": "https://press.pirelli.com/download/1369673/abu+dhabitechnicalpreview.jpg?10000"
+          "url": "https://content.presspage.com/uploads/2363/14282774-2520-44f0-99fe-ed09618fe73a/1920_23-ae26-preview-en.jpg?10000"
+        }
+      ]
+    },
+    {
+      "topic": "Weekend weather",
+      "title": "Forecast is mostly dry; Friday FP2 offers representative conditions",
+      "date": "2026-12-02",
+      "summary": "Formula1.com’s 2 December forecast expects warm, mostly dry conditions: a 20% chance of rain on Friday and 0% on Saturday and Sunday. It says Friday FP2 will run in representative evening conditions, while FP1 and FP3 are expected to be slightly warmer.",
+      "why_it_matters": "This is a pre-event forecast, not observed weather; use it as context and check for updates during the weekend.",
+      "sources": [
+        {
+          "label": "Formula1.com Abu Dhabi weekend weather forecast, 2 December",
+          "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT"
         }
       ]
     }
