@@ -647,14 +647,25 @@ class GPParityTests(unittest.TestCase):
                             for source in raceability["sources"]))
         session = stories["Session outcome"]
         self.assertIn("won by 31.476 seconds", session["summary"])
-        self.assertIn("gravel from Isack Hadjar's Lap 1 run-wide", session["summary"])
+        self.assertIn("Arvid Lindblad hit a brake board on Lap 1", session["summary"])
+        self.assertIn("damaging Russell's floor", session["summary"])
+        self.assertIn("gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen",
+                      session["summary"])
         self.assertIn("front wing, sidepod and rear wing", session["summary"])
+        self.assertNotIn("linked Russell's car damage to gravel from Isack Hadjar",
+                         session["summary"])
         self.assertNotIn("rival front-wing dive plane", session["summary"])
         session_sources = {source["url"] for source in session["sources"]}
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
             "61oCN0LccWDDdxuxJJo8nT",
+            session_sources,
+        )
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix."
+            "27NCSQqwFbiohFvxhmRaAB",
             session_sources,
         )
         self.assertIn(

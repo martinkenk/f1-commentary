@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-01T19:00:23Z",
+  "reviewed_at": "2026-12-02T03:05:45Z",
   "expires_at": "2026-12-02T08:00:00Z",
   "through_session": "Race",
   "feed_fingerprint": "08b15ef9fd013de75f75283d14a688378efd5fb18bbc514120c3ad7fc8b696e3",
@@ -8,12 +8,16 @@
       "topic": "Session outcome",
       "title": "Antonelli wins as debris costs Russell a shot at victory",
       "date": "2026-12-01",
-      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com linked Russell's car damage to gravel from Isack Hadjar's Lap 1 run-wide and identified damage to the front wing, sidepod and rear wing; Mercedes spent extra time trying to remove debris. Pirelli said all finishers made two stops and the podium drivers first stopped on lap 11 under the VSC; its written C2 starter count conflicts with its graphic, so no start-tyre total is repeated. Red Bull principal Laurent Mekies separately attributed damage to Verstappen and Hadjar. Formula1.com confirmed Antonelli's tenth win of 2026.",
-      "why_it_matters": "Keep the official result separate from team damage accounts and Pirelli's unresolved start-tyre count; the race strategy and safety follow-ups remain relevant to the finale.",
+      "summary": "Kimi Antonelli won by 31.476 seconds from George Russell, with Oscar Piastri third. Formula1.com reported Russell ran over debris on Lap 2 after Arvid Lindblad hit a brake board on Lap 1, damaging Russell's floor. Separately, Red Bull principal Laurent Mekies said gravel from Isack Hadjar's Lap 1 run-wide damaged Max Verstappen's front wing, sidepod and rear wing; Verstappen finished fourth and Hadjar eighth. Pirelli said all finishers made two stops and the podium drivers first stopped on lap 11 under the VSC; its written C2 starter count conflicts with its graphic, so no start-tyre total is repeated. Formula1.com reported on 1 December that the Qatar win was Antonelli’s tenth of 2026, joining the ten-wins-in-a-season club.",
+      "why_it_matters": "Keep the official result separate from Mercedes and Red Bull’s damage accounts; retain Pirelli's unresolved starter-count discrepancy rather than repeat a definitive number.",
       "sources": [
         {
           "label": "Formula1.com Qatar race report, 29 November",
           "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT"
+        },
+        {
+          "label": "Formula1.com on Russell's floor damage, 30 November",
+          "url": "https://www.formula1.com/en/latest/article/it-shouldnt-have-been-that-way-russell-reacts-to-damage-ruining-his-victory-chances-in-qatar-grand-prix.27NCSQqwFbiohFvxhmRaAB"
         },
         {
           "label": "Formula1.com official Qatar Race Result",
