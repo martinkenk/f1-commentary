@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-02T13:31:21+00:00",
-  "discovery_retrieved_at": "2026-12-02T13:31:16.532181+00:00",
+  "checked_at": "2026-12-02T13:55:35+00:00",
+  "discovery_retrieved_at": "2026-12-02T13:55:29.623342+00:00",
   "documents": [
     {
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_timetable_v2.pdf",
@@ -9,7 +9,7 @@
         "schedule"
       ],
       "sha256": "098efb46a37700857e5d4cd4b60abd1b380ef8f005817365be0da49f74b8a584",
-      "fetched_at": "2026-12-02T13:31:21+00:00",
+      "fetched_at": "2026-12-02T13:55:35+00:00",
       "pages": [
         {
           "page": 2,
@@ -41,7 +41,7 @@
         "tyres"
       ],
       "sha256": "7e345630265cf98cc64c88a8381d52755e13d3e30cb98b6217b7306ea4170157",
-      "fetched_at": "2026-12-02T13:31:21+00:00",
+      "fetched_at": "2026-12-02T13:55:35+00:00",
       "pages": [
         {
           "page": 2,
@@ -57,7 +57,7 @@
         "schedule"
       ],
       "sha256": "d77a64170cd31f9c16e65981383fbacde740c661bb2e3141884c7af712783213",
-      "fetched_at": "2026-12-02T13:31:21+00:00",
+      "fetched_at": "2026-12-02T13:55:35+00:00",
       "pages": [
         {
           "page": 2,
