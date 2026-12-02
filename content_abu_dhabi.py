@@ -43,6 +43,11 @@ SLATER_TEST = (
     "slater-to-drive-for-audi-in-abu-dhabi-post-season-test."
     "vpzPMVWHL9FedzM0uZF9m"
 )
+PIRELLI_TYRE_ALLOCATION = (
+    "https://www.formula1.com/en/latest/article/"
+    "what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix."
+    "6WBwC0BfRpZdK4j7VFTna7"
+)
 
 
 def _fia_tyre_prescriptions():
@@ -73,6 +78,21 @@ Values were visually checked against the original page image.</p>
 """
 
 
+def _pirelli_tyre_allocation():
+    return f"""
+<h2 class="sec">Pirelli's Abu Dhabi set allocation</h2>
+<p>Formula1.com reports that each driver has two sets of C3 Hard, three C4 Medium
+and eight C5 Soft tyres for the weekend, with an extra Soft set reserved for
+drivers who reach Q3. Intermediate and full-wet tyres are also available. If the
+race is dry, drivers must use at least two different slick compounds.</p>
+<p>These are initial weekend allocations, not the remaining sets available for the race;
+keep them separate from the event's race-set inventory.</p>
+<p class="src">Source: <a href="{PIRELLI_TYRE_ALLOCATION}" target="_blank" rel="noopener">
+Formula1.com, “What tyres will the teams and drivers have for the 2026 Abu Dhabi
+Grand Prix?”, 2 December 2026</a>.</p>
+"""
+
+
 def _fia_visa_summary():
     return f"""
 <div class="callout accent">
@@ -95,7 +115,7 @@ def build_pages(ctx, env):
     if ctx.get("status") not in ("future", "live"):
         return pages
 
-    pages["tyres"]["body"] += _fia_tyre_prescriptions()
+    pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
         + f'<p><strong>Post-season test:</strong> Formula1.com reports that Audi '
@@ -108,7 +128,12 @@ def build_pages(ctx, env):
     pages["notes"]["body"] = (
         '<div class="callout accent"><strong>FIA tyre check:</strong> '
         'the event prescription now confirms slick, intermediate and wet limits; '
-        '<a href="tyres.html">see the full table on Tyres &amp; Strategy</a>.</div>'
+        '<a href="tyres.html">see the full table on Tyres &amp; Strategy</a>. '
+        f'<strong>Pirelli allocation:</strong> two C3 Hard, three C4 Medium and '
+        f'eight C5 Soft sets per driver, with an extra Soft for Q3 and two slick '
+        f'compounds required in a dry race; these are initial allocations, not '
+        f'remaining sets. <a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com, '
+        f'2 December</a>.</div>'
         + pages["notes"]["body"]
     )
     pages["teams"]["body"] = card(

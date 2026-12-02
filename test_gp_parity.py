@@ -366,6 +366,20 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.FIA_PIRELLI_PREVIEW + "#page=2",
         ):
             self.assertIn(detail, tyres)
+        for detail in (
+            "two sets of C3 Hard",
+            "three C4 Medium",
+            "eight C5 Soft",
+            "extra Soft set reserved for",
+            "two different slick compounds",
+            "not the remaining sets available for the race",
+            content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
+        ):
+            self.assertIn(detail, tyres)
+        self.assertIn(
+            content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
+            pages["notes"]["body"],
+        )
 
         schedule = " ".join(pages["schedule"]["body"].split())
         for detail in (
@@ -384,6 +398,19 @@ class GPParityTests(unittest.TestCase):
         ):
             self.assertIn(detail, schedule)
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
+        briefing = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json")
+            .read_text()
+        )
+        pirelli = next(
+            item for item in briefing["items"]
+            if item["topic"] == "Pirelli technical preview"
+        )
+        self.assertIn("two Hard, three Medium and eight Soft", pirelli["summary"])
+        self.assertIn(
+            content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
+            {source["url"] for source in pirelli["sources"]},
+        )
 
         review = json.loads(
             (Path(__file__).parent / "data/united-arab-emirates/coverage_review.json")

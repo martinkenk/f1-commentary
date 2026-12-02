@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-02T11:13:55Z",
+  "reviewed_at": "2026-12-02T12:30:00Z",
   "expires_at": "2026-12-03T08:30:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -85,11 +85,15 @@
     },
     {
       "topic": "Pirelli technical preview",
-      "title": "Pirelli selects C3/C4/C5 for the Yas Marina finale",
-      "date": "2026-12-01",
-      "summary": "Pirelli's 1 December preview nominates C3/C4/C5 and says cooler evening conditions could make the softest compound more competitive than in 2025. Its full graphic currently lists minimum slick pressures of 25.0 psi front and rear (at least 26.0 psi stabilized) and end-of-stint camber limits of -3.00° front/-2.00° rear, subject to review after FP2.",
-      "why_it_matters": "Keep these technical limits attributed to the pre-event preview and provisional pending FP2; do not treat them as post-qualifying remaining-set data.",
+      "title": "Pirelli confirms C3/C4/C5 and 2/3/8 set allocations for Abu Dhabi",
+      "date": "2026-12-02",
+      "summary": "Pirelli's 1 December preview nominates C3/C4/C5 and says cooler evening conditions could make the softest compound more competitive than in 2025. Formula1.com's 2 December allocation report says each driver gets two Hard, three Medium and eight Soft sets, with an extra Soft reserved for Q3; a dry race requires two different slick compounds. Pirelli's full graphic lists minimum slick pressures of 25.0 psi front and rear (at least 26.0 psi stabilized) and end-of-stint camber limits of -3.00° front/-2.00° rear, subject to review after FP2. These are initial allocations, not remaining sets.",
+      "why_it_matters": "Use the allocation for weekend context, not as the post-qualifying remaining-set chart; retain the technical limits as pre-event and provisional pending FP2.",
       "sources": [
+        {
+          "label": "Formula1.com Abu Dhabi tyre allocation, 2 December",
+          "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7"
+        },
         {
           "label": "Pirelli official Abu Dhabi technical preview, 1 December",
           "url": "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
