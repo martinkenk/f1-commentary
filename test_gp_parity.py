@@ -198,6 +198,25 @@ class GPParityTests(unittest.TestCase):
         self.assertTrue(any("bortoleto-hopeful-for-audi" in source["url"]
                             for source in audi["sources"]))
 
+    def test_abu_dhabi_driver_p3_briefing_does_not_overattribute_threshold(self):
+        briefing = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json").read_text()
+        )
+        item = next(item for item in briefing["items"]
+                    if item["topic"] == "Championships settled")
+        self.assertIn("Russell’s P3 fight with Hamilton and Norris", item["summary"])
+        self.assertIn("seven points ahead of Hamilton and eight ahead of Norris",
+                      item["summary"])
+        self.assertNotIn("finale preview says Russell secures third", item["summary"])
+        sources = {source["url"] for source in item["sources"]}
+        self.assertIn("https://www.formula1.com/en/results/2026/drivers", sources)
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi."
+            "6p0LSVWZQsxryT7XQfiSyP",
+            sources,
+        )
+
     def test_las_vegas_briefing_keeps_constructors_fifth_open(self):
         briefing = json.loads(
             (Path(__file__).parent / "data/las-vegas/news_highlights.json").read_text()
