@@ -47,6 +47,10 @@ SLATER_TEST = (
     "slater-to-drive-for-audi-in-abu-dhabi-post-season-test."
     "vpzPMVWHL9FedzM0uZF9m"
 )
+CADILLAC_TEST_LINEUP = (
+    "https://www.cadillacf1team.com/news/"
+    "cadillac-formula-1-r-team-confirms-driver-line-up-for-abu-dhabi-post-season-test"
+)
 PIRELLI_TYRE_ALLOCATION = (
     "https://www.formula1.com/en/latest/article/"
     "what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix."
@@ -140,10 +144,13 @@ def build_pages(ctx, env):
     pages["schedule"]["body"] = (
         _fia_visa_summary()
         + _fia_timetable_summary()
-        + f'<p><strong>Post-season test:</strong> Formula1.com reports that Audi '
-        f'will run Freddie Slater in the Young Driver Test at Yas Marina, but does '
-        f'not specify his test day. This is separate from the Grand Prix and its '
-        f'FP1 line-up. '
+        + f'<p><strong>Post-season test, Tuesday 8 December:</strong> Cadillac '
+        f'confirms Zhou Guanyu in its Pirelli tire-testing car and Felipe Drugovich '
+        f'in the Young Driver test car. '
+        f'<a href="{CADILLAC_TEST_LINEUP}">Official Cadillac driver line-up</a>. '
+        f'Formula1.com reports that Audi will run Freddie Slater in the Young '
+        f'Driver Test at Yas Marina, but does not specify his test day. '
+        f'This is separate from the Grand Prix and its FP1 line-up. '
         f'<a href="{SLATER_TEST}">Official announcement</a>.</p>'
         + pages["schedule"]["body"]
     )
