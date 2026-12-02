@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-01T19:00:23Z",
-  "expires_at": "2026-12-02T08:00:00Z",
+  "reviewed_at": "2026-12-02T08:23:05Z",
+  "expires_at": "2026-12-02T09:45:00Z",
   "through_session": null,
   "feed_fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
   "items": [
@@ -101,19 +101,19 @@
       ]
     },
     {
-      "topic": "Abu Dhabi timetable",
-      "title": "Final-weekend F1 schedule confirmed for Abu Dhabi",
+      "topic": "Pirelli technical preview",
+      "title": "Pirelli selects C3/C4/C5 for the Yas Marina finale",
       "date": "2026-12-01",
-      "summary": "Formula1.com published the Yas Marina timetable: FP1 Friday 4 December at 13:30 GST, FP2 at 17:00; FP3 Saturday at 14:30, qualifying at 18:00; and the 58-lap Grand Prix Sunday 6 December at 17:00. GST is four hours ahead of UTC.",
-      "why_it_matters": "Use the circuit-local session times and the separately labelled Tallinn conversions; do not confuse support-race times with the F1 schedule.",
+      "summary": "Pirelli's 1 December preview nominates C3/C4/C5 and says cooler evening conditions could make the softest compound more competitive than in 2025. Its full graphic currently lists minimum slick pressures of 25.0 psi front and rear (at least 26.0 psi stabilized) and end-of-stint camber limits of -3.00° front/-2.00° rear, subject to review after FP2.",
+      "why_it_matters": "Keep these technical limits attributed to the pre-event preview and provisional pending FP2; do not treat them as post-qualifying remaining-set data.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Abu Dhabi timetable, published 1 December",
-          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+          "label": "Pirelli official Abu Dhabi technical preview, 1 December",
+          "url": "https://press.pirelli.com/abu-dhabi-grand-prix--the-finale-at-yas-marina/"
         },
         {
-          "label": "Formula1.com Abu Dhabi schedule and venue guide, 1 December",
-          "url": "https://www.formula1.com/en/latest/article/what-time-is-the-formula-1-2026-abu-dhabi-grand-prix-and-how-can-i-watch-it.auMfAZ07FZ6PXx40pSlS7"
+          "label": "Pirelli full Abu Dhabi technical preview graphic",
+          "url": "https://press.pirelli.com/download/1369673/abu+dhabitechnicalpreview.jpg?10000"
         }
       ]
     }
