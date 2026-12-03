@@ -988,6 +988,14 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Stewards: no further action on Lawson–Lindblad contact", penalties)
         self.assertIn(content_qatar.QATAR_RACING_BULLS_CONTACT, penalties)
         self.assertIn("six stints at the 27-lap cap", overview)
+        for page in (overview, notes):
+            self.assertIn("18 C2 Medium starters", page)
+            self.assertIn("20 first stints on C2", page)
+            self.assertIn(
+                "Colapinto and Perez as the only C1 Hard starters",
+                page,
+            )
+            self.assertIn(content_qatar.QATAR_F1_RACE_REPORT, page)
         self.assertIn(
             "Qatar Race: observed tyre strategy",
             " ".join(pages["tyres"]["body"].split()),
@@ -1000,7 +1008,16 @@ class GPParityTests(unittest.TestCase):
             "pit-in lap markers for each listed driver", normalized_tyres
         )
         self.assertIn("18 drivers started on C2 Medium", normalized_tyres)
-        self.assertIn("20 first stints on that compound", normalized_tyres)
+        self.assertIn(
+            "20 first stints on C2",
+            normalized_tyres,
+        )
+        self.assertIn(
+            "Colapinto and Perez were the only C1 Hard starters, consistent with "
+            "20 Medium and two Hard starts",
+            normalized_tyres,
+        )
+        self.assertIn(content_qatar.QATAR_F1_RACE_REPORT, tyres)
         for asset, source in (
             (
                 content_qatar.QATAR_PIRELLI_RACE_STINTS_ASSET,

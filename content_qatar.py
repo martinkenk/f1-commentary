@@ -22,6 +22,11 @@ QATAR_PIRELLI_QUALIFYING_STRATEGY = (
 QATAR_PIRELLI_RACE_REPORT = (
     "https://press.pirelli.com/antonelli-claims-tenth-win-of-the-season-in-qatar/"
 )
+QATAR_F1_RACE_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory."
+    "61oCN0LccWDDdxuxJJo8nT"
+)
 QATAR_PIRELLI_RACE_STINTS_IMAGE = (
     "https://content.presspage.com/uploads/2363/0495a17b-ae3c-4495-9d66-718f7e6c19ec/"
     "1920_22-qt26-race2-en.jpg?10000"
@@ -1742,6 +1747,13 @@ used a second C1 set, while Piastri finished on C2.
                 "bi-flag-checkered",
                 "accent",
             )
+            race_result_summary += f"""<p><strong>Start-tyre cross-check:</strong>
+Pirelli's report says 18 C2 Medium starters, but its full 22-row pit-stop
+graphic shows 20 first stints on C2. Formula1.com's race report identifies
+Colapinto and Perez as the only C1 Hard starters, supporting 20 Medium and two
+Hard starts; the discrepancy is in Pirelli's written count.
+<a href="{QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE}">Pirelli pit-stop graphic</a> ·
+<a href="{QATAR_F1_RACE_REPORT}">Formula1.com race report</a>.</p>"""
             contact_review = card(
                 "Stewards: no further action on Lawson–Lindblad contact",
                 f"""<p>Formula1.com reports that the Stewards reviewed the opening-lap
@@ -1797,11 +1809,13 @@ Copyright Pirelli 2026; the original states rights free for media use.
 </figure>"""
             observed_strategy_graphics += f"""<p><strong>Source discrepancy:</strong>
 Pirelli's report says 18 drivers started on C2 Medium, while its 22-row
-pit-stop graphic appears to show 20 first stints on that compound. Formula1.com's
-official classification lists 22 drivers with race laps. The published count is
-unreconciled, so no start-tyre total is transcribed here.
+pit-stop graphic shows 20 first stints on C2. Formula1.com's race report says
+Colapinto and Perez were the only C1 Hard starters, consistent with 20 Medium
+and two Hard starts among the 22 drivers. The graphic and official report agree;
+Pirelli's written Medium count is the outlier.
 <a href="{QATAR_PIRELLI_RACE_REPORT}">Pirelli report</a> ·
 <a href="{QATAR_PIRELLI_RACE_PIT_STOPS_IMAGE}">Pirelli pit-stop graphic</a> ·
+<a href="{QATAR_F1_RACE_REPORT}">Formula1.com race report</a> ·
 <a href="{QATAR_RACE_RESULT}">official classification</a>.</p>"""
             pages["overview"]["body"] = race_result_summary + pages["overview"]["body"]
             pages["notes"]["body"] = race_result_summary + pages["notes"]["body"]
