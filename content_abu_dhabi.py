@@ -123,11 +123,12 @@ is not adopted. <a href="{F1DB_RELEASE}">F1DB release</a> ·
 def _official_weekend_overtaking_stats():
     return f"""
 <h2 class="sec">Formula1.com race-week statistics</h2>
-<p>Formula1.com's 3 December guide reports 125 overtakes in the 2025 Abu Dhabi
-race, and lists Safety Car / Virtual Safety Car probabilities of 38% / 50% based
-on the previous eight races. The guide does not state its overtaking counting
-rules, so keep its single-race figure separate from the source-specific series
-above. The probabilities are historical source estimates, not a 2026 forecast.</p>
+<p>Formula1.com's 3 December guide puts the pole-to-Turn 1 braking point at
+194 metres. It also reports 125 overtakes in the 2025 Abu Dhabi race, and lists
+Safety Car / Virtual Safety Car probabilities of 38% / 50% based on the previous
+eight races. The guide does not state its overtaking counting rules, so keep its
+single-race figure separate from the source-specific series above. The
+probabilities are historical source estimates, not a 2026 forecast.</p>
 <p>The same guide lists 21.84 seconds for pit-stop time loss but does not state
 its timing basis. Keep that figure separate from Pirelli's 23-second pre-weekend
 average estimate; neither is a measured 2026 stop.</p>

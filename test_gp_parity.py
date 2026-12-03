@@ -394,6 +394,7 @@ class GPParityTests(unittest.TestCase):
 
         for page in ("circuit", "facts"):
             body = " ".join(pages[page]["body"].split())
+            self.assertIn("pole-to-Turn 1 braking point at 194 metres", body)
             self.assertIn("125 overtakes in the 2025 Abu Dhabi race", body)
             self.assertIn("38% / 50%", body)
             self.assertIn("previous eight races", body)
