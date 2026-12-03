@@ -56,6 +56,7 @@ PIRELLI_TYRE_ALLOCATION = (
     "what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix."
     "6WBwC0BfRpZdK4j7VFTna7"
 )
+PIRELLI_PREVIEW = "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
 
 
 def _fia_tyre_prescriptions():
@@ -95,6 +96,9 @@ drivers who reach Q3. Intermediate and full-wet tyres are also available. If the
 race is dry, drivers must use at least two different slick compounds.</p>
 <p>These are initial weekend allocations, not the remaining sets available for the race;
 keep them separate from the event's race-set inventory.</p>
+<p>Pirelli's event-preview graphic lists an average pit-stop loss of 23 seconds. This is
+a pre-weekend estimate, not a measured Abu Dhabi race value.
+<a href="{PIRELLI_PREVIEW}">Pirelli's 1 December preview</a>.</p>
 <p class="src">Source: <a href="{PIRELLI_TYRE_ALLOCATION}" target="_blank" rel="noopener">
 Formula1.com, “What tyres will the teams and drivers have for the 2026 Abu Dhabi
 Grand Prix?”, 2 December 2026</a>.</p>
@@ -161,8 +165,10 @@ def build_pages(ctx, env):
         f'<strong>Pirelli allocation:</strong> two C3 Hard, three C4 Medium and '
         f'eight C5 Soft sets per driver, with an extra Soft for Q3 and two slick '
         f'compounds required in a dry race; these are initial allocations, not '
-        f'remaining sets. <a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com, '
-        f'2 December</a>.</div>'
+        f'remaining sets. Pirelli estimates an average pit-stop loss of 23 seconds '
+        f'in its pre-weekend graphic; this is not a measured race value. '
+        f'<a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com, 2 December</a> · '
+        f'<a href="{PIRELLI_PREVIEW}">Pirelli preview, 1 December</a>.</div>'
         + pages["notes"]["body"]
     )
     pages["teams"]["body"] = card(

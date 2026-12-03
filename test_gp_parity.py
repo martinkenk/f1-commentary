@@ -395,10 +395,15 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
         ):
             self.assertIn(detail, tyres)
+        self.assertIn("average pit-stop loss of 23 seconds", tyres)
+        self.assertIn("pre-weekend estimate, not a measured Abu Dhabi race value", tyres)
+        self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, tyres)
         self.assertIn(
             content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
             pages["notes"]["body"],
         )
+        self.assertIn("average pit-stop loss of 23 seconds", pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, pages["notes"]["body"])
 
         schedule = " ".join(pages["schedule"]["body"].split())
         for detail in (
