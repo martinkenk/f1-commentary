@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-03T19:15:53Z",
-  "expires_at": "2026-12-03T21:15:00Z",
+  "reviewed_at": "2026-12-03T21:46:00Z",
+  "expires_at": "2026-12-03T23:46:00Z",
   "through_session": null,
   "feed_fingerprint": "d67c50100513c2f43ac9bc13514e2a0a57e0869cd347005df292919764eee544",
   "items": [
     {
       "topic": "Championships settled",
-      "title": "Titles are settled; Russell and Hamilton still fight for P3",
+      "title": "Titles are settled; Russell, Hamilton and Norris contest drivers’ P3",
       "date": "2026-12-03",
-      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Formula1.com’s finale preview identifies Russell’s P3 fight with Hamilton and Norris; the official post-Qatar table leaves Russell seven points ahead of Hamilton and eight ahead of Norris for third. On Thursday, Hamilton called Ferrari’s Qatar hold-station order a good decision and said he does not expect it to become regular. Leclerc later said Hamilton's first-corner pass was normal in the circumstances and that both drivers know what is expected of them for the finale.",
+      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Formula1.com’s finale preview identifies Russell’s P3 fight with Hamilton and Norris; the official post-Qatar table leaves Russell seven points ahead of Hamilton and eight ahead of Norris for third. On Thursday, Hamilton called Ferrari’s Qatar hold-station order a good decision and said he does not expect it to become regular. Leclerc later said Hamilton's first-corner pass was normal in the circumstances and that both drivers know what is expected of them for the finale. Norris called the Abu Dhabi weekend exciting and said he considers 2026 his best personal season; these are his assessments, not a prediction.",
       "why_it_matters": "The finale cannot change either title winner but decides P3; Hamilton and Leclerc's Qatar order is fresh context for the Ferrari pairing, not a new standing policy.",
       "sources": [
         {
@@ -34,6 +34,10 @@
         {
           "label": "Formula1.com on the championship positions still at stake",
           "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+        },
+        {
+          "label": "Formula1.com: Norris previews Abu Dhabi and reviews his season",
+          "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn"
         },
         {
           "label": "Formula1.com: Hamilton reflects on Ferrari's Qatar team order",
