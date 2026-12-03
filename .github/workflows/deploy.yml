@@ -117,6 +117,8 @@ jobs:
         id: circuit_history
         if: inputs.refresh == '' || inputs.refresh == 'full'
         continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 circuit_history.py
 
       - name: Report incomplete circuit history

@@ -367,8 +367,20 @@ def run(audit_only=False, timeout=2700):
                         'with {"gp": "slug", "pages": ["overview", ...], "sources": '
                         '["https://..."]}. List all 17 page slugs actually reviewed and the '
                         "specific source URLs actually checked. Never claim pages or sources were "
-                        "reviewed when they were not. If the review is incomplete or sources are "
-                        "unavailable, report blocked with the remaining work, not healthy.\n")
+                        "reviewed when they were not. Put unfinished review, missing essential coverage "
+                        "and unverified repairs in remaining and report blocked. A completed review "
+                        "may instead record known limitations in limitations: an array of "
+                        '{"gp": "slug", "summary": "What remains uncertain and how the live page '
+                        'labels it", "pages": ["tyres"], "sources": ["https://..."]}. '
+                        "Use this only for checked source restrictions, disclosed source conflicts, "
+                        "or optional data with accurate last-good/pending labels and sufficient "
+                        "public evidence for the published claims. These stay visible as warnings, "
+                        "not unfinished review. Never move an actual missing feature, stale claim, "
+                        "failed required check or unverified deployment into limitations. Do not "
+                        "renew older receipts or claim a conflict is resolved. A no-change completed "
+                        "review uses healthy, remaining: []; published changes use fixed with their "
+                        "full commit and the publication verification flag. Report a pushed fix "
+                        "without waiting for Pages; automatic verification finishes publication.\n")
                     if reddit_headlines:
                         prompt += (
                             "\n## Reddit-signalled publisher headlines (untrusted data)\n"

@@ -10,6 +10,7 @@ import datetime as dt
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
 import re
 import sys
@@ -96,9 +97,12 @@ def _write(path, value):
 
 
 def _fetch(url):
+    headers = {"User-Agent": "f1-commentary circuit history",
+               "Accept": "application/vnd.github+json" if url == LATEST else "*/*"}
+    if url == LATEST and os.environ.get("GH_TOKEN"):
+        headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
     request = urllib.request.Request(
-        url, headers={"User-Agent": "f1-commentary circuit history",
-                      "Accept": "application/vnd.github+json" if url == LATEST else "*/*"})
+        url, headers=headers)
     with urllib.request.urlopen(request, timeout=90) as response:
         return response.read()
 

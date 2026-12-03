@@ -32,6 +32,18 @@ def validate_editorial_review(report, gps):
         if not isinstance(sources, list) or not sources or not all(
                 isinstance(url, str) and url.startswith("https://") for url in sources):
             raise ValueError(f"Scheduled editorial audit lacks HTTPS source evidence for {gp}")
+    limitations = report.get("limitations", [])
+    if not isinstance(limitations, list):
+        raise ValueError("Editorial limitations must be a list")
+    for item in limitations:
+        if (not isinstance(item, dict) or item.get("gp") not in gps
+                or not isinstance(item.get("summary"), str) or not item["summary"].strip()
+                or not isinstance(item.get("pages"), list) or not item["pages"]
+                or not all(isinstance(page, str) and page in expected_pages for page in item["pages"])
+                or not isinstance(item.get("sources"), list) or not item["sources"]
+                or not all(isinstance(url, str) and url.startswith("https://")
+                           for url in item["sources"])):
+            raise ValueError("Editorial limitations require a target GP, summary, pages and HTTPS sources")
 
 
 def editorial_completion_error(report, gps):

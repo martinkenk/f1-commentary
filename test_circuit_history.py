@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import shutil
 import unittest
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 import uuid
 import zipfile
 
@@ -639,6 +639,20 @@ class RefreshTests(unittest.TestCase):
             self.assertEqual(fetch.call_count, 1)
             history._release(cache, NOW + dt.timedelta(hours=7))
             self.assertEqual(fetch.call_count, 2)
+
+    def test_api_authentication_is_not_sent_to_release_downloads(self):
+        response = MagicMock()
+        response.__enter__.return_value.read.return_value = b"data"
+        with patch.dict(history.os.environ, {"GH_TOKEN": "test-token"}), \
+             patch.object(history.urllib.request, "urlopen", return_value=response) as fetch:
+            history._fetch(history.LATEST)
+            self.assertEqual(fetch.call_args.args[0].get_header("Authorization"), "Bearer test-token")
+            history._fetch(RELEASE["assets"][0]["browser_download_url"])
+            self.assertIsNone(fetch.call_args.args[0].get_header("Authorization"))
+        with patch.dict(history.os.environ, {}, clear=True), \
+             patch.object(history.urllib.request, "urlopen", return_value=response) as fetch:
+            history._fetch(history.LATEST)
+            self.assertIsNone(fetch.call_args.args[0].get_header("Authorization"))
 
     def test_asset_url_must_be_from_expected_release(self):
         bad = copy.deepcopy(RELEASE)

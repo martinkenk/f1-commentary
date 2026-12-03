@@ -64,6 +64,9 @@ def editorial_audit(state, gps, now, audit_only, runs=()):
         else:
             valid.append(job)
     last_good = valid[-1] if valid else None
+    last_report = (health.read(STATE / "runs" / last_good["run_id"] / "report.json")
+                   if last_good else {})
+    limitations = last_report.get("limitations", [])
     last_at = health.timestamp(last_good["finished_at"]) if last_good else None
     due = (last_at + interval if last_at else
            health.timestamp(records[0]["created_at"]) if records else now)
@@ -88,6 +91,7 @@ def editorial_audit(state, gps, now, audit_only, runs=()):
     deadline = due + max(interval, dt.timedelta(hours=2))
     result = {"targets": targets, "interval_hours": interval.total_seconds() / 3600,
               "last_reviewed_at": last_good.get("finished_at") if last_good else None,
+              "limitations": limitations,
               "next_due": due.isoformat(), "deadline": deadline.isoformat(),
               "status": latest.get("status", "not_scheduled") if latest else "not_scheduled",
               "task_id": latest.get("id") if latest else None,
@@ -95,6 +99,8 @@ def editorial_audit(state, gps, now, audit_only, runs=()):
               "not_before": latest.get("not_before") if latest else None,
               "retry_at": retry_at.isoformat() if retry_at else None,
               "summary": (latest.get("summary") or latest.get("error")) if latest else None}
+    if limitations:
+        state["errors"].append(f"Editorial review has {len(limitations)} documented source limitations")
     if targets and (not last_good or now >= deadline or
                     (latest and latest.get("status") in ("blocked", "failed", "agent_failed",
                                                           "timed_out", "interrupted", "read_only"))):

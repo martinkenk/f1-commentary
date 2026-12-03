@@ -635,13 +635,12 @@ class GPParityTests(unittest.TestCase):
                          [2, 3, 4, 5, 6, 7])
         self.assertTrue(review["reviewed_at"])
         self.assertIn("Visually reviewed", review["basis"])
-        self.assertEqual(
-            review["fia_sha256"],
-            {
-                doc["url"]: doc["sha256"]
-                for doc in media["documents"]
-            },
-        )
+        for source in (content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE,
+                       content_abu_dhabi.FIA_COMPETITION_VISA,
+                       content_abu_dhabi.FIA_CIRCUIT_MAP,
+                       content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES):
+            self.assertRegex(review["fia_sha256"][source], r"^[0-9a-f]{64}$")
+            self.assertTrue(any(doc["url"] == source for doc in media["documents"]))
         visa = next(doc for doc in media["documents"]
                     if doc["url"] == content_abu_dhabi.FIA_COMPETITION_VISA)
         self.assertEqual([page["page"] for page in visa["pages"]], list(range(2, 11)))

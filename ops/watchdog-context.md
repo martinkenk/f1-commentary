@@ -229,10 +229,25 @@ same report, with one entry for each requested GP:
 }
 ```
 
-List only pages and sources actually reviewed. A missing page, a source outage,
-or an unresolved material conflict must be reported as `blocked` and described
-in `remaining`; partial changes may still be committed and their exact deployment
-recorded. A source that is not yet due or published is not a failure if its
+List only pages and sources actually reviewed. Missing essential coverage,
+unfinished review, failed required checks and unverified repairs must be reported
+as `blocked` and described in `remaining`; partial changes may still be committed
+and their exact deployment recorded. Do not restart completed research merely
+because a known external limitation persists.
+
+A complete review may retain source restrictions, explicitly disclosed source
+conflicts and optional-data refresh failures as `limitations`, provided the live
+pages accurately label them and the published claims have sufficient checked
+public evidence. Each limitation must identify `gp`, a factual `summary`, affected
+`pages` and HTTPS `sources`. These remain visible in health reporting; they do not
+mean the source recovered or a conflict was resolved. Never classify missing
+essential data, stale prose, an omitted feature or an unverified deployment as a
+limitation. A no-change complete review reports `healthy` with `remaining: []`;
+a complete review with pushed changes reports `fixed`, its full commit and
+`publication_verification_required: true`. Do not wait for Pages: the independent
+publication verifier must confirm deployment before the fix counts as complete.
+
+A source that is not yet due or published is not a failure if its
 availability was checked and the page accurately labels it as pending. Do not
 list expected future data as an unresolved defect merely to fill the report.
 The wrapper independently verifies publication of a reported fix.

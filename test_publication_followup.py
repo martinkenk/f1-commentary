@@ -184,6 +184,24 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(json.loads((state / "tasks" / (task_id + ".json")).read_text())["status"],
                              "fixed")
 
+    def test_completed_review_retains_scoped_limitations_but_not_unfinished_work(self):
+        limitation = {"gp": "brazil", "summary": "Restricted article; public sources cover the claims.",
+                      "pages": ["tyres"], "sources": ["https://example.com/restricted"]}
+        report = {"status": "healthy", "remaining": [], "limitations": [limitation],
+                  "editorial_review": [{"gp": "brazil", "pages": [item[0] for item in build.nav("")],
+                                        "sources": ["https://example.com/source"]}]}
+        self.assertIsNone(followup.editorial_completion_error(report, ["brazil"]))
+        for invalid in (None, {}, [dict(limitation, gp="italy")],
+                        [dict(limitation, pages=["unknown"])],
+                        [dict(limitation, sources=[])], [dict(limitation, summary="")]):
+            with self.subTest(limitations=invalid):
+                self.assertIsNotNone(followup.editorial_completion_error(
+                    dict(report, limitations=invalid), ["brazil"]))
+        self.assertIsNotNone(followup.editorial_completion_error(
+            dict(report, remaining=["Missing required results"]), ["brazil"]))
+        self.assertIsNotNone(followup.editorial_completion_error(
+            dict(report, editorial_review=[]), ["brazil"]))
+
     def test_workflow_success_without_live_identity_or_ancestry_does_not_finish(self):
         with tempfile.TemporaryDirectory() as directory:
             state = Path(directory)

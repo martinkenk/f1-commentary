@@ -55,7 +55,13 @@ timeout/retry path. It is not a guarantee against a prolonged GitHub outage.
 Scheduled editorial reviews use the same serialized agent queue as operator jobs.
 They compare all 17 pages with current source evidence and repair verified gaps.
 A successful report must list all page slugs and HTTPS sources for each target,
-and must have no remaining work. These are agent-reported receipts, not proof
+and must have no remaining actionable work. Checked external restrictions,
+disclosed source conflicts and optional data with accurate live fallback labels
+can be recorded separately in `limitations`, with GP, summary, affected pages
+and HTTPS sources. They remain warnings in the dashboard/heartbeat without
+turning a completed review into an overdue one. Essential coverage gaps, stale
+claims, failed required checks and unverified repairs still block completion.
+These are agent-reported receipts, not proof
 that every omission was detected. Failed, blocked or interrupted reviews retry
 after an hour, preserving prior work; publication waits are verified separately.
 Retries do not move the deadline for the first still-incomplete review.

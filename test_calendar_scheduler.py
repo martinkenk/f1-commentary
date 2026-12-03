@@ -34,6 +34,36 @@ def live(now):
 
 
 class CalendarTests(unittest.TestCase):
+    def test_completed_audit_with_limitations_is_fresh_and_still_warns(self):
+        now = at("2026-11-06T12:00")
+        with tempfile.TemporaryDirectory() as directory, \
+             patch.object(scheduler, "STATE", Path(directory)), \
+             patch.object(agent_queue, "now", return_value=now.isoformat()):
+            path = Path(directory)
+            audit = scheduler.editorial_audit({"errors": []}, [context()], now, False)
+            limitation = {"gp": "brazil", "summary": "Restricted optional strategy article is labelled.",
+                          "pages": ["tyres"], "sources": ["https://example.com/strategy"]}
+            agent_queue.save(path / "runs/20261106T120000Z/report.json", {
+                "status": "healthy", "remaining": [], "limitations": [limitation],
+                "editorial_review": [{"gp": "brazil", "pages": [item[0] for item in build.nav("")],
+                                      "sources": ["https://example.com/source"]}]})
+            agent_queue.update(path, audit["task_id"], status="healthy",
+                               run_id="20261106T120000Z", finished_at=now.isoformat())
+            state = {"errors": []}
+            later = now + dt.timedelta(minutes=30)
+            result = scheduler.editorial_audit(state, [context()], later, False)
+            self.assertEqual(result["last_reviewed_at"], now.isoformat())
+            self.assertEqual(result["limitations"], [limitation])
+            self.assertEqual(state["errors"], ["Editorial review has 1 documented source limitations"])
+            body = "```json\n" + json.dumps({"heartbeat_at": later.isoformat(),
+                    "execution_errors": [], "errors": state["errors"],
+                    "editorial_audit": result}) + "\n```"
+            self.assertEqual(check_heartbeat.assess(body, later), "")
+            overdue = now + dt.timedelta(hours=4)
+            body = body.replace(later.isoformat(), overdue.isoformat())
+            self.assertIn("overdue", check_heartbeat.assess(body, overdue))
+            self.assertEqual(len(agent_queue.jobs(path)), 1)
+
     def test_scheduled_audit_is_durable_deduplicated_and_retried(self):
         now = at("2026-11-06T12:00")
         with tempfile.TemporaryDirectory() as directory, \
