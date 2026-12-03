@@ -66,6 +66,10 @@ FIA_TIMETABLE = (
 )
 FIA_POWER_UNIT_INFORMATION = (
     "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf"
+)
+FIA_POWER_UNIT_INFORMATION_PREVIOUS = (
+    "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_power_unit_information.pdf"
 )
 FIA_CAR_DISPLAY_PROCEDURE = (
@@ -261,8 +265,10 @@ checked against the original images.</p>
 
 def _fia_power_unit_summary():
     return f"""
-<h2 class="sec">FIA power and energy limits — Document 5</h2>
-<p>The FIA's 3 December Power Unit Information map gives a maximum recharge per
+<h2 class="sec">FIA power and energy limits — Document 9 V2</h2>
+<p>The FIA's 3 December Power Unit Information V2 republishes the numeric limits
+and sector table from the earlier Document 5, with a revised circuit-position
+schematic. The current map gives a maximum recharge per
 lap of 8.5 MJ in the race when Overtake is inactive and 9.0 MJ when it is active;
 the limits are 6.5 MJ in qualifying, 9.0 MJ in free practice, and 9.0 MJ on
 out-laps other than in a Race.
@@ -282,8 +288,10 @@ at T2–T3 (550–850 m) at 270 km/h.</p>
 (L23/SC1), and an activation line at 5109 m (L24). These are electrical
 Overtake references, not Straight Mode activation points. The FIA diagram
 labels Straight Mode A1–A4 separately. <a href="{FIA_POWER_UNIT_INFORMATION}#page=2"
-target="_blank" rel="noopener">FIA Power Unit Information, Document 5, page 2</a>;
-values and map labels were checked against the original screenshot.</p>
+target="_blank" rel="noopener">FIA Power Unit Information, Document 9 V2, page 2</a>
+and <a href="{FIA_POWER_UNIT_INFORMATION_PREVIOUS}#page=2" target="_blank"
+rel="noopener">earlier Document 5, page 2</a>; both original screenshots were
+visually compared.</p>
 <p><a href="{FIA_CIRCUIT_MAP}#page=2" target="_blank" rel="noopener">The FIA's
 version 3 circuit map</a> gives separate normal- and low-grip Straight Mode
 activation points for A1–A4, and locates Overtake detection at Turn 16 with
@@ -382,7 +390,7 @@ programme, not an FIA car-presentation submission or the Grand Prix
 specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
 """
     pages["notes"]["body"] = (
-        f'<div class="callout accent"><strong>FIA power-unit map:</strong> '
+        f'<div class="callout accent"><strong>FIA power-unit map, Document 9 V2:</strong> '
         f'9.0 MJ race recharge with Overtake active versus 8.5 MJ inactive; '
         f'6.5 MJ in qualifying; 3065 m power-limited distance and 100 kW/s rate. '
         f'Overtake detection/activation are 5052 m (L23/SC1) and 5109 m (L24), '
@@ -390,7 +398,8 @@ specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.
         f'A2 75 m before T4 (no low-grip point listed), A3 90/140 m after T5, '
         f'and A4 70 m after T8 entry/50 m after T8 in low grip. '
         f'<a href="powerunit.html">Full energy map</a> · '
-        f'<a href="{FIA_POWER_UNIT_INFORMATION}#page=2">FIA Document 5, page 2</a> · '
+        f'<a href="{FIA_POWER_UNIT_INFORMATION}#page=2">FIA Document 9 V2, page 2</a> · '
+        f'<a href="{FIA_POWER_UNIT_INFORMATION_PREVIOUS}#page=2">earlier Document 5, page 2</a> · '
         f'<a href="{FIA_CIRCUIT_MAP}#page=2">FIA circuit map, page 2</a> · '
         f'<a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com circuit guide</a>.</div>'
         f'<div class="callout accent"><strong>Race Director’s notes, 3 December:</strong> '

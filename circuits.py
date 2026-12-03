@@ -582,12 +582,12 @@ CIRCUITS = {
             "3 December</a>, lists four Straight Mode zones in dry conditions: the "
             "start/finish straight, between Turns 3–5, between Turns 5–6, and between "
             "Turns 8–9. It places Overtake detection at the entry to Turn 16 and "
-            "activation at the start/finish straight. FIA Document 5 sets a 1.0 s detection gap, "
+            "activation at the start/finish straight. FIA Document 9 V2 sets a 1.0 s detection gap, "
             "a detection line at 5052 m (L23/SC1) and an activation line at 5109 m "
             "(L24). Its diagram labels Straight Mode A1–A4 separately from Overtake. "
             '<a href="https://www.fia.com/system/files/decision-document/'
-            '2026_abu_dhabi_grand_prix_-_power_unit_information.pdf#page=2">'
-            "FIA Power Unit Information, page 2</a>."
+            '2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf#page=2">'
+            "FIA Power Unit Information, Document 9 V2, page 2</a>."
         ),
         "tyre_notes": (
             "Falling track temperature through the race means graining early and better grip "

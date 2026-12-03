@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-03T14:43:00Z",
+  "reviewed_at": "2026-12-03T17:02:28Z",
   "expires_at": "2026-12-04T08:30:00Z",
   "through_session": null,
-  "feed_fingerprint": "e8b662d2d64c7ca26ba5ec233915d2128823e5bd7e9b106e21641f13aa15570a",
+  "feed_fingerprint": "558528faaf8deb312718841cb53a131c8ec2a537890a2702cbdd096a83073f5d",
   "items": [
     {
       "topic": "Championships settled",
       "title": "Titles are settled; Russell and Hamilton still fight for P3",
       "date": "2026-12-03",
-      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Formula1.com’s finale preview identifies Russell’s P3 fight with Hamilton and Norris; the official post-Qatar table leaves Russell seven points ahead of Hamilton and eight ahead of Norris for third. On Thursday, Hamilton called Ferrari’s Qatar hold-station order a good decision and said he does not expect it to become regular. Leclerc later said Hamilton's first-corner pass was normal in the circumstances, after initially questioning the pre-race agreement.",
+      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Formula1.com’s finale preview identifies Russell’s P3 fight with Hamilton and Norris; the official post-Qatar table leaves Russell seven points ahead of Hamilton and eight ahead of Norris for third. On Thursday, Hamilton called Ferrari’s Qatar hold-station order a good decision and said he does not expect it to become regular. Leclerc later said Hamilton's first-corner pass was normal in the circumstances and that both drivers know what is expected of them for the finale.",
       "why_it_matters": "The finale cannot change either title winner but decides P3; Hamilton and Leclerc's Qatar order is fresh context for the Ferrari pairing, not a new standing policy.",
       "sources": [
         {
@@ -40,6 +40,10 @@
           "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT"
         },
         {
+          "label": "Formula1.com: Leclerc says Ferrari's finale team-order situation is clear",
+          "url": "https://www.formula1.com/en/latest/article/everything-is-very-clear-leclerc-explains-ferrari-team-orders-situation-in-abu-dhabi.4HdDJWCbL8mmYtmpjPq6kq"
+        },
+        {
           "label": "The Race: Leclerc clarifies the first-corner pass",
           "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
         }
@@ -49,7 +53,7 @@
       "topic": "Constructors' standings",
       "title": "Three Constructors’ places remain open after Qatar",
       "date": "2026-12-03",
-      "summary": "The official Teams’ table has Red Bull and McLaren level on 456 for third, Racing Bulls on 116 points and Alpine on 87 for fifth, and Haas on 31 and Audi on 29 for seventh after Bortoleto’s Qatar point. Abu Dhabi has no Sprint, and one Grand Prix remains with up to 43 team points available; Alpine needs a 30-point swing to take fifth. Verstappen hopes Red Bull can be more in the fight after its Qatar balance problems; this is his final race with engineer Gianpiero Lambiase before Lambiase moves to McLaren.",
+      "summary": "The official Teams’ table has Red Bull and McLaren level on 456 for third, Racing Bulls on 116 points and Alpine on 87 for fifth, and Haas on 31 and Audi on 29 for seventh after Bortoleto’s Qatar point. Abu Dhabi has no Sprint, and one Grand Prix remains with up to 43 team points available; Alpine needs a 30-point swing to take fifth. Verstappen hopes Red Bull can be more in the fight after its Qatar balance problems. Hadjar also expects to be back in the mix and attributes Qatar's gap to Mercedes over-delivering; both are team-driver assessments, not evidence of Abu Dhabi pace. This is Verstappen's final race with engineer Gianpiero Lambiase before Lambiase moves to McLaren.",
       "why_it_matters": "The two titles are settled, but third, fifth and seventh remain open; Verstappen's outlook is a team-reported expectation, not a race prediction, and 43 points is a maximum.",
       "sources": [
         {
@@ -87,6 +91,10 @@
         {
           "label": "Formula1.com: Verstappen previews Red Bull's Abu Dhabi chances",
           "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna"
+        },
+        {
+          "label": "Formula1.com: Hadjar assesses Red Bull's Qatar struggles",
+          "url": "https://www.formula1.com/en/latest/article/hadjar-confident-of-being-back-in-the-mix-in-abu-dhabi-as-he-assesses-red-bulls-qatar-struggles.5Wtxw4PlHmHCLNvFKWZFJ4"
         }
       ]
     },
@@ -111,12 +119,24 @@
       "topic": "Mercedes practice experiment",
       "title": "Mercedes plans a practice-only rear-wing test and split aero specifications",
       "date": "2026-12-03",
-      "summary": "The Race reports Mercedes will run an experimental “Macarena” rear wing on George Russell’s car in practice and use a hybrid aero specification on Kimi Antonelli’s car to investigate its 2026 upgrade behaviour. Reserve driver Fred Vesti is reported to drive Russell’s car in FP1; the experimental wing is not intended for qualifying or the race.",
+      "summary": "The Race reports Mercedes will run an experimental “Macarena” rear wing on George Russell’s car in practice and use a hybrid aero specification on Kimi Antonelli’s car to investigate its 2026 upgrade behaviour. Russell says the drivers are trying different things; Antonelli expects a much closer four-team battle than in Qatar. Reserve driver Fred Vesti is reported to drive Russell’s car in FP1; the experimental wing is not intended for qualifying or the race, and no Abu Dhabi pace comparison is available yet.",
       "why_it_matters": "Treat this as a reported test programme, not an FIA upgrade filing or race specification; the FP1 configuration may not represent the cars for the Grand Prix.",
       "sources": [
         {
           "label": "The Race: Mercedes to test a 2027 rear-wing concept",
           "url": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
+        },
+        {
+          "label": "The Race: Thursday's Abu Dhabi paddock report",
+          "url": "https://www.the-race.com/formula-1/what-we-learned-on-thursday-at-f1s-abu-dhabi-gp/"
+        },
+        {
+          "label": "Formula1.com: Russell previews Mercedes' Abu Dhabi testing plan",
+          "url": "https://www.formula1.com/en/latest/article/russell-cant-wait-for-this-year-to-be-over-as-he-explains-mercedes-testing-plan-for-abu-dhabi.66aXUfLiaj4K8XzjA9uZlj"
+        },
+        {
+          "label": "Formula1.com: Antonelli expects a closer Abu Dhabi battle",
+          "url": "https://www.formula1.com/en/latest/article/different-story-compared-to-qatar-antonelli-downplays-mercedes-pace-advantage-in-abu-dhabi.1kRF1x8Dzsabq1qP3mxUMp"
         }
       ]
     },

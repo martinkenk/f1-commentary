@@ -428,6 +428,8 @@ class GPParityTests(unittest.TestCase):
 
         powerunit = " ".join(pages["powerunit"]["body"].split())
         for detail in (
+            "FIA power and energy limits — Document 9 V2",
+            "republishes the numeric limits and sector table from the earlier Document 5",
             "maximum recharge per lap of 8.5 MJ",
             "9.0 MJ when it is active",
             "6.5 MJ in qualifying",
@@ -471,6 +473,7 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("A2 75 m before T4", pages["notes"]["body"])
         self.assertIn("A3 90/140 m after T5", pages["notes"]["body"])
         self.assertIn("A4 70 m after T8 entry/50 m after T8", pages["notes"]["body"])
+        self.assertIn("FIA power-unit map, Document 9 V2", pages["notes"]["body"])
         self.assertIn("Finale storylines", pages["notes"]["body"])
         self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI,
                       pages["notes"]["body"])
