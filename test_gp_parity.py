@@ -332,7 +332,9 @@ class GPParityTests(unittest.TestCase):
         for page in ("overview", "circuit", "tyres"):
             self.assertIn("active aero replaces DRS", pages[page]["body"])
             self.assertIn("Overtake is a separate aid", pages[page]["body"])
-            self.assertIn("await verification", pages[page]["body"])
+            self.assertIn("5052 m (L23/SC1)", pages[page]["body"])
+            self.assertIn("5109 m (L24)", pages[page]["body"])
+            self.assertNotIn("await verification", pages[page]["body"])
             self.assertNotIn("helped by two DRS zones", pages[page]["body"])
         self.assertIn("1:25.637 — Kevin Magnussen, 2024", circuit)
         self.assertIn(
@@ -405,6 +407,30 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("average pit-stop loss of 23 seconds", pages["notes"]["body"])
         self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, pages["notes"]["body"])
 
+        powerunit = " ".join(pages["powerunit"]["body"].split())
+        for detail in (
+            "maximum recharge per lap of 8.5 MJ",
+            "9.0 MJ when it is active",
+            "6.5 MJ in qualifying",
+            "3065 m power-limited distance",
+            "100 kW/s maximum PU power-reduction rate",
+            "T12–T16 (4300–5000 m)",
+            "Exit T16 (5000–5200 m)",
+            "T2–T3 (550–850 m) at 270 km/h",
+            "5052 m (L23/SC1)",
+            "5109 m (L24)",
+            "Straight Mode A1–A4 separately",
+            content_abu_dhabi.FIA_POWER_UNIT_INFORMATION + "#page=2",
+        ):
+            self.assertIn(detail, powerunit)
+        self.assertNotIn(
+            "The FIA power-unit and energy-map document for this event: awaiting",
+            powerunit,
+        )
+        self.assertIn("5052 m (L23/SC1)", pages["circuit"]["body"])
+        self.assertIn("Straight Mode A1–A4", pages["circuit"]["body"])
+        self.assertIn("9.0 MJ race recharge with Overtake active", pages["notes"]["body"])
+
         schedule = " ".join(pages["schedule"]["body"].split())
         for detail in (
             "Visa 23F1/301126",
@@ -447,6 +473,15 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(
             content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
             {source["url"] for source in pirelli["sources"]},
+        )
+        constructors = next(
+            item for item in briefing["items"]
+            if item["topic"] == "Constructors' standings"
+        )
+        self.assertIn(
+            "https://www.the-race.com/formula-1/"
+            "five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/",
+            {source["url"] for source in constructors["sources"]},
         )
 
         review = json.loads(
@@ -541,6 +576,24 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(team, powerunit)
             self.assertIn(version, powerunit)
         self.assertIn("not a PU element change or performance claim", powerunit)
+
+    def test_qatar_post_race_inspection_reports_compliance_and_flags_classification_conflict(self):
+        ctx = next(gp for gp in build.season_gps() if gp["dir"] == "qatar")
+        ctx.update(status="past", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_qatar.build_pages(ctx, self.env)
+
+        for slug in ("reliability", "notes"):
+            body = " ".join(pages[slug]["body"].split())
+            self.assertIn(content_qatar.FIA_QATAR_POST_RACE_CHECKS, body)
+            self.assertIn("all inspected components were found compliant", body)
+            self.assertIn("car 27 12th and car 05 10th", body)
+            self.assertIn("sampling description conflicts", body)
+            self.assertIn("this technical report does not itself issue a penalty", body)
+            self.assertIn(content_qatar.FIA_QATAR_FINAL_RACE_CLASSIFICATION, body)
+        self.assertNotIn(
+            content_qatar.FIA_QATAR_POST_RACE_CHECKS,
+            pages["penalties"]["body"],
+        )
 
     def test_qatar_nomination_and_history_are_source_scoped(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")

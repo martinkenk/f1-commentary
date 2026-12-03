@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03T04:22:59+00:00",
-  "discovery_retrieved_at": "2026-12-03T04:22:56.461360+00:00",
+  "checked_at": "2026-12-03T09:02:15+00:00",
+  "discovery_retrieved_at": "2026-12-03T09:02:00.038416+00:00",
   "documents": [
     {
       "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_championship_points.pdf",
@@ -53,7 +53,7 @@
         "powerunit"
       ],
       "sha256": "cc6963735b1b477bb361cb5105749ef376ecd1c9efe33494d9f118b253c9eaa2",
-      "fetched_at": "2026-12-03T04:22:59+00:00",
+      "fetched_at": "2026-12-03T09:02:15+00:00",
       "pages": [
         {
           "page": 1,
@@ -301,7 +301,7 @@
         "powerunit"
       ],
       "sha256": "3ef4bb1f6c1f716a5863e3e7185076404200e9e596aadcfe78b21250a0cf9a6c",
-      "fetched_at": "2026-12-03T04:22:59+00:00",
+      "fetched_at": "2026-12-03T09:02:15+00:00",
       "pages": [
         {
           "page": 1,
@@ -433,7 +433,7 @@
         "powerunit"
       ],
       "sha256": "6cd343f323f835f9d66de778fb0f4fcfce5de48fe862433265fffe0ada642d6a",
-      "fetched_at": "2026-12-03T04:22:59+00:00",
+      "fetched_at": "2026-12-03T09:02:15+00:00",
       "pages": [
         {
           "page": 2,
@@ -525,7 +525,7 @@
         "powerunit"
       ],
       "sha256": "c1c8c85ade7e8f566de0a570d4493d2ee5cffa9c60d200a72d932b71582ea038",
-      "fetched_at": "2026-12-03T04:22:59+00:00",
+      "fetched_at": "2026-12-03T09:02:15+00:00",
       "pages": [
         {
           "page": 1,
@@ -889,7 +889,7 @@
         "powerunit"
       ],
       "sha256": "1266c45bd5f1f1e6a1a9c46b8c8ca8d986d76557f50ec4125194e134d7b60c56",
-      "fetched_at": "2026-12-03T04:22:59+00:00",
+      "fetched_at": "2026-12-03T09:02:15+00:00",
       "pages": [
         {
           "page": 2,
@@ -1001,7 +1001,7 @@
         "powerunit"
       ],
       "sha256": "fa7a2c31f1e2632e34df82551eb3b6fda7a7f0250be5a4a38824063c3855ce46",
-      "fetched_at": "2026-12-03T04:22:59+00:00",
+      "fetched_at": "2026-12-03T09:02:15+00:00",
       "pages": [
         {
           "page": 2,

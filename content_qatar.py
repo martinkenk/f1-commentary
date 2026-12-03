@@ -80,6 +80,10 @@ QATAR_RACE_STRATEGY_ASSET = "pirelli-qatar-2026-strategies-cda4fcd17ae6930d.webp
 QATAR_RACE_RESULT = (
     "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
 )
+FIA_QATAR_POST_RACE_CHECKS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_post-race_checks_on_car_numbers_27_and_05_2026_qatar_gp.pdf"
+)
 FIA_QATAR_PROVISIONAL_RACE_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_qatar_grand_prix_-_provisional_race_classification.pdf"
@@ -1640,6 +1644,19 @@ neither championship is still open.
         sub="Session incidents are separated from race retirements and confirmed failures.",
         body=hamilton_fp2 + f1lib.auto_reliability(ctx),
     )
+    post_race_checks = f"""<h2 class="sec">FIA post-race technical inspection — Document 4</h2>
+<p>The FIA's 3 December report says cars 27 and 05 were randomly chosen for
+extensive checks of pit-stop equipment and associated control systems; all
+inspected components were found compliant with the 2026 Technical Regulations.
+The report describes them as selected among the top ten cars, but FIA Document 50
+places car 27 12th and car 05 10th in the final classification. That sampling
+description conflicts with the official classification and remains unresolved;
+this technical report does not itself issue a penalty.
+<a href="{FIA_QATAR_POST_RACE_CHECKS}">FIA Abu Dhabi Document 4: Qatar post-race checks</a> ·
+<a href="{FIA_QATAR_FINAL_RACE_CLASSIFICATION}#page=2">FIA Qatar Document 50: final classification</a> ·
+<a href="{QATAR_RACE_RESULT}">Formula1.com Qatar Race Result</a>.</p>"""
+    for page in ("reliability", "notes"):
+        pages[page]["body"] = post_race_checks + pages[page]["body"]
     pages["moments"]["body"] = pages["moments"]["body"].replace(
         content_generic.pending(
             "A curated moments list for this venue",

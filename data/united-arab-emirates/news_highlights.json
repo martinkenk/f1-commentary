@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-02T23:29:32Z",
-  "expires_at": "2026-12-03T08:30:00Z",
+  "reviewed_at": "2026-12-03T09:07:05Z",
+  "expires_at": "2026-12-03T15:07:05Z",
   "through_session": null,
   "feed_fingerprint": "ad82aeab5d1adecb18a9e8df93078c2392fc859099dbde7bca5caf853a21362e",
   "items": [
@@ -55,6 +55,10 @@
         {
           "label": "Formula1.com guide to Constructors’ points",
           "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
+        },
+        {
+          "label": "The Race: Five things at stake at Abu Dhabi, 3 December",
+          "url": "https://www.the-race.com/formula-1/five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/"
         },
         {
           "label": "Formula1.com on Alpine’s Qatar form, 30 November",

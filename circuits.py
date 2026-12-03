@@ -557,8 +557,12 @@ CIRCUITS = {
             '<a href="https://www.formula1.com/en/latest/article/'
             'everything-you-need-to-know-about-the-new-f1-rules-for-2026.'
             '48bv0VTxhIlhrQXmxercXk">active aero replaces DRS</a>; electrical '
-            "Overtake is a separate aid. Abu Dhabi's event-specific activation points "
-            "await verification."
+            "Overtake is a separate aid. FIA Document 5 sets a 1.0 s detection gap, "
+            "a detection line at 5052 m (L23/SC1) and an activation line at 5109 m "
+            "(L24). Its diagram labels Straight Mode A1–A4 separately from Overtake. "
+            '<a href="https://www.fia.com/system/files/decision-document/'
+            '2026_abu_dhabi_grand_prix_-_power_unit_information.pdf#page=2">'
+            "FIA Power Unit Information, page 2</a>."
         ),
         "tyre_notes": (
             "Falling track temperature through the race means graining early and better grip "

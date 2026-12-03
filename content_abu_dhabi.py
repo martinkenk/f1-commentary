@@ -42,6 +42,10 @@ FIA_TIMETABLE = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_timetable_v2.pdf"
 )
+FIA_POWER_UNIT_INFORMATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_power_unit_information.pdf"
+)
 SLATER_TEST = (
     "https://www.formula1.com/en/latest/article/"
     "slater-to-drive-for-audi-in-abu-dhabi-post-season-test."
@@ -139,11 +143,48 @@ target="_blank" rel="noopener">Saturday, page 4</a> ·
 """
 
 
+def _fia_power_unit_summary():
+    return f"""
+<h2 class="sec">FIA power and energy limits — Document 5</h2>
+<p>The FIA's 3 December Power Unit Information map gives a maximum recharge per
+lap of 8.5 MJ in the race when Overtake is inactive and 9.0 MJ when it is active;
+the limits are 6.5 MJ in qualifying, 9.0 MJ in free practice, and 9.0 MJ on
+out-laps other than in a Race.
+It sets a 3065 m power-limited distance and a 100 kW/s maximum PU power-reduction
+rate.</p>
+<p>For maximum ERS-K DC power, the map assigns Base–Standard in the main
+overtaking zones when Overtake is inactive and Base–Overtake when active; Alt 1
+applies elsewhere on the lap, while Base–Overtake applies in practice and
+qualifying. Article C5.2.8iii applies the alternative curve in T12–T16
+(4300–5000 m). Article C5.12.4 permits a reduction greater than 150 kW at up to
+350 kW in T12–T14 (4300–4520 m), T15–T16 (4780–4950 m), and, for sprint
+qualifying and qualifying only, Exit T16 (5000–5200 m). Article C5.12.5 permits
+MGU-K power-reduction resets at Exit T2 (800–1050 m) and, for sprint qualifying
+and qualifying only, Exit T16 (5100–5300 m). The higher-speed threshold applies
+at T2–T3 (550–850 m) at 270 km/h.</p>
+<p>Article B7.2 sets a 1.0 s detection gap, a detection line at 5052 m
+(L23/SC1), and an activation line at 5109 m (L24). These are electrical
+Overtake references, not Straight Mode activation points. The FIA diagram
+labels Straight Mode A1–A4 separately. <a href="{FIA_POWER_UNIT_INFORMATION}#page=2"
+target="_blank" rel="noopener">FIA Power Unit Information, Document 5, page 2</a>;
+values and map labels were checked against the original screenshot.</p>
+"""
+
+
 def build_pages(ctx, env):
     pages = content_generic.build_pages(ctx, env)
     if ctx.get("status") not in ("future", "live"):
         return pages
 
+    power_unit_pending = content_generic.pending(
+        "The FIA power-unit and energy-map document for this event",
+        "with the event documents in the race week",
+    )
+    if power_unit_pending not in pages["powerunit"]["body"]:
+        raise ValueError("Could not locate Abu Dhabi's FIA power-unit placeholder")
+    pages["powerunit"]["body"] = _fia_power_unit_summary() + pages["powerunit"]["body"].replace(
+        power_unit_pending, "", 1
+    )
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
@@ -159,6 +200,13 @@ def build_pages(ctx, env):
         + pages["schedule"]["body"]
     )
     pages["notes"]["body"] = (
+        f'<div class="callout accent"><strong>FIA power-unit map:</strong> '
+        f'9.0 MJ race recharge with Overtake active versus 8.5 MJ inactive; '
+        f'6.5 MJ in qualifying; 3065 m power-limited distance and 100 kW/s rate. '
+        f'Overtake detection/activation are 5052 m (L23/SC1) and 5109 m (L24), '
+        f'distinct from Straight Mode. '
+        f'<a href="powerunit.html">Full energy map</a> · '
+        f'<a href="{FIA_POWER_UNIT_INFORMATION}#page=2">FIA Document 5, page 2</a>.</div>'
         '<div class="callout accent"><strong>FIA tyre check:</strong> '
         'the event prescription now confirms slick, intermediate and wet limits; '
         '<a href="tyres.html">see the full table on Tyres &amp; Strategy</a>. '
