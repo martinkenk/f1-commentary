@@ -191,12 +191,11 @@ class GPParityTests(unittest.TestCase):
             sources,
         )
         self.assertTrue(any("it-was-far-worse-than-we-thought" in url for url in sources))
-        audi = next(item for item in briefing["items"]
-                    if item["topic"] == "Audi-Haas P7 fight")
-        self.assertIn("two points behind Haas", audi["title"])
-        self.assertIn("Haas on 31 and Audi on 29", audi["summary"])
-        self.assertTrue(any("bortoleto-hopeful-for-audi" in source["url"]
-                            for source in audi["sources"]))
+        self.assertIn("Haas on 31 and Audi on 29", item["summary"])
+        self.assertIn("after Bortoleto’s Qatar point", item["summary"])
+        self.assertIn("Verstappen hopes Red Bull can be more in the fight", item["summary"])
+        self.assertTrue(any("bortoleto-hopeful-for-audi" in url for url in sources))
+        self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI, sources)
 
     def test_abu_dhabi_driver_p3_briefing_does_not_overattribute_threshold(self):
         briefing = json.loads(
@@ -207,9 +206,15 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Russell’s P3 fight with Hamilton and Norris", item["summary"])
         self.assertIn("seven points ahead of Hamilton and eight ahead of Norris",
                       item["summary"])
+        self.assertIn("Hamilton called Ferrari’s Qatar hold-station order a good decision",
+                      item["summary"])
         self.assertNotIn("finale preview says Russell secures third", item["summary"])
         sources = {source["url"] for source in item["sources"]}
         self.assertIn("https://www.formula1.com/en/results/2026/drivers", sources)
+        self.assertIn(
+            content_abu_dhabi.HAMILTON_TEAM_ORDERS,
+            sources,
+        )
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
             "whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi."
@@ -456,8 +461,19 @@ class GPParityTests(unittest.TestCase):
         self.assertNotIn("marked overtaking zones", circuit)
         self.assertIn(">4</div><div class=\"stat-lbl\">Straight Mode zones", circuit)
         self.assertIn(">1</div><div class=\"stat-lbl\">Overtake activation zones", circuit)
-        self.assertIn("paired red/blue A1–A4 markers", powerunit)
-        self.assertIn("A1–A4 run on the start/finish straight", pages["notes"]["body"])
+        self.assertIn(
+            "separate normal- and low-grip Straight Mode activation points for A1–A4",
+            powerunit,
+        )
+        self.assertIn("A1 70/90 m after T16", pages["notes"]["body"])
+        self.assertIn("A2 75 m before T4", pages["notes"]["body"])
+        self.assertIn("A3 90/140 m after T5", pages["notes"]["body"])
+        self.assertIn("A4 70 m after T8 entry/50 m after T8", pages["notes"]["body"])
+        self.assertIn("Finale storylines", pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI,
+                      pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.HAMILTON_TEAM_ORDERS,
+                      pages["notes"]["body"])
         self.assertIn("9.0 MJ race recharge with Overtake active", pages["notes"]["body"])
 
         schedule = " ".join(pages["schedule"]["body"].split())
@@ -489,11 +505,32 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.FIA_TIMETABLE + "#page=5",
         ):
             self.assertIn(detail, schedule)
+        self.assertIn("Friday FP1 substitutions", pages["rookies"]["body"])
+        self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["rookies"]["body"])
+        self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["teams"]["body"])
+        self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT, pages["teams"]["body"])
+        self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT, pages["upgrades"]["body"])
+        self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2",
+                      pages["notes"]["body"])
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
         briefing = json.loads(
             (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json")
             .read_text()
         )
+        self.assertEqual(len(briefing["items"]), 5)
+        stroll = next(
+            item for item in briefing["items"]
+            if item["topic"] == "Aston Martin FP1 line-up"
+        )
+        self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE,
+                      {source["url"] for source in stroll["sources"]})
+        mercedes = next(
+            item for item in briefing["items"]
+            if item["topic"] == "Mercedes practice experiment"
+        )
+        self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT,
+                      {source["url"] for source in mercedes["sources"]})
         pirelli = next(
             item for item in briefing["items"]
             if item["topic"] == "Pirelli technical preview"
@@ -521,6 +558,46 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/united-arab-emirates/fia_media.json")
             .read_text()
         )
+        schedule = pages["schedule"]["body"]
+        self.assertIn("between 12:00 and 13:00 local", schedule)
+        self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2", schedule)
+        upgrades = " ".join(pages["upgrades"]["body"].split())
+        self.assertIn("no car-presentation-submissions document", upgrades)
+        self.assertIn(
+            content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2",
+            upgrades,
+        )
+        circuit = " ".join(pages["circuit"]["body"].split())
+        self.assertIn("70 m after Turn 16", circuit)
+        self.assertIn("90 m after Turn 16", circuit)
+        self.assertIn("75 m before Turn 4", circuit)
+        self.assertIn("90 m after Turn 5", circuit)
+        self.assertIn("140 m after Turn 5", circuit)
+        self.assertIn("70 m after Turn 8 entry", circuit)
+        self.assertIn("50 m after Turn 8", circuit)
+        self.assertIn(
+            content_abu_dhabi.FIA_CIRCUIT_MAP + "#page=2",
+            circuit,
+        )
+        self.assertIn(
+            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES + "#page=6",
+            circuit,
+        )
+        self.assertIn("invalidates that lap and the immediately following lap", circuit)
+        self.assertIn("Safety Car resumption point is before Turn 9", circuit)
+        self.assertIn("SC2 to SC1", circuit)
+        self.assertIn("will be told the value after FP2", circuit)
+        map_doc = next(
+            doc for doc in media["documents"]
+            if doc["url"] == content_abu_dhabi.FIA_CIRCUIT_MAP
+        )
+        self.assertEqual([page["page"] for page in map_doc["pages"]], [2, 3, 4, 5])
+        notes_doc = next(
+            doc for doc in media["documents"]
+            if doc["url"] == content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES
+        )
+        self.assertEqual([page["page"] for page in notes_doc["pages"]],
+                         [2, 3, 4, 5, 6, 7])
         self.assertTrue(review["reviewed_at"])
         self.assertIn("Visually reviewed", review["basis"])
         self.assertEqual(

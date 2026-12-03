@@ -1,127 +1,135 @@
 {
-  "reviewed_at": "2026-12-03T09:07:05Z",
-  "expires_at": "2026-12-03T15:07:05Z",
+  "reviewed_at": "2026-12-03T14:14:28Z",
+  "expires_at": "2026-12-04T08:30:00Z",
   "through_session": null,
-  "feed_fingerprint": "ad82aeab5d1adecb18a9e8df93078c2392fc859099dbde7bca5caf853a21362e",
+  "feed_fingerprint": "e8b662d2d64c7ca26ba5ec233915d2128823e5bd7e9b106e21641f13aa15570a",
   "items": [
     {
       "topic": "Championships settled",
-      "title": "Antonelli wins Qatar as both titles settle; Russell leads the P3 fight",
-      "date": "2026-12-02",
-      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. The official 2 December Drivers’ table has Russell on 282 points, Hamilton on 275, Norris on 274 and Leclerc on 256. Formula1.com’s 2 December finale preview identifies Russell’s P3 fight with Hamilton and Norris; the official post-Qatar table leaves Russell seven points ahead of Hamilton and eight ahead of Norris. Abu Dhabi cannot change either title winner but decides the remaining positions.",
-      "why_it_matters": "The finale decides the remaining positions, including third, not either championship winner.",
+      "title": "Titles are settled; Russell and Hamilton still fight for P3",
+      "date": "2026-12-03",
+      "summary": "Kimi Antonelli won Qatar by 31.476 seconds from George Russell for his tenth victory of 2026. He secured the Drivers’ title in Mexico City, and Mercedes clinched the Constructors’ title in São Paulo. Formula1.com’s finale preview identifies Russell’s P3 fight with Hamilton and Norris; the official post-Qatar table leaves Russell seven points ahead of Hamilton and eight ahead of Norris for third. On Thursday, Hamilton called Ferrari’s Qatar hold-station order a good decision and said he does not expect it to become regular; Abu Dhabi decides the remaining Drivers’ positions.",
+      "why_it_matters": "The finale cannot change either title winner but decides P3; Hamilton and Leclerc's Qatar order is fresh context for the Ferrari pairing, not a new standing policy.",
       "sources": [
         {
-          "label": "Formula1.com: Antonelli clinches Drivers’ title, 1 November",
+          "label": "Formula1.com: Antonelli clinches Drivers’ title",
           "url": "https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-git-grand-prix.xpMMeef0KmRURs9IDs3LH"
         },
         {
-          "label": "Formula1.com: Mercedes clinches Constructors’ title, 8 November",
+          "label": "Formula1.com: Mercedes clinches Constructors’ title",
           "url": "https://www.formula1.com/en/latest/article/norris-beats-verstappen-in-wet-sao-paulo-gp-thriller-as-mercedes-win-constructors-championship.7JN7MXLZf5lk5l0C3gfKGI"
         },
         {
-          "label": "Formula1.com official Qatar race result, 29 November",
+          "label": "Formula1.com official Qatar race result",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         },
         {
-          "label": "Formula1.com official 2026 Drivers’ standings, checked 2 December",
+          "label": "Formula1.com official 2026 Drivers’ standings",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
-          "label": "Formula1.com on Antonelli’s tenth 2026 win, 1 December",
+          "label": "Formula1.com on Antonelli’s tenth 2026 win",
           "url": "https://www.formula1.com/en/latest/article/f1-drivers-who-won-at-least-10-grands-prix-in-a-single-season-as-antonelli-joins-the-club.3pRFG9ZpkyY5sesihu9XEc"
         },
         {
-          "label": "Formula1.com on the championship positions still at stake, 2 December",
+          "label": "Formula1.com on the championship positions still at stake",
           "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+        },
+        {
+          "label": "Formula1.com: Hamilton reflects on Ferrari's Qatar team order",
+          "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT"
         }
       ]
     },
     {
       "topic": "Constructors' standings",
-      "title": "Racing Bulls hold fifth, but Alpine can still catch them in Abu Dhabi",
-      "date": "2026-12-01",
-      "summary": "After Qatar, the official Teams' table has Racing Bulls on 116 points and Alpine on 87. Red Bull and McLaren are level on 456 for third, while Haas lead Audi 31–29 for seventh. Abu Dhabi has no Sprint and up to 43 team points are available, so Alpine can still take fifth with a 30-point swing.",
-      "why_it_matters": "Keep fifth place open: Alpine can still overturn the deficit, while the tied fight for third and the two-point gap for seventh are also live. The 43-point maximum is not a forecast.",
+      "title": "Three Constructors’ places remain open after Qatar",
+      "date": "2026-12-03",
+      "summary": "The official Teams’ table has Red Bull and McLaren level on 456 for third, Racing Bulls on 116 points and Alpine on 87 for fifth, and Haas on 31 and Audi on 29 for seventh after Bortoleto’s Qatar point. Abu Dhabi has no Sprint, and one Grand Prix remains with up to 43 team points available; Alpine needs a 30-point swing to take fifth. Verstappen hopes Red Bull can be more in the fight after its Qatar balance problems; this is his final race with engineer Gianpiero Lambiase before Lambiase moves to McLaren.",
+      "why_it_matters": "The two titles are settled, but third, fifth and seventh remain open; Verstappen's outlook is a team-reported expectation, not a race prediction, and 43 points is a maximum.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 2 December",
+          "label": "Formula1.com official 2026 Teams’ standings",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
-          "label": "Formula1.com official Abu Dhabi timetable, checked 2 December",
+          "label": "Formula1.com official Abu Dhabi timetable",
           "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
         },
         {
-          "label": "Formula1.com guide to Constructors’ points",
+          "label": "Formula1.com: what remains at stake",
+          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+        },
+        {
+          "label": "Formula1.com constructors’ scoring guide",
           "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
         },
         {
-          "label": "The Race: Five things at stake at Abu Dhabi, 3 December",
+          "label": "Formula1.com on the Abu Dhabi timetable",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+        },
+        {
+          "label": "Formula1.com on Alpine’s Qatar form",
+          "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
+        },
+        {
+          "label": "Formula1.com on Bortoleto’s Qatar point",
+          "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
+        },
+        {
+          "label": "The Race: Five things at stake at Abu Dhabi",
           "url": "https://www.the-race.com/formula-1/five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/"
         },
         {
-          "label": "Formula1.com on Alpine’s Qatar form, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
+          "label": "Formula1.com: Verstappen previews Red Bull's Abu Dhabi chances",
+          "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna"
         }
       ]
     },
     {
-      "topic": "Audi-Haas P7 fight",
-      "title": "Qatar leaves Audi two points behind Haas for P7",
-      "date": "2026-11-30",
-      "summary": "Bortoleto finished P10 for one point, lifting Audi to 29; Bearman was P11 for Haas and said the team lost a points chance after Audi’s early undercut. The official post-Qatar Teams’ table has Haas on 31 and Audi on 29 with one race remaining.",
-      "why_it_matters": "The two-point gap leaves seventh open in the finale. Keep Bearman's explanation attributed as his assessment, not an official finding.",
+      "topic": "Aston Martin FP1 line-up",
+      "title": "Stroll expects to race as Vandoorne and Crawford take Aston Martin seats in FP1",
+      "date": "2026-12-03",
+      "summary": "Lance Stroll says his Qatar back muscle tweak has improved and he expects to be fit for Abu Dhabi, but will sit out FP1 to reduce strain. Formula1.com reports Stoffel Vandoorne will drive Stroll’s car while Jak Crawford runs Fernando Alonso’s; the team says the additional running supports its simulator work.",
+      "why_it_matters": "These are FP1 substitutions, not changes to the planned race line-up; Stroll’s expectation is not a medical clearance.",
       "sources": [
         {
-          "label": "Formula1.com on Bortoleto’s Qatar point, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
-        },
+          "label": "Formula1.com: Stroll expects to be fit; Aston Martin FP1 line-up",
+          "url": "https://www.formula1.com/en/latest/article/stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1.3ObsIm2uSrERjAEkdaN0NV"
+        }
+      ]
+    },
+    {
+      "topic": "Mercedes practice experiment",
+      "title": "Mercedes plans a practice-only rear-wing test and split aero specifications",
+      "date": "2026-12-03",
+      "summary": "The Race reports Mercedes will run an experimental “Macarena” rear wing on George Russell’s car in practice and use a hybrid aero specification on Kimi Antonelli’s car to investigate its 2026 upgrade behaviour. Reserve driver Fred Vesti is reported to drive Russell’s car in FP1; the experimental wing is not intended for qualifying or the race.",
+      "why_it_matters": "Treat this as a reported test programme, not an FIA upgrade filing or race specification; the FP1 configuration may not represent the cars for the Grand Prix.",
+      "sources": [
         {
-          "label": "Formula1.com on Bearman’s Qatar strategy assessment, 30 November",
-          "url": "https://www.formula1.com/en/latest/article/why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar.4z71PZoWFlMnLYn1z7yFJW"
-        },
-        {
-          "label": "Formula1.com official 2026 Teams’ standings, checked 2 December",
-          "url": "https://www.formula1.com/en/results/2026/team"
-        },
-        {
-          "label": "Formula1.com official Qatar Race Result",
-          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
+          "label": "The Race: Mercedes to test a 2027 rear-wing concept",
+          "url": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
         }
       ]
     },
     {
       "topic": "Pirelli technical preview",
-      "title": "Pirelli confirms C3/C4/C5 and 2/3/8 set allocations for Abu Dhabi",
+      "title": "Pirelli selects C3/C4/C5 and publishes Abu Dhabi set allocations",
       "date": "2026-12-02",
-      "summary": "Pirelli's 1 December preview nominates C3/C4/C5 and says cooler evening conditions could make the softest compound more competitive than in 2025. Formula1.com's 2 December allocation report says each driver gets two Hard, three Medium and eight Soft sets, with an extra Soft reserved for Q3; a dry race requires two different slick compounds. Pirelli's full graphic lists minimum slick pressures of 25.0 psi front and rear (at least 26.0 psi stabilized) and end-of-stint camber limits of -3.00° front/-2.00° rear, subject to review after FP2. These are initial allocations, not remaining sets.",
-      "why_it_matters": "Use the allocation for weekend context, not as the post-qualifying remaining-set chart; retain the technical limits as pre-event and provisional pending FP2.",
+      "summary": "Pirelli’s 1 December preview says cooler evening conditions could make the softest compound more competitive than in 2025. Formula1.com reports two Hard, three Medium and eight Soft sets per driver (C3/C4/C5), with an extra Soft reserved for Q3 and two different slick compounds required in a dry race. Pirelli’s graphic lists minimum slick pressures of 25.0 psi front and rear (at least 26.0 psi stabilized) and end-of-stint camber limits of −3.00° front/−2.00° rear, subject to review after FP2. These are initial allocations, not remaining sets.",
+      "why_it_matters": "Use the allocation and pressure/camber limits as pre-event context, not as the post-qualifying remaining-set chart; retain the provisional status until FP2 review.",
       "sources": [
         {
-          "label": "Formula1.com Abu Dhabi tyre allocation, 2 December",
+          "label": "Formula1.com Abu Dhabi tyre allocation",
           "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7"
         },
         {
-          "label": "Pirelli official Abu Dhabi technical preview, 1 December",
+          "label": "Pirelli official Abu Dhabi technical preview",
           "url": "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
         },
         {
           "label": "Pirelli full Abu Dhabi technical preview graphic",
           "url": "https://content.presspage.com/uploads/2363/14282774-2520-44f0-99fe-ed09618fe73a/1920_23-ae26-preview-en.jpg?10000"
-        }
-      ]
-    },
-    {
-      "topic": "Weekend weather",
-      "title": "Forecast is mostly dry; Friday FP2 offers representative conditions",
-      "date": "2026-12-02",
-      "summary": "Formula1.com’s 2 December forecast expects warm, mostly dry conditions: a 20% chance of rain on Friday and 0% on Saturday and Sunday. It says Friday FP2 will run in representative evening conditions, while FP1 and FP3 are expected to be slightly warmer.",
-      "why_it_matters": "This is a pre-event forecast, not observed weather; use it as context and check for updates during the weekend.",
-      "sources": [
-        {
-          "label": "Formula1.com Abu Dhabi weekend weather forecast, 2 December",
-          "url": "https://www.formula1.com/en/latest/article/what-is-the-weather-forecast-for-the-2026-abu-dhabi-grand-prix.7qCffDhaIvrG4aZCJekQOT"
         }
       ]
     }

@@ -12,6 +12,25 @@ ABU_DHABI_SCHEDULE = (
     "formula-1-etihad-airways-abu-dhabi-grand-prix-2026."
     "5mmDojxBdiltjPgeIxAKOq"
 )
+STROLL_FP1_ARTICLE = (
+    "https://www.formula1.com/en/latest/article/"
+    "stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1."
+    "3ObsIm2uSrERjAEkdaN0NV"
+)
+MERCEDES_TEST_REPORT = (
+    "https://www.the-race.com/formula-1/"
+    "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
+)
+VERSTAPPEN_ABU_DHABI = (
+    "https://www.formula1.com/en/latest/article/"
+    "hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-"
+    "in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna"
+)
+HAMILTON_TEAM_ORDERS = (
+    "https://www.formula1.com/en/latest/article/"
+    "it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-"
+    "qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT"
+)
 CONSTRUCTORS_GUIDE = (
     "https://www.formula1.com/en/latest/article/"
     "the-beginners-guide-to-the-f1-constructors-championship."
@@ -47,6 +66,19 @@ FIA_TIMETABLE = (
 FIA_POWER_UNIT_INFORMATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_power_unit_information.pdf"
+)
+FIA_CAR_DISPLAY_PROCEDURE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_car_display_procedure.pdf"
+)
+FIA_CIRCUIT_MAP = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_competition_notes_-_circuit_map_pit_lane_"
+    "drawing_emergency_exits_map_and_red_zone.pdf"
+)
+FIA_RACE_DIRECTORS_NOTES = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_race_directors_competition_notes.pdf"
 )
 SLATER_TEST = (
     "https://www.formula1.com/en/latest/article/"
@@ -158,6 +190,74 @@ target="_blank" rel="noopener">Saturday, page 4</a> ·
 """
 
 
+def _fia_car_display_summary():
+    return f"""
+<h2 class="sec">FIA car-display procedure — Document 6</h2>
+<p>For Friday 4 December, the FIA requires one car from each team at its pit-stop
+position between 12:00 and 13:00 local, with the other car available inside the
+garage. If only one car carries major aerodynamic or bodywork components not run
+at a previous Competition or TCC and intended for this event, that is the car to
+display. The notice also covers pit-stop practice and adverse weather. This is
+media-display logistics, not an upgrade declaration or a list of parts.
+<a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2" target="_blank" rel="noopener">
+Original FIA Document 6, page 2</a>.</p>
+"""
+
+
+def _fia_circuit_map_summary():
+    return f"""
+<h2 class="sec">FIA circuit and pit-lane maps — map V3</h2>
+<p>The FIA's 29 November map gives a 5.281 km centreline and sector lengths of
+1.203, 2.349 and 1.729 km. Its four Straight Mode zones have distinct normal-
+and low-grip activation points:</p>
+<div class="table-wrap"><table class="data compact">
+  <thead><tr><th>Zone</th><th>Normal grip</th><th>Low grip</th></tr></thead>
+  <tbody>
+    <tr><td>A1</td><td>70 m after Turn 16</td><td>90 m after Turn 16</td></tr>
+    <tr><td>A2</td><td>75 m before Turn 4</td><td>Not listed</td></tr>
+    <tr><td>A3</td><td>90 m after Turn 5</td><td>140 m after Turn 5</td></tr>
+    <tr><td>A4</td><td>70 m after Turn 8 entry</td><td>50 m after Turn 8</td></tr>
+  </tbody>
+</table></div>
+<p>The map places Overtake detection at the entry to Turn 16 and activation
+75 m after Turn 16. The separate Power Unit Information sheet expresses those
+points as 5052 m (L23/SC1) and 5109 m (L24); they are not Straight Mode markers.
+Its remaining pages show the pit-lane drawing, emergency exits and red-zone /
+no-access areas.</p>
+<p class="src">Source: <a href="{FIA_CIRCUIT_MAP}#page=2" target="_blank"
+rel="noopener">FIA circuit map, version 3, 29 November, page 2</a> ·
+<a href="{FIA_CIRCUIT_MAP}#page=3" target="_blank" rel="noopener">pit lane, page 3</a> ·
+<a href="{FIA_CIRCUIT_MAP}#page=4" target="_blank" rel="noopener">emergency exits, page 4</a> ·
+<a href="{FIA_CIRCUIT_MAP}#page=5" target="_blank" rel="noopener">red zones, page 5</a>.
+Values were visually checked against the original images.</p>
+"""
+
+
+def _fia_race_directors_summary():
+    return f"""
+<h2 class="sec">Race Director's Competition Notes — 3 December</h2>
+<p>The maximum time from SC2 to SC1 applies on any lap during and after
+Qualifying, and on reconnaissance laps when the pit exit is open. The FIA says
+teams and drivers will be told the value after FP2; no numeric limit is published
+yet. Cars entering or leaving the pit lane remain subject to the relevant sector's
+yellow or double-yellow state until they cross the marked blue line.</p>
+<p>At Turn 16, a track-limits breach at entry or exit invalidates that lap and the
+immediately following lap. The Safety Car resumption point is before Turn 9.
+The notes also record an extended Turn 9 kerb, a widened white line and
+repositioned blue line at the apex of Turn 6, and one bollard at each of Turns 9,
+12 and 13.</p>
+<p class="src">Source: <a href="{FIA_RACE_DIRECTORS_NOTES}#page=2" target="_blank"
+rel="noopener">FIA Race Director's notes, qualifying time, page 2</a> ·
+<a href="{FIA_RACE_DIRECTORS_NOTES}#page=3" target="_blank" rel="noopener">pit-lane
+marshalling, page 3</a> ·
+<a href="{FIA_RACE_DIRECTORS_NOTES}#page=5" target="_blank" rel="noopener">Safety
+Car resumption, page 5</a> ·
+<a href="{FIA_RACE_DIRECTORS_NOTES}#page=6" target="_blank" rel="noopener">track
+limits and circuit changes, page 6</a>. Values and instructions were visually
+checked against the original images.</p>
+"""
+
+
 def _fia_power_unit_summary():
     return f"""
 <h2 class="sec">FIA power and energy limits — Document 5</h2>
@@ -183,12 +283,12 @@ Overtake references, not Straight Mode activation points. The FIA diagram
 labels Straight Mode A1–A4 separately. <a href="{FIA_POWER_UNIT_INFORMATION}#page=2"
 target="_blank" rel="noopener">FIA Power Unit Information, Document 5, page 2</a>;
 values and map labels were checked against the original screenshot.</p>
-<p><a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}" target="_blank" rel="noopener">
-Formula1.com's 3 December Yas Marina guide</a> places the four dry-condition
-Straight Mode zones on the start/finish straight, between Turns 3–5, 5–6 and
-8–9. It locates Overtake detection at the entry to Turn 16 and activation on
-the start/finish straight. The FIA diagram shows paired red/blue A1–A4 markers;
-it does not tabulate separate meter values for those Straight Mode markers.</p>
+<p><a href="{FIA_CIRCUIT_MAP}#page=2" target="_blank" rel="noopener">The FIA's
+version 3 circuit map</a> gives separate normal- and low-grip Straight Mode
+activation points for A1–A4, and locates Overtake detection at Turn 16 with
+activation 75 m later. See the <a href="circuit.html">circuit page</a> for the
+full zone table and visual map; this active-aero system is separate from
+electrical Overtake deployment.</p>
 """
 
 
@@ -210,6 +310,7 @@ def build_pages(ctx, env):
     pages["schedule"]["body"] = (
         _fia_visa_summary()
         + _fia_timetable_summary()
+        + _fia_car_display_summary()
         + f'<p><strong>Post-season test, Tuesday 8 December:</strong> Cadillac '
         f'confirms Zhou Guanyu in its Pirelli tire-testing car and Felipe Drugovich '
         f'in the Young Driver test car. '
@@ -220,16 +321,67 @@ def build_pages(ctx, env):
         f'<a href="{SLATER_TEST}">Official announcement</a>.</p>'
         + pages["schedule"]["body"]
     )
+    pages["circuit"]["body"] = (
+        _fia_circuit_map_summary()
+        + _fia_race_directors_summary()
+        + pages["circuit"]["body"]
+    )
+    pages["rookies"]["body"] = f"""
+<h2 class="sec">Friday FP1 substitutions</h2>
+<p>Lance Stroll says his back issue from Qatar has improved and he expects to be
+fit for Abu Dhabi, but will sit out FP1 to reduce strain. Formula1.com reports
+that reserve Stoffel Vandoorne is scheduled to drive Stroll's car while Jak
+Crawford runs Fernando Alonso's. These are FP1 substitutions, not changes to
+the planned race line-up.
+<a href="{STROLL_FP1_ARTICLE}">Formula1.com report, 3 December</a>.</p>
+""" + pages["rookies"]["body"]
+    pages["upgrades"]["body"] += f"""
+<div class="callout accent"><strong>FIA car-display procedure — Document 6:</strong>
+the 3 December event listing contains this media-logistics notice, but no
+car-presentation-submissions document. The display procedure does not identify
+teams' parts or establish that upgrades were submitted; treat team declarations
+as pending until their own filing is published and reviewed.
+<a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2" target="_blank" rel="noopener">
+Original FIA Document 6, page 2</a>.</div>
+"""
+    pages["upgrades"]["body"] += f"""
+<h2 class="sec">Mercedes practice-only development test</h2>
+<p>The Race reports Mercedes will test an experimental 2027-style rear wing on
+George Russell's car during practice, with Fred Vesti scheduled to drive it in
+FP1; the wing is not intended for qualifying or the race. The report also says
+Kimi Antonelli will run a hybrid aero specification. This is a reported test
+programme, not an FIA car-presentation submission or the Grand Prix
+specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
+"""
     pages["notes"]["body"] = (
         f'<div class="callout accent"><strong>FIA power-unit map:</strong> '
         f'9.0 MJ race recharge with Overtake active versus 8.5 MJ inactive; '
         f'6.5 MJ in qualifying; 3065 m power-limited distance and 100 kW/s rate. '
         f'Overtake detection/activation are 5052 m (L23/SC1) and 5109 m (L24), '
-        f'distinct from Straight Mode. A1–A4 run on the start/finish straight, '
-        f'Turns 3–5, 5–6 and 8–9. '
+        f'distinct from Straight Mode. The FIA map gives A1 70/90 m after T16, '
+        f'A2 75 m before T4 (no low-grip point listed), A3 90/140 m after T5, '
+        f'and A4 70 m after T8 entry/50 m after T8 in low grip. '
         f'<a href="powerunit.html">Full energy map</a> · '
         f'<a href="{FIA_POWER_UNIT_INFORMATION}#page=2">FIA Document 5, page 2</a> · '
+        f'<a href="{FIA_CIRCUIT_MAP}#page=2">FIA circuit map, page 2</a> · '
         f'<a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com circuit guide</a>.</div>'
+        f'<div class="callout accent"><strong>Race Director’s notes, 3 December:</strong> '
+        f'T16 entry/exit track-limit breaches invalidate the current and next lap; '
+        f'the Safety Car resumption point is before T9. The T9 kerb is extended, '
+        f'the T6 white/blue lines have changed, and Turns 9, 12 and 13 each have '
+        f'one bollard. The SC2-to-SC1 maximum time applies during/after qualifying '
+        f'and on reconnaissance laps, but its value will be issued after FP2. '
+        f'<a href="{FIA_RACE_DIRECTORS_NOTES}#page=6">FIA notes, page 6</a> · '
+        f'<a href="{FIA_RACE_DIRECTORS_NOTES}#page=2">page 2</a>.</div>'
+        f'<div class="callout"><strong>Finale storylines:</strong> both titles are '
+        f'settled, but Driver P3 and several Constructors’ positions remain open. '
+        f'Verstappen hopes Red Bull can be more in the fight after Qatar; this is '
+        f'his final race with engineer Gianpiero Lambiase. Hamilton called Ferrari’s '
+        f'Qatar hold-station order a good decision, not a regular plan. '
+        f'<a href="{VERSTAPPEN_ABU_DHABI}">Formula1.com on Verstappen</a> · '
+        f'<a href="{HAMILTON_TEAM_ORDERS}">Formula1.com on Hamilton</a> · '
+        f'<a href="{TEAM_STANDINGS}">official team standings</a> · '
+        f'<a href="{DRIVER_STANDINGS}">official driver standings</a>.</div>'
         '<div class="callout accent"><strong>FIA tyre check:</strong> '
         'the event prescription now confirms slick, intermediate and wet limits; '
         '<a href="tyres.html">see the full table on Tyres &amp; Strategy</a>. '
@@ -272,4 +424,32 @@ third in the Drivers' Championship.
         "bi-flag-checkered",
         "accent",
     ) + pages["teams"]["body"]
+    pages["teams"]["body"] = card(
+        "Friday FP1 line-up and Mercedes test",
+        f"""<p>Aston Martin plans to run Stoffel Vandoorne in Lance Stroll's car and
+Jak Crawford in Fernando Alonso's car for FP1. Stroll says his Qatar back issue
+has improved and expects to be fit; this is a practice substitution, not a
+change to the planned race line-up.
+<a href="{STROLL_FP1_ARTICLE}">Formula1.com report, 3 December</a>.</p>
+<p>The Race reports that Mercedes will use Fred Vesti in George Russell's car
+for an experimental rear-wing test in FP1; the part is intended for practice
+only. Kimi Antonelli is reported to run a hybrid aero package.
+<a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>""",
+        "bi-wrench",
+        "accent",
+    ) + pages["teams"]["body"]
+    pages["notes"]["body"] = (
+        f'<div class="callout accent"><strong>Friday FP1:</strong> Aston Martin '
+        f'plans Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll says '
+        f'he expects to be fit after his Qatar back issue. The Race reports Fred '
+        f'Vesti in Russell\'s Mercedes with an experimental wing for practice only. '
+        f'<a href="{STROLL_FP1_ARTICLE}">Formula1.com</a> · '
+        f'<a href="{MERCEDES_TEST_REPORT}">The Race</a>. '
+        f'These are FP1 substitutions/tests, not the race line-up or race package.</div>'
+        f'<div class="callout"><strong>FIA car display, Document 6:</strong> Friday '
+        f'12:00–13:00 local; one car per team at its pit-stop position and the other '
+        f'in the garage. This is media logistics, not an upgrade submission. '
+        f'<a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2">Original FIA notice, page 2</a>.</div>'
+        + pages["notes"]["body"]
+    )
     return pages
