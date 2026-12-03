@@ -1,5 +1,6 @@
 """Source-reviewed team watch for the 2026 Abu Dhabi season finale."""
 import content_generic
+from circuits import F1_ABU_DHABI_CIRCUIT_GUIDE
 from f1lib import card
 
 
@@ -168,6 +169,12 @@ Overtake references, not Straight Mode activation points. The FIA diagram
 labels Straight Mode A1–A4 separately. <a href="{FIA_POWER_UNIT_INFORMATION}#page=2"
 target="_blank" rel="noopener">FIA Power Unit Information, Document 5, page 2</a>;
 values and map labels were checked against the original screenshot.</p>
+<p><a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}" target="_blank" rel="noopener">
+Formula1.com's 3 December Yas Marina guide</a> places the four dry-condition
+Straight Mode zones on the start/finish straight, between Turns 3–5, 5–6 and
+8–9. It locates Overtake detection at the entry to Turn 16 and activation on
+the start/finish straight. The FIA diagram shows paired red/blue A1–A4 markers;
+it does not tabulate separate meter values for those Straight Mode markers.</p>
 """
 
 
@@ -204,9 +211,11 @@ def build_pages(ctx, env):
         f'9.0 MJ race recharge with Overtake active versus 8.5 MJ inactive; '
         f'6.5 MJ in qualifying; 3065 m power-limited distance and 100 kW/s rate. '
         f'Overtake detection/activation are 5052 m (L23/SC1) and 5109 m (L24), '
-        f'distinct from Straight Mode. '
+        f'distinct from Straight Mode. A1–A4 run on the start/finish straight, '
+        f'Turns 3–5, 5–6 and 8–9. '
         f'<a href="powerunit.html">Full energy map</a> · '
-        f'<a href="{FIA_POWER_UNIT_INFORMATION}#page=2">FIA Document 5, page 2</a>.</div>'
+        f'<a href="{FIA_POWER_UNIT_INFORMATION}#page=2">FIA Document 5, page 2</a> · '
+        f'<a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com circuit guide</a>.</div>'
         '<div class="callout accent"><strong>FIA tyre check:</strong> '
         'the event prescription now confirms slick, intermediate and wet limits; '
         '<a href="tyres.html">see the full table on Tyres &amp; Strategy</a>. '

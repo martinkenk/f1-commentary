@@ -22,6 +22,12 @@ QATAR_F1_RACE_WEEK_STATS = (
     "7Ayey9W9IVQ1yNkR8F6zEI"
 )
 
+F1_ABU_DHABI_CIRCUIT_GUIDE = (
+    "https://www.formula1.com/en/latest/article/"
+    "circuit-guide-everything-you-need-to-know-about-the-yas-marina-circuit."
+    "1aaIXECMvzP6cSYaC79vaf"
+)
+
 
 CIRCUITS = {
     # ------------------------------------------------- already covered in full
@@ -532,6 +538,11 @@ CIRCUITS = {
     },
     "united-arab-emirates": {
         "circuit": "Yas Marina Circuit, Abu Dhabi",
+        "straight_mode_zones": 4,
+        "overtake_zones": 1,
+        "track_map_caption": "turn numbers, sector colors and the speed-trap marker",
+        "track_map_source_url": F1_ABU_DHABI_CIRCUIT_GUIDE,
+        "track_map_source_label": "Formula1.com Yas Marina circuit guide, 3 December 2026",
         "coords": (24.4672, 54.6031),
         "tz_local": "Abu Dhabi (GST)",
         "character": (
@@ -557,7 +568,12 @@ CIRCUITS = {
             '<a href="https://www.formula1.com/en/latest/article/'
             'everything-you-need-to-know-about-the-new-f1-rules-for-2026.'
             '48bv0VTxhIlhrQXmxercXk">active aero replaces DRS</a>; electrical '
-            "Overtake is a separate aid. FIA Document 5 sets a 1.0 s detection gap, "
+            "Overtake is a separate aid. The "
+            f'<a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com Yas Marina guide, '
+            "3 December</a>, lists four Straight Mode zones in dry conditions: the "
+            "start/finish straight, between Turns 3–5, between Turns 5–6, and between "
+            "Turns 8–9. It places Overtake detection at the entry to Turn 16 and "
+            "activation at the start/finish straight. FIA Document 5 sets a 1.0 s detection gap, "
             "a detection line at 5052 m (L23/SC1) and an activation line at 5109 m "
             "(L24). Its diagram labels Straight Mode A1–A4 separately from Overtake. "
             '<a href="https://www.fia.com/system/files/decision-document/'

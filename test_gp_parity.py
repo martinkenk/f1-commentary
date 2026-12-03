@@ -429,6 +429,20 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn("5052 m (L23/SC1)", pages["circuit"]["body"])
         self.assertIn("Straight Mode A1–A4", pages["circuit"]["body"])
+        circuit = pages["circuit"]["body"]
+        for detail in (
+            "four Straight Mode zones in dry conditions",
+            "between Turns 3–5, between Turns 5–6, and between Turns 8–9",
+            "Overtake detection at the entry to Turn 16",
+            "sector colors and the speed-trap marker",
+            content_abu_dhabi.F1_ABU_DHABI_CIRCUIT_GUIDE,
+        ):
+            self.assertIn(detail, circuit)
+        self.assertNotIn("marked overtaking zones", circuit)
+        self.assertIn(">4</div><div class=\"stat-lbl\">Straight Mode zones", circuit)
+        self.assertIn(">1</div><div class=\"stat-lbl\">Overtake activation zones", circuit)
+        self.assertIn("paired red/blue A1–A4 markers", powerunit)
+        self.assertIn("A1–A4 run on the start/finish straight", pages["notes"]["body"])
         self.assertIn("9.0 MJ race recharge with Overtake active", pages["notes"]["body"])
 
         schedule = " ".join(pages["schedule"]["body"].split())

@@ -216,12 +216,23 @@ def build_pages(ctx, env):
     # ---- CIRCUIT -----------------------------------------------------------
     asset = cal.get("track_asset")
     if asset:
+        map_caption = ref.get(
+            "track_map_caption", "turn numbers, sectors and the marked overtaking zones"
+        )
+        map_source_url = ref.get("track_map_source_url")
+        map_source_label = ref.get("track_map_source_label", "Formula1.com 2026 track guide")
+        map_source = (
+            f'<a href="{map_source_url}" target="_blank" rel="noopener">'
+            f"{map_source_label}</a>"
+            if map_source_url
+            else map_source_label
+        )
         fig = f"""<figure class="circuit-fig">
   <img src="../assets/{asset}" alt="Official 2026 Formula 1 track map for {circuit} showing turn numbers and sectors"
        class="circuit-img" onclick="zoomImg(this)" title="Click to zoom / full screen">
-  <figcaption><strong>Official 2026 {circuit} track map</strong> — turn numbers, sectors and the
-  marked overtaking zones. <strong>Click the map to zoom / full screen.</strong>
-  <span class="src">Source: Formula1.com 2026 track guide.</span></figcaption>
+  <figcaption><strong>Official 2026 {circuit} track map</strong> — {map_caption}.
+  <strong>Click the map to zoom / full screen.</strong>
+  <span class="src">Source: {map_source}.</span></figcaption>
 </figure>"""
     else:
         fig = pending("Official 2026 track map", "with the circuit guide", "bi-image")
