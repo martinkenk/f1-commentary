@@ -368,6 +368,20 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertNotIn("Constructor places still open", past_pages["teams"]["body"])
 
+    def test_abu_dhabi_record_book_flags_pirelli_edition_count_discrepancy(self):
+        ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(ctx, self.env)
+
+        for page in ("facts", "notes"):
+            body = " ".join(pages[page]["body"].split())
+            self.assertIn("F1DB's checksum-verified v2026.22.0 release records 17", body)
+            self.assertIn("Pirelli's 1 December preview calls 2025 the 18th consecutive edition", body)
+            self.assertIn("2026 is scheduled to be the 18th edition", body)
+            self.assertIn(content_abu_dhabi.F1DB_RELEASE, body)
+            self.assertIn(content_abu_dhabi.F1_ABU_DHABI_CIRCUIT_GUIDE, body)
+            self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, body)
+
     def test_abu_dhabi_fia_documents_are_visually_reviewed_and_summarized(self):
         ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)

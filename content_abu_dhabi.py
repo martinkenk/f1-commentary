@@ -4,6 +4,7 @@ from circuits import F1_ABU_DHABI_CIRCUIT_GUIDE
 from f1lib import card
 
 
+F1DB_RELEASE = "https://github.com/f1db/f1db/releases/tag/v2026.22.0"
 TEAM_STANDINGS = "https://www.formula1.com/en/results/2026/team"
 DRIVER_STANDINGS = "https://www.formula1.com/en/results/2026/drivers"
 ABU_DHABI_SCHEDULE = (
@@ -62,6 +63,19 @@ PIRELLI_TYRE_ALLOCATION = (
     "6WBwC0BfRpZdK4j7VFTna7"
 )
 PIRELLI_PREVIEW = "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
+
+
+def _edition_count_note():
+    return f"""
+<div class="callout accent"><strong>Abu Dhabi edition-count discrepancy:</strong>
+F1DB's checksum-verified v2026.22.0 release records 17 completed Abu Dhabi/Yas
+Marina races from 2009 through 2025, so 2026 is scheduled to be the 18th edition,
+consistent with Formula1.com's 3 December guide. Pirelli's 1 December preview
+calls 2025 the 18th consecutive edition; that source count is one year ahead and
+is not adopted. <a href="{F1DB_RELEASE}">F1DB release</a> ·
+<a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com circuit guide</a> ·
+<a href="{PIRELLI_PREVIEW}">Pirelli preview</a>.</div>
+"""
 
 
 def _fia_tyre_prescriptions():
@@ -226,8 +240,10 @@ def build_pages(ctx, env):
         f'in its pre-weekend graphic; this is not a measured race value. '
         f'<a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com, 2 December</a> · '
         f'<a href="{PIRELLI_PREVIEW}">Pirelli preview, 1 December</a>.</div>'
+        + _edition_count_note()
         + pages["notes"]["body"]
     )
+    pages["facts"]["body"] += _edition_count_note()
     pages["teams"]["body"] = card(
         "Constructor places still open",
         f"""<p>Mercedes have clinched the title and Ferrari are secured in second.
