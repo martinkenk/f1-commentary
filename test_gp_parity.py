@@ -446,6 +446,8 @@ class GPParityTests(unittest.TestCase):
             "The FIA power-unit and energy-map document for this event: awaiting",
             powerunit,
         )
+        self.assertIn("map alone does not predict a Saturday-to-Sunday speed difference", powerunit)
+        self.assertNotIn("expect Sunday straight-line speed to look weaker", powerunit)
         self.assertIn("5052 m (L23/SC1)", pages["circuit"]["body"])
         self.assertIn("Straight Mode A1–A4", pages["circuit"]["body"])
         circuit = pages["circuit"]["body"]
@@ -507,6 +509,11 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(detail, schedule)
         self.assertIn("Friday FP1 substitutions", pages["rookies"]["body"])
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["rookies"]["body"])
+        for page in ("rookies", "teams", "notes"):
+            self.assertIn(content_abu_dhabi.RED_BULL_FP1, pages[page]["body"])
+            self.assertIn("Iwasa", pages[page]["body"])
+        self.assertIn("Fred Vesti", pages["rookies"]["body"])
+        self.assertNotIn("Rookie FP1 line-ups for this round: awaiting", pages["rookies"]["body"])
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["teams"]["body"])
         self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT, pages["teams"]["body"])
         self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT, pages["upgrades"]["body"])
@@ -525,6 +532,15 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE,
                       {source["url"] for source in stroll["sources"]})
+        self.assertIn("Ayumu Iwasa", stroll["summary"])
+        self.assertIn(content_abu_dhabi.RED_BULL_FP1,
+                      {source["url"] for source in stroll["sources"]})
+        championship = next(
+            item for item in briefing["items"] if item["topic"] == "Championships settled"
+        )
+        self.assertIn("first-corner pass was normal", championship["summary"])
+        self.assertTrue(any("leclerc-rows-back" in source["url"]
+                            for source in championship["sources"]))
         mercedes = next(
             item for item in briefing["items"]
             if item["topic"] == "Mercedes practice experiment"
@@ -940,6 +956,9 @@ class GPParityTests(unittest.TestCase):
         )
         ferrari = stories["Ferrari team agreement"]
         self.assertIn("The agreement remains private", ferrari["summary"])
+        self.assertIn("Hamilton's pass normal", ferrari["summary"])
+        self.assertTrue(any("leclerc-rows-back" in source["url"]
+                            for source in ferrari["sources"]))
         self.assertTrue(any("leclerc-hints-hamilton" in source["url"]
                             for source in ferrari["sources"]))
         safety = stories["Start safety"]

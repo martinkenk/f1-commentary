@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-03T09:07:05Z",
-  "expires_at": "2026-12-03T15:07:05Z",
+  "reviewed_at": "2026-12-03T14:43:00Z",
+  "expires_at": "2026-12-03T20:43:00Z",
   "through_session": "Race",
   "feed_fingerprint": "08b15ef9fd013de75f75283d14a688378efd5fb18bbc514120c3ad7fc8b696e3",
   "items": [
@@ -43,14 +43,22 @@
     },
     {
       "topic": "Ferrari team agreement",
-      "title": "Ferrari’s private race agreement draws scrutiny after Qatar",
-      "date": "2026-11-30",
-      "summary": "The Race reports that Leclerc appeared to question whether a pre-race agreement still applied after Hamilton passed him on lap one. Leclerc declined to give details; Hamilton said he was not expected to back off, and team boss Fred Vasseur said both drivers acted well. The agreement remains private; no written rule was published.",
+      "title": "Leclerc clarifies Hamilton's opening-lap pass after Qatar",
+      "date": "2026-12-03",
+      "summary": "After Qatar, Leclerc appeared to question whether Ferrari's private pre-race agreement still applied after Hamilton passed him on lap one. In Abu Dhabi on 3 December, he said the first-corner circumstances made Hamilton's pass normal and that rules could not realistically cover that situation. Hamilton called Ferrari's later hold-station order a good decision but said he does not expect it to be regular. The agreement remains private.",
       "why_it_matters": "The account is relevant to Ferrari’s team management, but its terms are private, so do not present a reported agreement as an established public rule.",
       "sources": [
         {
           "label": "The Race report on Leclerc and Hamilton's Qatar agreement, 30 November",
           "url": "https://www.the-race.com/formula-1/leclerc-hints-hamilton-broke-secretive-new-ferrari-racing-rules/"
+        },
+        {
+          "label": "The Race: Leclerc's Abu Dhabi clarification, 3 December",
+          "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
+        },
+        {
+          "label": "Formula1.com: Hamilton on Ferrari's Qatar order, 3 December",
+          "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT"
         }
       ]
     },

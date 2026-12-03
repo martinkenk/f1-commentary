@@ -21,6 +21,7 @@ MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
 )
+RED_BULL_FP1 = "https://x.com/redbullracing/status/2128115849173016664"
 VERSTAPPEN_ABU_DHABI = (
     "https://www.formula1.com/en/latest/article/"
     "hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-"
@@ -306,6 +307,19 @@ def build_pages(ctx, env):
     pages["powerunit"]["body"] = _fia_power_unit_summary() + pages["powerunit"]["body"].replace(
         power_unit_pending, "", 1
     )
+    generic_speed_prediction = (
+        "Practice and qualifying generally run a more permissive power curve than the race — "
+        "expect Sunday straight-line speed to look weaker than Saturday's."
+    )
+    if generic_speed_prediction not in pages["powerunit"]["body"]:
+        raise ValueError("Could not locate Abu Dhabi's generic power-unit speed prediction")
+    pages["powerunit"]["body"] = pages["powerunit"]["body"].replace(
+        generic_speed_prediction,
+        "The FIA map assigns Base–Overtake in practice and qualifying, and different "
+        "race curves by zone and Overtake status; the map alone does not predict "
+        "a Saturday-to-Sunday speed difference.",
+        1,
+    )
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
@@ -326,6 +340,11 @@ def build_pages(ctx, env):
         + _fia_race_directors_summary()
         + pages["circuit"]["body"]
     )
+    rookie_pending = content_generic.pending(
+        "Rookie FP1 line-ups for this round", "in the week before the event"
+    )
+    if rookie_pending not in pages["rookies"]["body"]:
+        raise ValueError("Could not locate Abu Dhabi's rookie FP1 placeholder")
     pages["rookies"]["body"] = f"""
 <h2 class="sec">Friday FP1 substitutions</h2>
 <p>Lance Stroll says his back issue from Qatar has improved and he expects to be
@@ -334,7 +353,16 @@ that reserve Stoffel Vandoorne is scheduled to drive Stroll's car while Jak
 Crawford runs Fernando Alonso's. These are FP1 substitutions, not changes to
 the planned race line-up.
 <a href="{STROLL_FP1_ARTICLE}">Formula1.com report, 3 December</a>.</p>
-""" + pages["rookies"]["body"]
+<p>Red Bull confirms Ayumu Iwasa will drive Isack Hadjar's car in FP1.
+The Race reports Fred Vesti will drive George Russell's Mercedes in the
+same session. These are practice outings, not changes to their teams' race entries.
+<a href="{RED_BULL_FP1}">Red Bull announcement</a> ·
+<a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
+""" + pages["rookies"]["body"].replace(
+        rookie_pending,
+        '<p>Other FP1 line-up changes remain subject to team confirmation.</p>',
+        1,
+    )
     pages["upgrades"]["body"] += f"""
 <div class="callout accent"><strong>FIA car-display procedure — Document 6:</strong>
 the 3 December event listing contains this media-logistics notice, but no
@@ -434,7 +462,9 @@ change to the planned race line-up.
 <p>The Race reports that Mercedes will use Fred Vesti in George Russell's car
 for an experimental rear-wing test in FP1; the part is intended for practice
 only. Kimi Antonelli is reported to run a hybrid aero package.
-<a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>""",
+<a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
+<p>Red Bull confirms Ayumu Iwasa will take Isack Hadjar's car for FP1;
+Hadjar remains a race driver. <a href="{RED_BULL_FP1}">Red Bull announcement</a>.</p>""",
         "bi-wrench",
         "accent",
     ) + pages["teams"]["body"]
@@ -443,8 +473,10 @@ only. Kimi Antonelli is reported to run a hybrid aero package.
         f'plans Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll says '
         f'he expects to be fit after his Qatar back issue. The Race reports Fred '
         f'Vesti in Russell\'s Mercedes with an experimental wing for practice only. '
+        f'Red Bull confirms Iwasa in Hadjar\'s car for FP1. '
         f'<a href="{STROLL_FP1_ARTICLE}">Formula1.com</a> · '
-        f'<a href="{MERCEDES_TEST_REPORT}">The Race</a>. '
+        f'<a href="{MERCEDES_TEST_REPORT}">The Race</a> · '
+        f'<a href="{RED_BULL_FP1}">Red Bull</a>. '
         f'These are FP1 substitutions/tests, not the race line-up or race package.</div>'
         f'<div class="callout"><strong>FIA car display, Document 6:</strong> Friday '
         f'12:00–13:00 local; one car per team at its pit-stop position and the other '
