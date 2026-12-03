@@ -28,6 +28,11 @@ F1_ABU_DHABI_CIRCUIT_GUIDE = (
     "1aaIXECMvzP6cSYaC79vaf"
 )
 
+F1_ABU_DHABI_TRACK_MAP_IMAGE = (
+    "https://media.formula1.com/image/upload/f_png,q_auto/v1740000001/"
+    "fom-website/2026/Abu%20Dhabi/2026trackyasmarinadetailed.webp"
+)
+
 
 CIRCUITS = {
     # ------------------------------------------------- already covered in full
@@ -540,9 +545,13 @@ CIRCUITS = {
         "circuit": "Yas Marina Circuit, Abu Dhabi",
         "straight_mode_zones": 4,
         "overtake_zones": 1,
-        "track_map_caption": "turn numbers, sector colors and the speed-trap marker",
+        "track_map_caption": (
+            "turn numbers, sector labels, Straight Mode zones, Overtake detection "
+            "and activation points, and the Speed Trap"
+        ),
         "track_map_source_url": F1_ABU_DHABI_CIRCUIT_GUIDE,
         "track_map_source_label": "Formula1.com Yas Marina circuit guide, 3 December 2026",
+        "track_map_image_url": F1_ABU_DHABI_TRACK_MAP_IMAGE,
         "coords": (24.4672, 54.6031),
         "tz_local": "Abu Dhabi (GST)",
         "character": (

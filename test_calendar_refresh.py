@@ -157,6 +157,18 @@ class TrackMapRefreshTests(unittest.TestCase):
             with open(path, "rb") as handle:
                 self.assertEqual(handle.read(), image)
 
+    def test_curated_abu_dhabi_guide_map_overrides_calendar_map(self):
+        self.assertEqual(
+            calendar.track_image(
+                "https://media.formula1.com/common/f1/2026/track/"
+                "2026trackyasmarinacircuitdetailed.png",
+                2026,
+                "united-arab-emirates",
+            ),
+            "https://media.formula1.com/image/upload/f_png,q_auto/v1740000001/"
+            "fom-website/2026/Abu%20Dhabi/2026trackyasmarinadetailed.webp",
+        )
+
     def test_bad_response_preserves_previous_map(self):
         with tempfile.TemporaryDirectory() as directory:
             os.mkdir(os.path.join(directory, "assets_src"))

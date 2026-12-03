@@ -25,6 +25,8 @@ import os
 import re
 import urllib.request
 
+import circuits
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
@@ -81,8 +83,12 @@ def _stat(text, label):
     return m.group(1).strip() if m else ""
 
 
-def track_image(page, year):
+def track_image(page, year, slug=None):
     """URL of the official detailed track map, if present."""
+    if slug:
+        curated = circuits.get(slug).get("track_map_image_url")
+        if curated:
+            return curated
     m = re.search(rf"https://media\.formula1\.com/[^\"'\\ ]*common/f1/{year}/track/"
                   rf"[a-z0-9]+detailed\.png", page)
     return m.group(0) if m else ""
@@ -157,7 +163,7 @@ def scrape_event(year, slug):
         "laps": _stat(text, "Number of Laps"),
         "race_distance": _stat(text, "Race Distance"),
         "first_gp": _stat(text, "First Grand Prix"),
-        "track_image": track_image(page, year),
+        "track_image": track_image(page, year, slug),
         "sessions": sessions,
         "is_sprint": any(s["label"] == "Sprint" for s in sessions),
         "race_date": next((s["date"] for s in sessions if s["label"] == "Race"),

@@ -448,7 +448,8 @@ class GPParityTests(unittest.TestCase):
             "four Straight Mode zones in dry conditions",
             "between Turns 3–5, between Turns 5–6, and between Turns 8–9",
             "Overtake detection at the entry to Turn 16",
-            "sector colors and the speed-trap marker",
+            "sector labels, Straight Mode zones, Overtake detection "
+            "and activation points, and the Speed Trap",
             content_abu_dhabi.F1_ABU_DHABI_CIRCUIT_GUIDE,
         ):
             self.assertIn(detail, circuit)
