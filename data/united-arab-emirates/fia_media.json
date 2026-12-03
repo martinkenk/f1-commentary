@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03T09:21:31+00:00",
-  "discovery_retrieved_at": "2026-12-03T09:21:27.350509+00:00",
+  "checked_at": "2026-12-03T09:57:10+00:00",
+  "discovery_retrieved_at": "2026-12-03T09:57:07.089129+00:00",
   "documents": [
     {
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_power_unit_information.pdf",
@@ -9,7 +9,7 @@
         "powerunit"
       ],
       "sha256": "fa6444a30d5827d1be676015a87a4efd277cc7ace178ebb526b088db9745e8d1",
-      "fetched_at": "2026-12-03T09:21:31+00:00",
+      "fetched_at": "2026-12-03T09:57:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -25,7 +25,7 @@
         "powerunit"
       ],
       "sha256": "73699cf183635a35827ed55ca3226da161f765d44165579227df0d3191253943",
-      "fetched_at": "2026-12-03T09:21:31+00:00",
+      "fetched_at": "2026-12-03T09:57:10+00:00",
       "pages": [
         {
           "page": 1,
@@ -41,7 +41,7 @@
         "schedule"
       ],
       "sha256": "098efb46a37700857e5d4cd4b60abd1b380ef8f005817365be0da49f74b8a584",
-      "fetched_at": "2026-12-03T09:21:31+00:00",
+      "fetched_at": "2026-12-03T09:57:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -73,7 +73,7 @@
         "tyres"
       ],
       "sha256": "7e345630265cf98cc64c88a8381d52755e13d3e30cb98b6217b7306ea4170157",
-      "fetched_at": "2026-12-03T09:21:31+00:00",
+      "fetched_at": "2026-12-03T09:57:10+00:00",
       "pages": [
         {
           "page": 2,
@@ -89,7 +89,7 @@
         "schedule"
       ],
       "sha256": "d77a64170cd31f9c16e65981383fbacde740c661bb2e3141884c7af712783213",
-      "fetched_at": "2026-12-03T09:21:31+00:00",
+      "fetched_at": "2026-12-03T09:57:10+00:00",
       "pages": [
         {
           "page": 2,
