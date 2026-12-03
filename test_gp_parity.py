@@ -387,6 +387,22 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(content_abu_dhabi.F1_ABU_DHABI_CIRCUIT_GUIDE, body)
             self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, body)
 
+    def test_abu_dhabi_f1_race_week_stats_keep_distinct_methods(self):
+        ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
+        ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(ctx, self.env)
+
+        for page in ("circuit", "facts"):
+            body = " ".join(pages[page]["body"].split())
+            self.assertIn("125 overtakes in the 2025 Abu Dhabi race", body)
+            self.assertIn("38% / 50%", body)
+            self.assertIn("previous eight races", body)
+            self.assertIn("not a 2026 forecast", body)
+            self.assertIn("21.84 seconds for pit-stop time loss", body)
+            self.assertIn("timing basis", body)
+            self.assertIn("23-second pre-weekend average estimate", body)
+            self.assertIn(content_abu_dhabi.F1_ABU_DHABI_NEED_TO_KNOW, body)
+
     def test_abu_dhabi_fia_documents_are_visually_reviewed_and_summarized(self):
         ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)

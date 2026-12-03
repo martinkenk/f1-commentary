@@ -5,6 +5,11 @@ from f1lib import card
 
 
 F1DB_RELEASE = "https://github.com/f1db/f1db/releases/tag/v2026.22.0"
+F1_ABU_DHABI_NEED_TO_KNOW = (
+    "https://www.formula1.com/en/latest/article/"
+    "need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-"
+    "abu-dhabi-grand-prix.2VoPE7vh4aYnpjowln9nOf"
+)
 TEAM_STANDINGS = "https://www.formula1.com/en/results/2026/team"
 DRIVER_STANDINGS = "https://www.formula1.com/en/results/2026/drivers"
 ABU_DHABI_SCHEDULE = (
@@ -112,6 +117,23 @@ calls 2025 the 18th consecutive edition; that source count is one year ahead and
 is not adopted. <a href="{F1DB_RELEASE}">F1DB release</a> ·
 <a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com circuit guide</a> ·
 <a href="{PIRELLI_PREVIEW}">Pirelli preview</a>.</div>
+"""
+
+
+def _official_weekend_overtaking_stats():
+    return f"""
+<h2 class="sec">Formula1.com race-week statistics</h2>
+<p>Formula1.com's 3 December guide reports 125 overtakes in the 2025 Abu Dhabi
+race, and lists Safety Car / Virtual Safety Car probabilities of 38% / 50% based
+on the previous eight races. The guide does not state its overtaking counting
+rules, so keep its single-race figure separate from the source-specific series
+above. The probabilities are historical source estimates, not a 2026 forecast.</p>
+<p>The same guide lists 21.84 seconds for pit-stop time loss but does not state
+its timing basis. Keep that figure separate from Pirelli's 23-second pre-weekend
+average estimate; neither is a measured 2026 stop.</p>
+<p class="src">Source: <a href="{F1_ABU_DHABI_NEED_TO_KNOW}" target="_blank"
+rel="noopener">Formula1.com, “Need to Know: 2026 Abu Dhabi Grand Prix”,
+3 December 2026</a>.</p>
 """
 
 
@@ -346,6 +368,7 @@ def build_pages(ctx, env):
     pages["circuit"]["body"] = (
         _fia_circuit_map_summary()
         + _fia_race_directors_summary()
+        + _official_weekend_overtaking_stats()
         + pages["circuit"]["body"]
     )
     rookie_pending = content_generic.pending(
@@ -432,7 +455,9 @@ specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.
         + _edition_count_note()
         + pages["notes"]["body"]
     )
-    pages["facts"]["body"] += _edition_count_note()
+    pages["facts"]["body"] += (
+        _edition_count_note() + _official_weekend_overtaking_stats()
+    )
     pages["teams"]["body"] = card(
         "Constructor places still open",
         f"""<p>Mercedes have clinched the title and Ferrari are secured in second.
