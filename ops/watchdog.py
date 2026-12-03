@@ -289,11 +289,12 @@ def run(audit_only=False, timeout=2700):
             fetch = command(["git", "fetch", "--quiet", "origin", "main"], timeout=120)
             if fetch.returncode:
                 raise RuntimeError(f"Repository fetch failed: {fetch.stderr.strip()}")
-            if not dirty.stdout.strip() and branch == "main":
+            if branch == "main":
                 merge = command(["git", "merge", "--ff-only", "origin/main"])
                 if merge.returncode:
                     status["checkout_warning"] = (
-                        "Fast-forward failed; preserve and inspect unpublished local commits. "
+                        "Fast-forward failed; preserve and inspect unpublished local commits "
+                        "and working-tree changes. "
                         + merge.stderr.strip())
             write_json(latest_path, status)
             if task and task["mode"] == "publish" and not writable:

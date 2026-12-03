@@ -187,6 +187,41 @@ class WatchdogTests(unittest.TestCase):
             self.assertEqual(task["status"], "failed")
             self.assertIn("service journal", task["error"])
 
+    def test_retained_edits_do_not_prevent_safe_worker_updates(self):
+        for conflict in (False, True):
+            with self.subTest(conflict=conflict), tempfile.TemporaryDirectory() as directory:
+                state = Path(directory)
+                agent_queue.enqueue(state, "Inspect retained briefing updates", "read_only")
+                retained = " M data/qatar/news_highlights.json\n"
+
+                def command(args, **kwargs):
+                    if args == ["git", "status", "--porcelain"]:
+                        return subprocess.CompletedProcess(args, 0, retained, "")
+                    if args == ["git", "branch", "--show-current"]:
+                        return subprocess.CompletedProcess(args, 0, "main\n", "")
+                    if args == ["git", "merge", "--ff-only", "origin/main"] and conflict:
+                        return subprocess.CompletedProcess(args, 1, "", "Local changes would be overwritten")
+                    return subprocess.CompletedProcess(args, 0, "", "")
+
+                def agent(args, log, timeout):
+                    (log.parent / "report.json").write_text(json.dumps({
+                        "status": "healthy", "summary": "Inspection complete",
+                        "findings": [], "changes": [], "remaining": [], "sources": []}))
+                    return 0
+
+                with patch.object(watchdog, "STATE", state), \
+                     patch.object(watchdog, "command", side_effect=command) as commands, \
+                     patch.object(watchdog, "recent_runs", return_value=[]), \
+                     patch.object(watchdog, "run_agent", side_effect=agent):
+                    self.assertEqual(watchdog.run(), 0)
+                commands.assert_any_call(["git", "merge", "--ff-only", "origin/main"])
+                status = json.loads((state / "latest.json").read_text())
+                self.assertEqual(status["retained_changes"], retained.strip())
+                if conflict:
+                    self.assertIn("Local changes would be overwritten", status["checkout_warning"])
+                else:
+                    self.assertNotIn("checkout_warning", status)
+
     def test_scheduled_fix_waits_for_independent_publication_verification(self):
         import build
         with tempfile.TemporaryDirectory() as directory:

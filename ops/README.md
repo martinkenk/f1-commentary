@@ -45,6 +45,10 @@ has finished. GitHub dispatch/Pages is still best-effort: missed T-30 deadlines
 are recorded and alerted, never reported as successful freshness. Rapid dispatches
 skip historical/telemetry work; ordinary scheduled builds retain those collectors.
 The editor and publisher use separate locks because the editor only submits PRs.
+The worker attempts a fast-forward on `main` even with retained editorial edits,
+so unrelated runtime repairs can arrive without discarding unfinished work.
+Overlapping changes are refused by Git and reported as a checkout warning;
+the worker never resets or stashes the edits.
 All queued deployments, including pushes, fetch current `main` before collecting
 and check that the requested commit is still an ancestor. Otherwise a preceding
 build's bot data commit can conflict with the next build's generated timestamps.
@@ -99,6 +103,9 @@ For interactive editorial checks, the service venv's Playwright uses its own
 Chromium installation, which need not appear on `PATH`. If the browser is
 missing, install it as the service user with
 `~/.local/share/f1-watchdog/venv/bin/python3 -m playwright install chromium`.
+The runtime also needs the browser and Playwright driver's OS libraries;
+on Debian, a driver error about `libatomic.so.1` requires the `libatomic1`
+package. Reinstall the matching browser after updating Playwright.
 
 Every build publishes `/automation-health.json`: validated classification
 fingerprints, collector outcomes, news review status, expected FIA/Pirelli/tyre
