@@ -1,27 +1,35 @@
 {
-  "reviewed_at": "2026-12-04T08:38:00Z",
+  "reviewed_at": "2026-12-04T08:44:00Z",
   "expires_at": "2026-12-04T09:25:00Z",
   "through_session": null,
   "feed_fingerprint": "d67c50100513c2f43ac9bc13514e2a0a57e0869cd347005df292919764eee544",
   "items": [
     {
-      "topic": "Drivers’ P3",
-      "title": "Russell, Hamilton and Norris are separated by eight points in the P3 fight",
+      "topic": "Championships settled",
+      "title": "Titles are settled; Russell, Hamilton and Norris contest drivers’ P3",
       "date": "2026-12-03",
-      "summary": "The 2026 titles are already settled, but the Drivers’ standings still have George Russell on 282 points, Lewis Hamilton on 275 and Lando Norris on 274 before the finale. Norris describes the weekend as an exciting contest and says he is pleased with his personal level this season; those are his assessments, not a prediction.",
-      "why_it_matters": "The final race decides the order of the three drivers separated by eight points; it cannot change the championship winner.",
+      "summary": "Kimi Antonelli and Mercedes have already secured the two titles. After Qatar, Russell is seven points ahead of Hamilton and eight ahead of Norris for third (282–275–274); Formula1.com describes Russell’s P3 fight with Hamilton and Norris. Hamilton called Ferrari’s Qatar hold-station order a good decision, not a regular plan. Leclerc said the first-corner pass was normal in context and both drivers know what is expected for the finale. Norris calls Abu Dhabi exciting and 2026 his best personal season—an assessment, not a prediction.",
+      "why_it_matters": "The finale cannot change either title winner but decides P3; Hamilton and Leclerc's Qatar order is context, not a new standing policy.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Drivers’ standings",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
+          "label": "Formula1.com: Abu Dhabi season-finale stakes",
+          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+        },
+        {
           "label": "Formula1.com: Norris previews Abu Dhabi and reviews his season",
           "url": "https://www.formula1.com/en/latest/article/norris-expecting-exciting-weekend-in-abu-dhabi-as-he-explains-why-2026-feels-like-his-best-year-in-f1.7uzLjo2eDpyDwFd64wJcjn"
         },
         {
-          "label": "Formula1.com: Abu Dhabi season-finale stakes",
-          "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+          "label": "Formula1.com: Hamilton reflects on Ferrari's Qatar team order",
+          "url": "https://www.formula1.com/en/latest/article/it-was-a-good-decision-hamilton-explains-ferrari-stance-on-team-orders-after-qatar-situation-with-leclerc.4LrdBSQCgUYsoBAaI4LjvT"
+        },
+        {
+          "label": "The Race: Leclerc clarifies the first-corner pass",
+          "url": "https://www.the-race.com/formula-1/leclerc-rows-back-on-hamilton-racing-rules-breach-claim-but-what-next/"
         }
       ]
     },
@@ -29,29 +37,57 @@
       "topic": "Constructors' standings",
       "title": "Three Constructors’ positions remain open after Qatar",
       "date": "2026-12-03",
-      "summary": "The official Teams’ table has Red Bull and McLaren level on 456 points for third, with Red Bull ahead on race wins. Racing Bulls lead Alpine 116–87 for fifth, while Haas lead Audi 31–29 for seventh. The non-Sprint finale can award a maximum of 43 points to one team.",
-      "why_it_matters": "Third, fifth and seventh in the Teams’ Championship remain undecided; the standings are current after Qatar and do not predict Abu Dhabi pace.",
+      "summary": "The official Teams’ table has Red Bull and McLaren tied on 456 for third, with Red Bull ahead on race wins. Racing Bulls on 116 points and Alpine on 87 are fighting for fifth; Alpine needs a 30-point swing to take fifth. Abu Dhabi has no Sprint, and up to 43 team points are available. Haas on 31 and Audi on 29 after Bortoleto’s Qatar point reduced the gap to two. Verstappen hopes Red Bull can be more in the fight after its Qatar balance problems; that is his expectation, not evidence of Abu Dhabi pace.",
+      "why_it_matters": "Third, fifth and seventh in the Teams’ Championship remain undecided; 43 points is the maximum available to one team.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams’ standings",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
+          "label": "Formula1.com Constructors’ Championship guide",
+          "url": "https://www.formula1.com/en/latest/article/the-beginners-guide-to-the-f1-constructors-championship.66nTfWSqrUYv3bnbosPkHV"
+        },
+        {
+          "label": "Formula1.com Abu Dhabi timetable",
+          "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+        },
+        {
           "label": "Formula1.com: Abu Dhabi season-finale stakes",
           "url": "https://www.formula1.com/en/latest/article/whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi.6p0LSVWZQsxryT7XQfiSyP"
+        },
+        {
+          "label": "Formula1.com: Alpine reflect on Qatar",
+          "url": "https://www.formula1.com/en/latest/article/it-was-far-worse-than-we-thought-alpine-drivers-reflect-on-struggles-in-qatar-gp.7wxz0v6MS6AvpESiTgB5Yl"
+        },
+        {
+          "label": "Formula1.com: Bortoleto's Qatar point",
+          "url": "https://www.formula1.com/en/latest/article/we-did-everything-we-could-bortoleto-hopeful-for-audi-in-championship-fight-after-qatar-point-score.2ggFTtRC2Eki9aEviWQZUh"
+        },
+        {
+          "label": "Formula1.com: Verstappen previews Abu Dhabi",
+          "url": "https://www.formula1.com/en/latest/article/hope-that-we-can-be-more-in-the-fight-verstappen-previews-red-bulls-chances-in-abu-dhabi.4ZF12U7EqCAWXdh7aCESna"
+        },
+        {
+          "label": "The Race: five battles at the Abu Dhabi finale",
+          "url": "https://www.the-race.com/formula-1/five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/"
         }
       ]
     },
     {
       "topic": "Aston Martin FP1 line-up",
-      "title": "Aston Martin will run two reserves in FP1 as Stroll expects to race",
+      "title": "FP1 brings reserve-driver outings; Stroll expects to race",
       "date": "2026-12-03",
-      "summary": "Lance Stroll says his back has improved and he expects to be fit to race, but will sit out FP1. Formula1.com reports Stoffel Vandoorne will drive Stroll’s car and Jak Crawford will drive Fernando Alonso’s; the team also describes the running as useful simulator-correlation work.",
+      "summary": "Lance Stroll says his back has improved and he expects to be fit to race, but will sit out FP1. Formula1.com reports Stoffel Vandoorne will drive Stroll’s car and Jak Crawford will drive Fernando Alonso’s. Red Bull confirms Ayumu Iwasa will drive Isack Hadjar’s car in FP1; these are practice substitutions, not race-seat changes.",
       "why_it_matters": "These are FP1 substitutions, not announced changes to the race line-up; Stroll’s expectation is not a medical clearance.",
       "sources": [
         {
           "label": "Formula1.com: Stroll expects to be fit; Aston Martin FP1 line-up",
           "url": "https://www.formula1.com/en/latest/article/stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1.3ObsIm2uSrERjAEkdaN0NV"
+        },
+        {
+          "label": "Red Bull: Iwasa's FP1 outing",
+          "url": "https://x.com/redbullracing/status/2128115849173016664"
         }
       ]
     },
@@ -74,11 +110,15 @@
     },
     {
       "topic": "Pirelli technical preview",
-      "title": "Pirelli selects C3/C4/C5 and says cooler conditions may favor the soft",
-      "date": "2026-12-01",
-      "summary": "Pirelli selected C3, C4 and C5 for Yas Marina. It says cooler evening conditions could make the softest compound more competitive than in 2025, when the race sat on the borderline between one- and two-stop strategies. The number of stops and compound combinations remain open choices, not a forecast.",
+      "title": "Pirelli selects C3/C4/C5; drivers get two Hard, three Medium and eight Soft",
+      "date": "2026-12-02",
+      "summary": "Pirelli selected C3, C4 and C5, with two Hard, three Medium and eight Soft sets per driver; an extra Soft is reserved for Q3 and two slick compounds are required in a dry race. Pirelli says cooler evening conditions could make C5 more competitive than in 2025, when the race sat on the one-/two-stop borderline. These are allocations and pre-event context, not remaining sets or a strategy forecast.",
       "why_it_matters": "Use Pirelli’s observations as pre-event context; actual strategy depends on track data and conditions during the weekend.",
       "sources": [
+        {
+          "label": "Formula1.com: Abu Dhabi tyre allocation",
+          "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7"
+        },
         {
           "label": "Pirelli official Abu Dhabi technical preview",
           "url": "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
