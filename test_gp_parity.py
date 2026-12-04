@@ -467,6 +467,14 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn("map alone does not predict a Saturday-to-Sunday speed difference", powerunit)
         self.assertNotIn("expect Sunday straight-line speed to look weaker", powerunit)
+        self.assertEqual(len(content_abu_dhabi.PU_ELEMENTS_USED), 22)
+        for car, driver, *counts in content_abu_dhabi.PU_ELEMENTS_USED:
+            row = (
+                f'<th scope="row">{car}</th><td>{driver}</td>'
+                + "".join(f"<td>{count}</td>" for count in counts)
+            )
+            self.assertIn(row, powerunit)
+        self.assertIn(content_abu_dhabi.FIA_PU_ELEMENTS_USED + "#page=2", powerunit)
         self.assertIn("5052 m (L23/SC1)", pages["circuit"]["body"])
         self.assertIn("Straight Mode A1–A4", pages["circuit"]["body"])
         circuit = pages["circuit"]["body"]
@@ -594,15 +602,37 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/united-arab-emirates/fia_media.json")
             .read_text()
         )
-        schedule = pages["schedule"]["body"]
+        schedule = " ".join(pages["schedule"]["body"].split())
         self.assertIn("between 12:00 and 13:00 local", schedule)
         self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2", schedule)
         upgrades = " ".join(pages["upgrades"]["body"].split())
         self.assertIn("no car-presentation-submissions document", upgrades)
         self.assertIn(
+            "the latest FIA event listing retrieved at 10:08:58 local and "
+            "reviewed at 10:11 local on Friday 4 December",
+            upgrades,
+        )
+        self.assertIn(content_abu_dhabi.FIA_EVENT_LISTING, upgrades)
+        self.assertIn(
             content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2",
             upgrades,
         )
+        penalties = " ".join(pages["penalties"]["body"].split())
+        self.assertIn("third of six permitted individual exceptions", penalties)
+        self.assertIn("no action should be taken", penalties)
+        self.assertIn(content_abu_dhabi.FIA_CURFEW + "#page=1", penalties)
+        self.assertIn(
+            "all 11 teams submitted their self-scrutineering declarations",
+            schedule,
+        )
+        self.assertIn("before 09:56", schedule)
+        self.assertIn("checks were successfully completed with Stoffel Vandoorne", schedule)
+        self.assertIn(content_abu_dhabi.FIA_SELF_SCRUTINEERING + "#page=1", schedule)
+        self.assertIn(
+            "all 11 teams had submitted self-scrutineering declarations",
+            pages["notes"]["body"],
+        )
+        self.assertIn(content_abu_dhabi.FIA_CURFEW + "#page=1", pages["notes"]["body"])
         circuit = " ".join(pages["circuit"]["body"].split())
         self.assertIn("70 m after Turn 16", circuit)
         self.assertIn("90 m after Turn 16", circuit)
@@ -642,6 +672,19 @@ class GPParityTests(unittest.TestCase):
                        content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES):
             self.assertRegex(review["fia_sha256"][source], r"^[0-9a-f]{64}$")
             self.assertTrue(any(doc["url"] == source for doc in media["documents"]))
+        for source in (
+            content_abu_dhabi.FIA_PU_ELEMENTS_USED,
+            content_abu_dhabi.FIA_CURFEW,
+            content_abu_dhabi.FIA_SELF_SCRUTINEERING,
+        ):
+            document = next(doc for doc in media["documents"] if doc["url"] == source)
+            self.assertEqual(review["fia_sha256"][source], document["sha256"])
+            expected_pages = [2] if source == content_abu_dhabi.FIA_PU_ELEMENTS_USED else [1]
+            self.assertEqual([page["page"] for page in document["pages"]], expected_pages)
+            self.assertTrue(
+                (Path(__file__).parent / "assets_src"
+                 / document["pages"][0]["asset"]).is_file()
+            )
         visa = next(doc for doc in media["documents"]
                     if doc["url"] == content_abu_dhabi.FIA_COMPETITION_VISA)
         self.assertEqual([page["page"] for page in visa["pages"]], list(range(2, 11)))

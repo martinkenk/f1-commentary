@@ -1,7 +1,7 @@
 """Source-reviewed team watch for the 2026 Abu Dhabi season finale."""
 import content_generic
 from circuits import F1_ABU_DHABI_CIRCUIT_GUIDE
-from f1lib import card
+from f1lib import card, render_penalties
 
 
 F1DB_RELEASE = "https://github.com/f1db/f1db/releases/tag/v2026.22.0"
@@ -77,6 +77,22 @@ FIA_POWER_UNIT_INFORMATION_PREVIOUS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_power_unit_information.pdf"
 )
+FIA_PU_ELEMENTS_USED = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+)
+FIA_CURFEW = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_curfew.pdf"
+)
+FIA_SELF_SCRUTINEERING = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_self_scrutineering.pdf"
+)
+FIA_EVENT_LISTING = (
+    "https://www.fia.com/documents/championships/fia-formula-one-world-"
+    "championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
+)
 FIA_CAR_DISPLAY_PROCEDURE = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_car_display_procedure.pdf"
@@ -105,6 +121,31 @@ PIRELLI_TYRE_ALLOCATION = (
     "6WBwC0BfRpZdK4j7VFTna7"
 )
 PIRELLI_PREVIEW = "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/"
+
+PU_ELEMENTS_USED = (
+    ("81", "Oscar Piastri", 5, 4, 4, 2, 3, 3, 6),
+    ("01", "Lando Norris", 4, 4, 4, 2, 3, 4, 6),
+    ("63", "George Russell", 6, 5, 5, 4, 4, 4, 6),
+    ("12", "Kimi Antonelli", 6, 4, 4, 2, 4, 4, 6),
+    ("03", "Max Verstappen", 5, 5, 5, 3, 3, 3, 6),
+    ("06", "Isack Hadjar", 8, 7, 7, 4, 4, 4, 8),
+    ("16", "Charles Leclerc", 5, 4, 4, 3, 3, 3, 6),
+    ("44", "Lewis Hamilton", 6, 5, 5, 4, 4, 4, 7),
+    ("23", "Alexander Albon", 5, 4, 4, 2, 3, 4, 5),
+    ("55", "Carlos Sainz", 4, 5, 4, 2, 3, 4, 5),
+    ("41", "Arvid Lindblad", 7, 6, 5, 2, 3, 3, 6),
+    ("30", "Liam Lawson", 5, 5, 5, 2, 3, 3, 7),
+    ("18", "Lance Stroll", 6, 7, 3, 5, 9, 8, 9),
+    ("14", "Fernando Alonso", 5, 6, 4, 5, 7, 6, 9),
+    ("51", "Rafael Câmara", 4, 4, 4, 3, 3, 3, 6),
+    ("87", "Oliver Bearman", 5, 5, 5, 5, 4, 4, 5),
+    ("27", "Nico Hülkenberg", 4, 4, 4, 3, 3, 3, 5),
+    ("05", "Gabriel Bortoleto", 5, 5, 5, 4, 6, 6, 7),
+    ("10", "Pierre Gasly", 4, 4, 4, 2, 3, 3, 5),
+    ("43", "Franco Colapinto", 5, 4, 3, 2, 3, 4, 5),
+    ("11", "Sergio Perez", 5, 5, 4, 4, 3, 3, 5),
+    ("77", "Valtteri Bottas", 5, 5, 4, 4, 4, 4, 5),
+)
 
 
 def _edition_count_note():
@@ -287,6 +328,12 @@ checked against the original images.</p>
 
 
 def _fia_power_unit_summary():
+    usage_table = "".join(
+        f'<tr><th scope="row">{car}</th><td>{driver}</td>'
+        f"<td>{ice}</td><td>{tc}</td><td>{exh}</td><td>{mgu_k}</td>"
+        f"<td>{es}</td><td>{pu_ce}</td><td>{pu_anc}</td></tr>"
+        for car, driver, ice, tc, exh, mgu_k, es, pu_ce, pu_anc in PU_ELEMENTS_USED
+    )
     return f"""
 <h2 class="sec">FIA power and energy limits — Document 9 V2</h2>
 <p>The FIA's 3 December Power Unit Information V2 republishes the numeric limits
@@ -321,6 +368,20 @@ activation points for A1–A4, and locates Overtake detection at Turn 16 with
 activation 75 m later. See the <a href="circuit.html">circuit page</a> for the
 full zone table and visual map; this active-aero system is separate from
 electrical Overtake deployment.</p>
+<h2 class="sec">Power-unit elements used before Abu Dhabi — Document 10</h2>
+<p>The FIA's 4 December Technical Delegate's Report records season-to-date use
+for all 22 drivers before Abu Dhabi running. It reports element counts, not a
+weekend parts change or a penalty decision. The table below transcribes the
+seven component columns from page 2; the source image is available in the FIA
+document reader.</p>
+<div class="table-wrap"><table class="data compact">
+<thead><tr><th>Car</th><th>Driver</th><th>ICE</th><th>TC</th><th>EXH</th>
+<th>MGU-K</th><th>ES</th><th>PU-CE</th><th>PU-ANC</th></tr></thead>
+<tbody>{usage_table}</tbody></table></div>
+<p><a href="{FIA_PU_ELEMENTS_USED}#page=2" target="_blank" rel="noopener">
+Original FIA Document 10, page 2</a>. The FIA sheet's red highlighting is
+preserved in its source image; no separate allowance or penalty is inferred
+from the color.</p>
 """
 
 
@@ -397,12 +458,14 @@ same session. These are practice outings, not changes to their teams' race entri
     )
     pages["upgrades"]["body"] += f"""
 <div class="callout accent"><strong>FIA car-display procedure — Document 6:</strong>
-the 3 December event listing contains this media-logistics notice, but no
-car-presentation-submissions document. The display procedure does not identify
-teams' parts or establish that upgrades were submitted; treat team declarations
-as pending until their own filing is published and reviewed.
+the latest FIA event listing retrieved at 10:08:58 local and reviewed at 10:11
+local on Friday 4 December has no car-presentation-submissions document. This
+is before F1 FP1 at 13:30 local, so team declarations remain pending. The
+display procedure does not identify teams' parts or establish that upgrades
+were submitted.
 <a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2" target="_blank" rel="noopener">
-Original FIA Document 6, page 2</a>.</div>
+Original FIA Document 6, page 2</a> ·
+<a href="{FIA_EVENT_LISTING}">FIA event document listing</a>.</div>
 """
     pages["upgrades"]["body"] += f"""
 <h2 class="sec">Mercedes practice-only development test</h2>
@@ -426,6 +489,16 @@ specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.
         f'<a href="{FIA_POWER_UNIT_INFORMATION_PREVIOUS}#page=2">earlier Document 5, page 2</a> · '
         f'<a href="{FIA_CIRCUIT_MAP}#page=2">FIA circuit map, page 2</a> · '
         f'<a href="{F1_ABU_DHABI_CIRCUIT_GUIDE}">Formula1.com circuit guide</a>.</div>'
+        f'<div class="callout accent"><strong>FIA Documents 10–12:</strong> '
+        f'Document 10 gives the season-to-date power-unit element counts for all '
+        f'22 drivers before Abu Dhabi running; <a href="powerunit.html">see the '
+        f'full table</a>. Document 11 reports Mercedes used its third of six '
+        f'curfew exceptions; the FIA says no action should be taken. Document 12 '
+        f'reports all 11 teams had submitted self-scrutineering declarations and '
+        f'that cockpit-exit and knee-clearance checks succeeded with Stoffel '
+        f'Vandoorne. <a href="{FIA_PU_ELEMENTS_USED}#page=2">Doc 10</a> · '
+        f'<a href="{FIA_CURFEW}#page=1">Doc 11</a> · '
+        f'<a href="{FIA_SELF_SCRUTINEERING}#page=1">Doc 12</a>.</div>'
         f'<div class="callout accent"><strong>Race Director’s notes, 3 December:</strong> '
         f'T16 entry/exit track-limit breaches invalidate the current and next lap; '
         f'the Safety Car resumption point is before T9. The T9 kerb is extended, '
@@ -456,6 +529,35 @@ specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.
         + _edition_count_note()
         + pages["notes"]["body"]
     )
+    pages["schedule"]["body"] += f"""
+<h2 class="sec">Friday FIA technical reports — Documents 11 and 12</h2>
+<p>Document 12, issued at 09:59 local, says all 11 teams submitted their
+self-scrutineering declarations before 09:56. Cockpit-exit time and driver
+knee-clearance checks were successfully completed with Stoffel Vandoorne.
+Document 11 records a Mercedes curfew exception and says no action should be
+taken; see <a href="penalties.html">Penalties &amp; Stewards</a> for the
+source-specific explanation.
+<a href="{FIA_SELF_SCRUTINEERING}#page=1">FIA Document 12</a> ·
+<a href="{FIA_CURFEW}#page=1">FIA Document 11</a>.</p>
+"""
+    curfew_report = f"""
+<div class="callout accent"><strong>Curfew report — FIA Document 11, 4 December:</strong>
+the FIA Technical Delegate reports that Mercedes night personnel were within
+the circuit confines during a 13-hour period from 19:30 on 2 December, between
+42 and 29 hours before the scheduled start of FP1. This was the team's third
+of six permitted individual exceptions for the season; the report says no
+action should be taken. It is a curfew report, not a driver penalty.
+<a href="{FIA_CURFEW}#page=1" target="_blank" rel="noopener">
+Original FIA Document 11, page 1</a>.</div>
+"""
+    pages["penalties"] = {
+        "kicker": "Stewards",
+        "title": "Penalties & Stewards",
+        "sub": "FIA decisions, infringement reports, fines and penalties for this event.",
+        "body": render_penalties(
+            ctx, intro_html=curfew_report, fia_url=ctx.get("fia_url", "")
+        ),
+    }
     pages["facts"]["body"] += (
         _edition_count_note() + _official_weekend_overtaking_stats()
     )
