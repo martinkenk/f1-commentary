@@ -172,36 +172,28 @@ class GPParityTests(unittest.TestCase):
         )
         item = next(item for item in briefing["items"]
                     if item["topic"] == "Constructors' standings")
-        self.assertIn("Racing Bulls on 116 points and Alpine on 87", item["summary"])
+        self.assertIn("Racing Bulls (116) and Alpine (87)", item["summary"])
         self.assertIn("no Sprint", item["summary"])
         self.assertIn("up to 43 team points", item["summary"])
-        self.assertIn("30-point swing", item["summary"])
         self.assertIn("fifth", item["why_it_matters"])
         sources = {source["url"] for source in item["sources"]}
         self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "the-beginners-guide-to-the-f1-constructors-championship."
-            "66nTfWSqrUYv3bnbosPkHV",
+            "https://www.formula1.com/en/results/2026/team",
             sources,
         )
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"
-            "formula-1-etihad-airways-abu-dhabi-grand-prix-2026."
-            "5mmDojxBdiltjPgeIxAKOq",
+            "haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi."
+            "4bVAsSTGPW2LwuaxfDZ2M0",
             sources,
         )
-        self.assertTrue(any("it-was-far-worse-than-we-thought" in url for url in sources))
-        self.assertIn("Haas on 31 and Audi on 29", item["summary"])
-        self.assertIn("after Bortoleto’s Qatar point", item["summary"])
+        self.assertIn("Haas (31) lead Audi (29)", item["summary"])
         self.assertIn(
             "Haas hold the tie-break through Bearman’s China P5", item["summary"]
         )
         self.assertIn(
             "Audi need at least P8 with Haas outside the top ten", item["summary"]
         )
-        self.assertIn("Verstappen hopes Red Bull can be more in the fight", item["summary"])
-        self.assertTrue(any("bortoleto-hopeful-for-audi" in url for url in sources))
-        self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI, sources)
         self.assertIn(content_abu_dhabi.HAAS_AUDI_P7_REPORT, sources)
         uae = next(
             ctx for ctx in build.season_gps()
@@ -222,22 +214,15 @@ class GPParityTests(unittest.TestCase):
         )
         item = next(item for item in briefing["items"]
                     if item["topic"] == "Championships settled")
-        self.assertIn("Russell’s P3 fight with Hamilton and Norris", item["summary"])
-        self.assertIn("seven points ahead of Hamilton and eight ahead of Norris",
-                      item["summary"])
-        self.assertIn("Hamilton called Ferrari’s Qatar hold-station order a good decision",
+        self.assertIn("George Russell (282), Lewis Hamilton (275) and Lando Norris (274)",
                       item["summary"])
         self.assertNotIn("finale preview says Russell secures third", item["summary"])
         sources = {source["url"] for source in item["sources"]}
         self.assertIn("https://www.formula1.com/en/results/2026/drivers", sources)
         self.assertIn(
-            content_abu_dhabi.HAMILTON_TEAM_ORDERS,
-            sources,
-        )
-        self.assertIn(
             "https://www.formula1.com/en/latest/article/"
-            "whats-still-at-stake-at-the-2026-season-finale-in-abu-dhabi."
-            "6p0LSVWZQsxryT7XQfiSyP",
+            "formula-1-etihad-airways-abu-dhabi-grand-prix-2026."
+            "5mmDojxBdiltjPgeIxAKOq",
             sources,
         )
 
@@ -423,6 +408,63 @@ class GPParityTests(unittest.TestCase):
             self.assertIn("23-second pre-weekend average estimate", body)
             self.assertIn(content_abu_dhabi.F1_ABU_DHABI_NEED_TO_KNOW, body)
 
+    def test_abu_dhabi_fp1_plans_are_not_presented_as_results(self):
+        ctx = next(
+            gp for gp in build.season_gps()
+            if gp["dir"] == "united-arab-emirates"
+        )
+        ctx.update(
+            status="live",
+            results=[],
+            results_status=[{
+                "label": "Practice 1",
+                "state": "unavailable",
+                "error": "Official classification table is not published",
+            }],
+            results_checked_at="2026-12-04T10:44:52+00:00",
+            extra={},
+            weather={},
+            weather_ok=False,
+        )
+        pages = content_abu_dhabi.build_pages(ctx, self.env)
+        for page in ("rookies", "teams", "upgrades", "notes"):
+            self.assertIn("official classification table was not published", pages[page]["body"])
+            self.assertIn(content_abu_dhabi.FP1_RESULTS, pages[page]["body"])
+        self.assertIn(
+            "pre-session plan was to run",
+            pages["teams"]["body"],
+        )
+        self.assertIn(
+            "The report does not verify the test's outcome",
+            pages["teams"]["body"],
+        )
+        self.assertNotIn("will drive Stroll's car", pages["rookies"]["body"])
+
+        ctx["results_status"] = [{
+            "label": "Practice 1",
+            "state": "available",
+            "source_url": content_abu_dhabi.FP1_RESULTS,
+        }]
+        ctx["results"] = [{
+            "label": "Practice 1",
+            "rows": [
+                ["5", "36", "Ayumu Iwasa IWA"],
+                ["7", "72", "Frederik Vesti VES"],
+                ["20", "34", "Jak Crawford CRA"],
+                ["21", "35", "Stoffel Vandoorne VAN"],
+            ],
+        }]
+        pages = content_abu_dhabi.build_pages(ctx, self.env)
+        self.assertIn("official classification is available", pages["teams"]["body"])
+        self.assertIn(
+            "classification confirms that Iwasa, Vesti, Crawford and Vandoorne took part",
+            pages["teams"]["body"],
+        )
+        self.assertNotIn(
+            "official classification table was not published",
+            pages["teams"]["body"],
+        )
+
     def test_abu_dhabi_fia_documents_are_visually_reviewed_and_summarized(self):
         ctx = next(gp for gp in build.season_gps() if gp["dir"] == "united-arab-emirates")
         ctx.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
@@ -584,27 +626,32 @@ class GPParityTests(unittest.TestCase):
             .read_text()
         )
         self.assertEqual(len(briefing["items"]), 5)
-        stroll = next(
+        self.assertEqual(briefing["through_session"], "Practice 1")
+        fp1 = next(
             item for item in briefing["items"]
-            if item["topic"] == "Aston Martin FP1 line-up"
+            if item["topic"] == "FP1 classification"
         )
+        self.assertIn(content_abu_dhabi.FP1_RESULTS,
+                      {source["url"] for source in fp1["sources"]})
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE,
-                      {source["url"] for source in stroll["sources"]})
-        self.assertIn("Ayumu Iwasa", stroll["summary"])
-        self.assertIn(content_abu_dhabi.RED_BULL_FP1,
-                      {source["url"] for source in stroll["sources"]})
+                      {source["url"] for source in fp1["sources"]})
+        self.assertIn("Ayumu Iwasa", fp1["summary"])
+        self.assertIn(content_abu_dhabi.FIA_ENTRY_LIST + "#page=2",
+                      {source["url"] for source in fp1["sources"]})
         championship = next(
             item for item in briefing["items"] if item["topic"] == "Championships settled"
         )
-        self.assertIn("first-corner pass was normal", championship["summary"])
-        self.assertTrue(any("leclerc-rows-back" in source["url"]
-                            for source in championship["sources"]))
+        self.assertIn("Russell (282), Lewis Hamilton (275) and Lando Norris (274)",
+                      championship["summary"])
+        self.assertIn("https://www.formula1.com/en/results/2026/drivers",
+                      {source["url"] for source in championship["sources"]})
         mercedes = next(
             item for item in briefing["items"]
             if item["topic"] == "Mercedes practice experiment"
         )
         self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT,
                       {source["url"] for source in mercedes["sources"]})
+        self.assertIn("does not identify which wing was fitted", mercedes["summary"])
         pirelli = next(
             item for item in briefing["items"]
             if item["topic"] == "Pirelli technical preview"
@@ -619,8 +666,9 @@ class GPParityTests(unittest.TestCase):
             if item["topic"] == "Constructors' standings"
         )
         self.assertIn(
-            "https://www.the-race.com/formula-1/"
-            "five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/",
+            "https://www.formula1.com/en/latest/article/"
+            "haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi."
+            "4bVAsSTGPW2LwuaxfDZ2M0",
             {source["url"] for source in constructors["sources"]},
         )
 

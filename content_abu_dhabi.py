@@ -23,6 +23,9 @@ STROLL_FP1_ARTICLE = (
     "stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1."
     "3ObsIm2uSrERjAEkdaN0NV"
 )
+FP1_RESULTS = (
+    "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
+)
 MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
@@ -476,6 +479,66 @@ def build_pages(ctx, env):
         + _official_weekend_overtaking_stats()
         + pages["circuit"]["body"]
     )
+    fp1_status = next(
+        (status for status in ctx.get("results_status", [])
+         if status["label"] == "Practice 1"),
+        None,
+    )
+    fp1_checked = ctx.get("results_checked_at")
+    fp1_checked_note = f" (last checked {fp1_checked})" if fp1_checked else ""
+    if fp1_status and fp1_status["state"] != "pending":
+        if fp1_status["state"] == "available":
+            fp1_rows = next(
+                (session["rows"] for session in ctx.get("results", [])
+                 if session["label"] == "Practice 1"),
+                [],
+            )
+            reserve_drivers = (
+                "Ayumu Iwasa", "Frederik Vesti", "Jak Crawford", "Stoffel Vandoorne",
+            )
+            confirmed_reserves = all(
+                any(
+                    row[0].isdigit()
+                    and name.casefold() in " ".join(row).casefold()
+                    for row in fp1_rows
+                )
+                for name in reserve_drivers
+            )
+            participation = (
+                " The classification confirms that Iwasa, Vesti, Crawford and "
+                "Vandoorne took part."
+                if confirmed_reserves else ""
+            )
+            fp1_status_note = (
+                '<p><strong>FP1 status:</strong> The official classification is '
+                f'available.{participation} Use the '
+                '<a href="results.html">Results</a> page for '
+                'confirmed positions and times. '
+                f'<a href="{FP1_RESULTS}">Formula1.com classification</a>.</p>'
+            )
+        elif fp1_status["state"] == "no_times":
+            fp1_status_note = (
+                '<p><strong>FP1 status:</strong> The reviewed official session '
+                'report records no timed laps; see <a href="results.html">Results</a>. '
+                f'<a href="{FP1_RESULTS}">Formula1.com classification</a>.</p>'
+            )
+        elif fp1_status.get("error") == "Official classification table is not published":
+            fp1_status_note = (
+                '<p><strong>FP1 status:</strong> The session is over, but the '
+                f'official classification table was not published{fp1_checked_note}. '
+                'No positions or times are inferred from pre-session plans. '
+                f'<a href="{FP1_RESULTS}">Check Formula1.com</a> or the '
+                '<a href="results.html">Results</a> page.</p>'
+            )
+        else:
+            fp1_status_note = (
+                '<p><strong>FP1 status:</strong> The official classification '
+                'could not be verified; no positions or times are reported. '
+                f'<a href="{FP1_RESULTS}">Check Formula1.com</a> or the '
+                '<a href="results.html">Results</a> page for source status.</p>'
+            )
+    else:
+        fp1_status_note = ""
     rookie_pending = content_generic.pending(
         "Rookie FP1 line-ups for this round", "in the week before the event"
     )
@@ -483,17 +546,18 @@ def build_pages(ctx, env):
         raise ValueError("Could not locate Abu Dhabi's rookie FP1 placeholder")
     pages["rookies"]["body"] = f"""
 <h2 class="sec">Friday FP1 substitutions</h2>
-<p>Lance Stroll says his back issue from Qatar has improved and he expects to be
-fit for Abu Dhabi, but will sit out FP1 to reduce strain. Formula1.com reports
-that reserve Stoffel Vandoorne is scheduled to drive Stroll's car while Jak
-Crawford runs Fernando Alonso's. These are FP1 substitutions, not changes to
-the planned race line-up.
+<p>Before FP1, Lance Stroll said his Qatar back issue had improved and he
+expected to be fit for Abu Dhabi, but would sit out practice to reduce strain.
+Formula1.com reported that reserve Stoffel Vandoorne was scheduled to drive
+Stroll's car while Jak Crawford was due to run Fernando Alonso's. These were
+announced practice plans, not changes to the planned race line-up.
 <a href="{STROLL_FP1_ARTICLE}">Formula1.com report, 3 December</a>.</p>
-<p>Red Bull confirms Ayumu Iwasa will drive Isack Hadjar's car in FP1.
-The Race reports Fred Vesti will drive George Russell's Mercedes in the
-same session. These are practice outings, not changes to their teams' race entries.
+<p>Red Bull announced that Ayumu Iwasa would drive Isack Hadjar's car in FP1.
+The Race reported Fred Vesti was due to drive George Russell's Mercedes in the
+same session. These announcements describe practice plans, not race entries.
 <a href="{RED_BULL_FP1}">Red Bull announcement</a> ·
 <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
+{fp1_status_note}
 """ + pages["rookies"]["body"].replace(
         rookie_pending,
         f"""<p>FIA Document 13 lists all 22 event entries and separately names four
@@ -534,14 +598,16 @@ Original FIA Document 6, page 2</a> ·
     )
     pages["upgrades"]["body"] += f"""
 <h2 class="sec">Mercedes practice-only development test</h2>
-<p>The Race reports Mercedes will test an experimental 2027-style rear wing on
-George Russell's car during practice, with Fred Vesti scheduled to drive it in
-FP1; the wing is not intended for qualifying or the race. The report also says
-Kimi Antonelli will run a hybrid aero specification. The FIA separately lists
-one Mercedes rear-wing submission for Abu Dhabi; the available sources do not
-establish whether it is the same part or test programme.
+<p>The Race's pre-session report said Mercedes planned to test an experimental
+2027-style rear wing on George Russell's car during practice, with Fred Vesti
+scheduled to drive it in FP1; the wing was not intended for qualifying or the
+race. The report also said Kimi Antonelli would run a hybrid aero specification.
+The FIA separately lists one Mercedes rear-wing submission for Abu Dhabi; the
+available sources do not establish whether it is the same part or test programme.
+The pre-session report does not verify what was run in practice.
 <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a> ·
 <a href="{FIA_CAR_PRESENTATION_SUBMISSIONS}#page=3">FIA Document 14, page 3</a>.</p>
+{fp1_status_note}
 """
     pages["notes"]["body"] = (
         f'<div class="callout accent"><strong>FIA power-unit map, Document 9 V2:</strong> '
@@ -662,27 +728,29 @@ third in the Drivers' Championship.
         "accent",
     ) + pages["teams"]["body"]
     pages["teams"]["body"] = card(
-        "Friday FP1 line-up and Mercedes test",
-        f"""<p>Aston Martin plans to run Stoffel Vandoorne in Lance Stroll's car and
-Jak Crawford in Fernando Alonso's car for FP1. Stroll says his Qatar back issue
-has improved and expects to be fit; this is a practice substitution, not a
-change to the planned race line-up.
+        "Pre-session FP1 line-up and Mercedes test",
+        f"""<p>Aston Martin's pre-session plan was to run Stoffel Vandoorne in
+Lance Stroll's car and Jak Crawford in Fernando Alonso's car. Stroll said his
+Qatar back issue had improved and he expected to be fit; this was a practice
+substitution, not a change to the planned race line-up.
 <a href="{STROLL_FP1_ARTICLE}">Formula1.com report, 3 December</a>.</p>
-<p>The Race reports that Mercedes will use Fred Vesti in George Russell's car
-for an experimental rear-wing test in FP1; the part is intended for practice
-only. Kimi Antonelli is reported to run a hybrid aero package.
+<p>The Race's pre-session report said Mercedes planned to use Fred Vesti in
+George Russell's car for an experimental rear-wing test in FP1; the part was
+intended for practice only. Kimi Antonelli was reported to run a hybrid aero
+package. The report does not verify the test's outcome.
 <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
-<p>Red Bull confirms Ayumu Iwasa will take Isack Hadjar's car for FP1;
-Hadjar remains a race driver. <a href="{RED_BULL_FP1}">Red Bull announcement</a>.</p>""",
+<p>Red Bull announced before FP1 that Ayumu Iwasa would take Isack Hadjar's car;
+Hadjar remained the race driver. <a href="{RED_BULL_FP1}">Red Bull announcement</a>.</p>
+{fp1_status_note}""",
         "bi-wrench",
         "accent",
     ) + pages["teams"]["body"]
     pages["notes"]["body"] = (
-        f'<div class="callout accent"><strong>Friday FP1:</strong> Aston Martin '
-        f'plans Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll says '
-        f'he expects to be fit after his Qatar back issue. The Race reports Fred '
+        f'<div class="callout accent"><strong>Pre-session FP1 plans:</strong> Aston Martin '
+        f'announced Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll said '
+        f'he expected to be fit after his Qatar back issue. The Race reported Fred '
         f'Vesti in Russell\'s Mercedes with an experimental wing for practice only. '
-        f'Red Bull confirms Iwasa in Hadjar\'s car for FP1. '
+        f'Red Bull announced Iwasa in Hadjar\'s car. '
         f'<a href="{STROLL_FP1_ARTICLE}">Formula1.com</a> · '
         f'<a href="{MERCEDES_TEST_REPORT}">The Race</a> · '
         f'<a href="{RED_BULL_FP1}">Red Bull</a>. '
@@ -690,6 +758,7 @@ Hadjar remains a race driver. <a href="{RED_BULL_FP1}">Red Bull announcement</a>
         f'Vesti, Crawford and Vandoorne as FP1-eligible; see the '
         f'<a href="{FIA_ENTRY_LIST}#page=2">official entry list</a>. '
         f'Eligibility is not evidence of actual participation.</div>'
+        f'{fp1_status_note}'
         f'<div class="callout accent"><strong>FIA car presentation, Document 14:</strong> '
         f'Mercedes, Red Bull and Audi each filed one item; the other eight teams '
         f'filed nil returns. <a href="upgrades.html">See the complete team-by-team '
