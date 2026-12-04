@@ -230,6 +230,32 @@ class GPParityTests(unittest.TestCase):
             pages["powerunit"]["body"],
         )
 
+    def test_abu_dhabi_published_friday_tyre_assessment_replaces_pending_copy(self):
+        uae = next(
+            ctx for ctx in build.season_gps()
+            if ctx["dir"] == "united-arab-emirates"
+        )
+        uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
+        tyres = " ".join(
+            content_abu_dhabi.build_pages(uae, self.env)["tyres"]["body"].split()
+        )
+        self.assertIn("Pirelli's Friday tyre assessment", tyres)
+        self.assertIn("Simone Berra", tyres)
+        self.assertIn("low, consistent degradation", tyres)
+        self.assertIn("C4/C5", tyres)
+        self.assertIn("not a per-driver stint table", tyres)
+        self.assertIn(content_abu_dhabi.FRIDAY_TEAMS_ROUNDUP, tyres)
+        self.assertNotIn("Long-run degradation data: awaiting a verified update", tyres)
+
+        uae["status"] = "future"
+        future_tyres = " ".join(
+            content_abu_dhabi.build_pages(uae, self.env)["tyres"]["body"].split()
+        )
+        self.assertIn(
+            "Long-run degradation data: awaiting a verified update", future_tyres
+        )
+        self.assertNotIn(content_abu_dhabi.FRIDAY_TEAMS_ROUNDUP, future_tyres)
+
     def test_abu_dhabi_driver_p3_briefing_does_not_overattribute_threshold(self):
         briefing = json.loads(
             (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json").read_text()

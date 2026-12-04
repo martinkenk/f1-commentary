@@ -40,6 +40,11 @@ RACING_BULLS_FRIDAY_REPORT = (
     "permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-"
     "in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd"
 )
+FRIDAY_TEAMS_ROUNDUP = (
+    "https://www.formula1.com/en/latest/article/"
+    "what-the-teams-said-friday-in-abu-dhabi-2026."
+    "3EdrjRE3VUBzfMz7XoLzsR"
+)
 FIA_FP2_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf"
@@ -337,6 +342,24 @@ Grand Prix?”, 2 December 2026</a>.</p>
 """
 
 
+def _friday_tyre_wear_review():
+    return f"""
+<h2 class="sec">Pirelli's Friday tyre assessment</h2>
+<p>Pirelli Chief Engineer Simone Berra reported that representative stints on all
+three compounds showed low, consistent degradation. Front-tyre graining varied
+by team and driver; cooler FP2 conditions eased rear-tyre thermal management,
+and track evolution was expected to reduce graining. The Soft offered the most
+grip, with degradation broadly in line with Medium and Hard. Pirelli considered
+the Medium viable, saw no clear advantage for the Hard, and said C4/C5
+combinations currently looked most attractive for either a one- or two-stop
+approach. This is a qualitative Friday assessment, not a per-driver stint
+table, numerical degradation rate or fixed race window.</p>
+<p class="src">Source: <a href="{FRIDAY_TEAMS_ROUNDUP}" target="_blank"
+rel="noopener">Formula1.com Friday team report, 4 December 2026</a>
+(Pirelli's Simone Berra).</p>
+"""
+
+
 def _fia_visa_summary():
     return f"""
 <div class="callout accent">
@@ -547,6 +570,15 @@ later FIA parts-use or decision documents before drawing those conclusions.
 <a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a> ·
 <a href="{FIA_PU_ELEMENTS_USED}#page=2">FIA Document 10, page 2</a>.</p>
 """
+    if ctx.get("status") == "live":
+        tyre_pending = content_generic.pending(
+            "Long-run degradation data", "after Friday practice", "bi-graph-down"
+        )
+        if tyre_pending not in pages["tyres"]["body"]:
+            raise ValueError("Could not locate Abu Dhabi's Friday tyre placeholder")
+        pages["tyres"]["body"] = pages["tyres"]["body"].replace(
+            tyre_pending, _friday_tyre_wear_review(), 1
+        )
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
