@@ -137,6 +137,15 @@ def fia_manifest_documents(manifest):
     return documents
 
 
+def _fia_supplemental_source_notes(manifest):
+    return {
+        document["url"]: str(document["source_note"]).strip()
+        for document in manifest.get("supplemental_documents", [])
+        if (isinstance(document, dict) and document.get("url")
+            and document.get("source_note"))
+    }
+
+
 def render_fia_documents(ctx, category):
     """Add source documents without replacing reviewed tables or circuit maps."""
     labels = {"powerunit": "power-unit documents", "circuit": "maps & race-director notes",
@@ -171,8 +180,7 @@ def render_fia_documents(ctx, category):
                    'This does not mean the FIA has not published documents.</p>')
     matching_categories = ({"penalties", "stewards"} if category == "penalties"
                            else {category})
-    supplemental_urls = {d.get("url") for d in manifest.get("supplemental_documents", [])
-                         if isinstance(d, dict)}
+    supplemental_notes = _fia_supplemental_source_notes(manifest)
     documents = [d for d in fia_manifest_documents(manifest)
                  if isinstance(d, dict) and _official_fia_url(d.get("url"))
                  and matching_categories.intersection(
@@ -180,11 +188,14 @@ def render_fia_documents(ctx, category):
     if documents:
         out.append('<ul class="fia-documents">')
         for doc in documents:
+            supplemental_note = supplemental_notes.get(doc["url"], "")
+            note_html = (f' <span class="src">{html.escape(supplemental_note)}</span>'
+                         if supplemental_note else "")
             out.append(f'<li><a href="{html.escape(doc["url"], quote=True)}" '
                        f'target="_blank" rel="noopener">'
                        f'{html.escape(doc["filename"])}</a> (official PDF'
-                       f'{"; supplemental to the saved event listing" if doc["url"] in supplemental_urls else ""})'
-                       f'</li>')
+                       f'{"; supplemental to the saved event listing" if doc["url"] in supplemental_notes else ""})'
+                       f'{note_html}</li>')
         out.append("</ul>")
         if category == "penalties":
             out.append("<p>Summons request a hearing; they are not findings or penalties.</p>")
@@ -205,6 +216,8 @@ def render_fia_media(ctx, category, curated_html=""):
     media_categories = ({"penalties", "stewards"} if category == "penalties"
                         else {category})
     record = _load_fia_record(ctx, "fia_media")
+    source_notes = _fia_supplemental_source_notes(
+        _load_fia_record(ctx, "fia_documents"))
     figures = re.findall(r"<figure\b.*?</figure>", curated_html, re.S | re.I)
     sections = []
     for document in record.get("documents", []):
@@ -251,9 +264,14 @@ def render_fia_media(ctx, category, curated_html=""):
         if images:
             title = html.escape(document["filename"])
             fetched = html.escape(document.get("fetched_at", ""))
+            source_note = source_notes.get(url, "")
+            note_html = (f'<p class="src">{html.escape(source_note)}</p>'
+                         if source_note else "")
             sections.append(
-                f'<details{" open" if not sections else ""}><summary>{title}</summary>'
-                f'<p class="src">PDF retrieved {fetched}; this is not its issue date.'
+                f'<details{" open" if not sections else ""}><summary>{title}'
+                f'{" (supplemental)" if source_note else ""}</summary>'
+                + note_html
+                + f'<p class="src">PDF retrieved {fetched}; this is not its issue date.'
                 + (' Revised at the same source URL; older curated figures may be superseded.'
                    if document.get("revision", 0) else '') + '</p>'
                 + "".join(images) + "</details>")

@@ -102,19 +102,27 @@ class FiaMediaTests(unittest.TestCase):
             "https://www.fia.com/system/files/decision-document/"
             "2026_lusail_event_-_circuit_map_-_lusail_2026.pdf"
         )
+        source_note = (
+            "Official FIA Formula 2 map; its DRS markers do not apply to Formula 1."
+        )
         self.manifest.write_text(json.dumps({
             "documents": [],
             "supplemental_documents": [{
                 "url": map_url,
                 "filename": "2026_lusail_event_-_circuit_map_-_lusail_2026.pdf",
                 "categories": ["circuit"],
+                "source_note": source_note,
             }],
         }), encoding="utf-8")
         with patch.object(fia_media, "_download", return_value=b"%PDF-map"), \
                 patch.object(fia_media, "_render", side_effect=self.render):
             self.assertTrue(fia_media.refresh_gp(CTX))
-        self.assertIn(map_url + "#page=2", f1lib.render_fia_media(CTX, "circuit"))
-        self.assertIn(map_url, f1lib.render_fia_documents(CTX, "circuit"))
+        media = f1lib.render_fia_media(CTX, "circuit")
+        documents = f1lib.render_fia_documents(CTX, "circuit")
+        self.assertIn(map_url + "#page=2", media)
+        self.assertIn(source_note, media)
+        self.assertIn(map_url, documents)
+        self.assertIn(source_note, documents)
 
     def test_summons_and_classifications_have_distinct_page_destinations(self):
         summons_url = "https://www.fia.com/system/files/decision-document/summons_car_51.pdf"
