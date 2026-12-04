@@ -740,6 +740,13 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("third of six permitted individual exceptions", penalties)
         self.assertIn("no action should be taken", penalties)
         self.assertIn(content_abu_dhabi.FIA_CURFEW + "#page=1", penalties)
+        self.assertIn("85.9 km/h against the event's 80 km/h limit", penalties)
+        self.assertIn("fined competitor Audi Revolut F1 Team €600", penalties)
+        self.assertIn("team fine, not a driver penalty", penalties)
+        self.assertIn(content_abu_dhabi.FIA_PIT_LANE_SPEEDING + "#page=1", penalties)
+        self.assertIn("5.9 km/h, at 85.9 km/h", pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.FIA_PIT_LANE_SPEEDING + "#page=1",
+                      pages["notes"]["body"])
         self.assertIn(
             "all 11 teams submitted their self-scrutineering declarations",
             schedule,

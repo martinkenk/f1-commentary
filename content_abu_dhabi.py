@@ -26,6 +26,10 @@ STROLL_FP1_ARTICLE = (
 FP1_RESULTS = (
     "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
 )
+FIA_PIT_LANE_SPEEDING = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_car_27_-_pit_lane_speeding.pdf"
+)
 MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
@@ -632,6 +636,11 @@ The pre-session report does not verify what was run in practice.
         f'Vandoorne. <a href="{FIA_PU_ELEMENTS_USED}#page=2">Doc 10</a> · '
         f'<a href="{FIA_CURFEW}#page=1">Doc 11</a> · '
         f'<a href="{FIA_SELF_SCRUTINEERING}#page=1">Doc 12</a>.</div>'
+        f'<div class="callout accent"><strong>FP1 pit-lane fine — FIA Document 15:</strong> '
+        f'Nico Hulkenberg’s car exceeded the event’s 80 km/h pit-lane limit by '
+        f'5.9 km/h, at 85.9 km/h. The stewards fined competitor Audi Revolut F1 '
+        f'Team €600; this is a team fine, not a driver penalty. '
+        f'<a href="{FIA_PIT_LANE_SPEEDING}#page=1">Original FIA Document 15, page 1</a>.</div>'
         f'<div class="callout accent"><strong>Race Director’s notes, 3 December:</strong> '
         f'T16 entry/exit track-limit breaches invalidate the current and next lap; '
         f'the Safety Car resumption point is before T9. The T9 kerb is extended, '
@@ -676,7 +685,7 @@ source-specific explanation.
 <a href="{FIA_SELF_SCRUTINEERING}#page=1">FIA Document 12</a> ·
 <a href="{FIA_CURFEW}#page=1">FIA Document 11</a>.</p>
 """
-    curfew_report = f"""
+    penalty_intro = f"""
 <div class="callout accent"><strong>Curfew report — FIA Document 11, 4 December:</strong>
 the FIA Technical Delegate reports that Mercedes night personnel were within
 the circuit confines during a 13-hour period from 19:30 on 2 December, between
@@ -685,13 +694,20 @@ of six permitted individual exceptions for the season; the report says no
 action should be taken. It is a curfew report, not a driver penalty.
 <a href="{FIA_CURFEW}#page=1" target="_blank" rel="noopener">
 Original FIA Document 11, page 1</a>.</div>
+<div class="callout accent"><strong>FP1 pit-lane speeding — FIA Document 15:</strong>
+car 27 (Nico Hulkenberg) was recorded at 85.9 km/h against the event's 80 km/h
+limit, 5.9 km/h over. The stewards fined competitor Audi Revolut F1 Team €600;
+the decision is a team fine, not a driver penalty. The sortable row below keeps
+the source reader and original PDF together.
+<a href="{FIA_PIT_LANE_SPEEDING}#page=1" target="_blank" rel="noopener">
+Original FIA Document 15, page 1</a>.</div>
 """
     pages["penalties"] = {
         "kicker": "Stewards",
         "title": "Penalties & Stewards",
         "sub": "FIA decisions, infringement reports, fines and penalties for this event.",
         "body": render_penalties(
-            ctx, intro_html=curfew_report, fia_url=ctx.get("fia_url", "")
+            ctx, intro_html=penalty_intro, fia_url=ctx.get("fia_url", "")
         ),
     }
     pages["facts"]["body"] += (
