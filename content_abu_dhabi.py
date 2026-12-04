@@ -1058,4 +1058,13 @@ conclusions.
         "sub": "Friday practice issues are separated from official race retirements and confirmed failures.",
         "body": render_reliability(ctx, intro_html=practice_reliability),
     }
+    if ctx.get("status") == "live":
+        session_notes_pending = content_generic.pending(
+            "Session-by-session commentary notes", "as the weekend runs", "bi-mic"
+        )
+        if session_notes_pending not in pages["notes"]["body"]:
+            raise ValueError("Could not locate Abu Dhabi's session-notes placeholder")
+        pages["notes"]["body"] = pages["notes"]["body"].replace(
+            session_notes_pending, ""
+        )
     return pages

@@ -230,6 +230,20 @@ class GPParityTests(unittest.TestCase):
             pages["powerunit"]["body"],
         )
 
+    def test_abu_dhabi_live_notes_replace_generic_pending_placeholder(self):
+        uae = next(
+            ctx for ctx in build.season_gps()
+            if ctx["dir"] == "united-arab-emirates"
+        )
+        uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
+        live_notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
+        self.assertIn("Latest completed session — FP2", live_notes)
+        self.assertNotIn("Session-by-session commentary notes: awaiting", live_notes)
+
+        uae["status"] = "future"
+        future_notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
+        self.assertIn("Session-by-session commentary notes: awaiting", future_notes)
+
     def test_abu_dhabi_published_friday_tyre_assessment_replaces_pending_copy(self):
         uae = next(
             ctx for ctx in build.season_gps()
