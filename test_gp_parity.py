@@ -193,9 +193,28 @@ class GPParityTests(unittest.TestCase):
         self.assertTrue(any("it-was-far-worse-than-we-thought" in url for url in sources))
         self.assertIn("Haas on 31 and Audi on 29", item["summary"])
         self.assertIn("after Bortoleto’s Qatar point", item["summary"])
+        self.assertIn(
+            "Haas hold the tie-break through Bearman’s China P5", item["summary"]
+        )
+        self.assertIn(
+            "Audi need at least P8 with Haas outside the top ten", item["summary"]
+        )
         self.assertIn("Verstappen hopes Red Bull can be more in the fight", item["summary"])
         self.assertTrue(any("bortoleto-hopeful-for-audi" in url for url in sources))
         self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI, sources)
+        self.assertIn(content_abu_dhabi.HAAS_AUDI_P7_REPORT, sources)
+        uae = next(
+            ctx for ctx in build.season_gps()
+            if ctx["dir"] == "united-arab-emirates"
+        )
+        uae.update(status="future", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(uae, self.env)
+        for surface in ("teams", "notes"):
+            self.assertIn("Bearman", pages[surface]["body"])
+            self.assertIn("at least P8", pages[surface]["body"])
+            self.assertIn(
+                content_abu_dhabi.HAAS_AUDI_P7_REPORT, pages[surface]["body"]
+            )
 
     def test_abu_dhabi_driver_p3_briefing_does_not_overattribute_threshold(self):
         briefing = json.loads(

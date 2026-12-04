@@ -58,6 +58,11 @@ HAAS_REPORT = (
     "why-bearman-believes-haas-threw-away-crucial-opportunity-for-points-in-qatar."
     "4z71PZoWFlMnLYn1z7yFJW"
 )
+HAAS_AUDI_P7_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi."
+    "4bVAsSTGPW2LwuaxfDZ2M0"
+)
 FIA_PIRELLI_PREVIEW = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_competition_notes_-_pirelli_preview.pdf"
@@ -573,9 +578,12 @@ establish whether it is the same part or test programme.
         f'settled, but Driver P3 and several Constructors’ positions remain open. '
         f'Verstappen hopes Red Bull can be more in the fight after Qatar; this is '
         f'his final race with engineer Gianpiero Lambiase. Hamilton called Ferrari’s '
-        f'Qatar hold-station order a good decision, not a regular plan. '
+        f'Qatar hold-station order a good decision, not a regular plan. Haas hold '
+        f'the P7 tie-break over Audi via Bearman’s China P5; Audi need at least P8 '
+        f'with Haas outside the top ten to take the place. '
         f'<a href="{VERSTAPPEN_ABU_DHABI}">Formula1.com on Verstappen</a> · '
         f'<a href="{HAMILTON_TEAM_ORDERS}">Formula1.com on Hamilton</a> · '
+        f'<a href="{HAAS_AUDI_P7_REPORT}">Formula1.com on the Haas–Audi P7 tie-break</a> · '
         f'<a href="{TEAM_STANDINGS}">official team standings</a> · '
         f'<a href="{DRIVER_STANDINGS}">official driver standings</a>.</div>'
         '<div class="callout accent"><strong>FIA tyre check:</strong> '
@@ -635,10 +643,12 @@ Oscar Piastri finished third and Norris fifth.
 seventh. One non-Sprint Grand Prix remains, with up to 43 points available to
 a team; Alpine can still catch Racing Bulls. Audi's Gabriel Bortoleto scored
 the final point in Qatar; Haas's Oliver Bearman finished 11th and attributed
-the lost chance to strategy.
+the lost chance to strategy. Haas hold the P7 tie-break through Bearman's China
+P5, so Audi need at least P8 with Haas outside the top ten to take seventh.
 <a href="{TEAM_STANDINGS}">Official Teams' standings</a> ·
 <a href="{AUDI_REPORT}">Formula1.com on Bortoleto</a> ·
 <a href="{HAAS_REPORT}">Formula1.com on Bearman</a> ·
+<a href="{HAAS_AUDI_P7_REPORT}">Formula1.com on the P7 tie-break, 4 December</a> ·
 <a href="{ABU_DHABI_SCHEDULE}">official Abu Dhabi timetable</a> ·
 <a href="{CONSTRUCTORS_GUIDE}">Constructors' scoring guide</a>.</p>
 <p>Haas (31), Audi (29), Williams (16), Aston Martin (7) and Cadillac (0)

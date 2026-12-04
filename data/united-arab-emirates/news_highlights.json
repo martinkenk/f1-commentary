@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-04T08:44:00Z",
+  "reviewed_at": "2026-12-04T09:05:57Z",
   "expires_at": "2026-12-04T09:25:00Z",
   "through_session": null,
   "feed_fingerprint": "d67c50100513c2f43ac9bc13514e2a0a57e0869cd347005df292919764eee544",
@@ -36,9 +36,9 @@
     {
       "topic": "Constructors' standings",
       "title": "Three Constructors’ positions remain open after Qatar",
-      "date": "2026-12-03",
-      "summary": "The official Teams’ table has Red Bull and McLaren tied on 456 for third, with Red Bull ahead on race wins. Racing Bulls on 116 points and Alpine on 87 are fighting for fifth; Alpine needs a 30-point swing to take fifth. Abu Dhabi has no Sprint, and up to 43 team points are available. Haas on 31 and Audi on 29 after Bortoleto’s Qatar point reduced the gap to two. Verstappen hopes Red Bull can be more in the fight after its Qatar balance problems; that is his expectation, not evidence of Abu Dhabi pace.",
-      "why_it_matters": "Third, fifth and seventh in the Teams’ Championship remain undecided; 43 points is the maximum available to one team.",
+      "date": "2026-12-04",
+      "summary": "The official Teams’ table has Red Bull and McLaren tied on 456 for third, with Red Bull ahead on race wins. Racing Bulls on 116 points and Alpine on 87 are fighting for fifth; Alpine needs a 30-point swing to take fifth. Abu Dhabi has no Sprint, and up to 43 team points are available. Haas on 31 and Audi on 29 after Bortoleto’s Qatar point reduced the gap to two. Formula1.com reports Haas hold the tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten to take P7. Verstappen hopes Red Bull can be more in the fight after its Qatar balance problems; that is his expectation, not evidence of Abu Dhabi pace.",
+      "why_it_matters": "Third, fifth and seventh in the Teams’ Championship remain undecided; Audi need at least P8 and Haas outside the top ten to take P7, while 43 points is the maximum available to one team.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams’ standings",
@@ -71,6 +71,10 @@
         {
           "label": "The Race: five battles at the Abu Dhabi finale",
           "url": "https://www.the-race.com/formula-1/five-things-at-stake-at-f1s-season-ending-abu-dhabi-gp/"
+        },
+        {
+          "label": "Formula1.com: Haas and Audi's P7 tie-break scenarios, 4 December",
+          "url": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0"
         }
       ]
     },
