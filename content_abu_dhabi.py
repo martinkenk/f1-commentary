@@ -30,6 +30,10 @@ FIA_PIT_LANE_SPEEDING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_car_27_-_pit_lane_speeding.pdf"
 )
+FIA_FP1_DELETED_LAPS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
+)
 MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
@@ -641,6 +645,11 @@ The pre-session report does not verify what was run in practice.
         f'5.9 km/h, at 85.9 km/h. The stewards fined competitor Audi Revolut F1 '
         f'Team €600; this is a team fine, not a driver penalty. '
         f'<a href="{FIA_PIT_LANE_SPEEDING}#page=1">Original FIA Document 15, page 1</a>.</div>'
+        f'<div class="callout accent"><strong>FP1 track-limit ruling — FIA Document 17:</strong> '
+        f'the stewards list 44 entries covering 14 drivers at Turns 1, 4, 7, 11 '
+        f'and 16, and delete the lap times shown. The full source reader stays '
+        f'with its single sortable ruling row on <a href="penalties.html">Penalties</a>. '
+        f'<a href="{FIA_FP1_DELETED_LAPS}#page=2">Original FIA Document 17, pages 2–3</a>.</div>'
         f'<div class="callout accent"><strong>Race Director’s notes, 3 December:</strong> '
         f'T16 entry/exit track-limit breaches invalidate the current and next lap; '
         f'the Safety Car resumption point is before T9. The T9 kerb is extended, '
@@ -701,6 +710,12 @@ the decision is a team fine, not a driver penalty. The sortable row below keeps
 the source reader and original PDF together.
 <a href="{FIA_PIT_LANE_SPEEDING}#page=1" target="_blank" rel="noopener">
 Original FIA Document 15, page 1</a>.</div>
+<div class="callout accent"><strong>FP1 track-limit ruling — FIA Document 17:</strong>
+the stewards list 44 entries covering 14 drivers at Turns 1, 4, 7, 11 and 16,
+and delete the lap times shown. The page-specific source images remain in the
+reader attached to the single sortable ruling row below.
+<a href="{FIA_FP1_DELETED_LAPS}#page=2" target="_blank" rel="noopener">
+Original FIA Document 17, pages 2–3</a>.</div>
 """
     pages["penalties"] = {
         "kicker": "Stewards",

@@ -1,18 +1,18 @@
 {
-  "reviewed_at": "2026-12-04T10:57:30Z",
-  "expires_at": "2026-12-04T12:45:00Z",
+  "reviewed_at": "2026-12-04T13:30:27Z",
+  "expires_at": "2026-12-04T13:59:00Z",
   "through_session": "Practice 1",
   "feed_fingerprint": "d67c50100513c2f43ac9bc13514e2a0a57e0869cd347005df292919764eee544",
   "items": [
     {
       "topic": "Championships settled",
-      "title": "The titles are settled; Russell, Hamilton and Norris contest drivers’ P3",
-      "date": "2026-12-03",
-      "summary": "With one Grand Prix remaining, Kimi Antonelli leads the official Drivers’ table on 427 points, ahead of Max Verstappen on 316. George Russell (282), Lewis Hamilton (275) and Lando Norris (274) are separated by eight points in the fight for third.",
-      "why_it_matters": "The title is settled; the Abu Dhabi finale decides the remaining Drivers’ Championship podium places.",
+      "title": "Russell, Hamilton and Norris contest Drivers' P3 in the finale",
+      "date": "2026-12-04",
+      "summary": "With one Grand Prix remaining, Kimi Antonelli leads the official Drivers' table on 427 points, ahead of Max Verstappen on 316. George Russell (282), Lewis Hamilton (275) and Lando Norris (274) are separated by eight points in the fight for third.",
+      "why_it_matters": "The titles are settled; the Abu Dhabi finale decides the remaining Drivers' Championship podium places.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Drivers’ standings",
+          "label": "Formula1.com official 2026 Drivers' standings",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
@@ -23,13 +23,13 @@
     },
     {
       "topic": "Constructors' standings",
-      "title": "Three Constructors’ positions remain open after Qatar",
+      "title": "Three Constructors' positions remain open after Qatar",
       "date": "2026-12-04",
-      "summary": "The official Teams’ table has Red Bull and McLaren tied on 456 for third, with Red Bull ahead on race wins. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; Formula1.com says Haas hold the tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten. Abu Dhabi has no Sprint and up to 43 team points are available.",
-      "why_it_matters": "Third, fifth and seventh in the Teams’ Championship remain undecided; Audi need at least P8 and Haas outside the top ten to take P7, while 43 points is the maximum available to one team.",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 for third, with Red Bull ahead on race wins. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; Formula1.com says Haas hold the tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten. Abu Dhabi has no Sprint and up to 43 team points are available.",
+      "why_it_matters": "Third, fifth and seventh in the Teams' Championship remain undecided; Audi need at least P8 and Haas outside the top ten to take P7, while 43 points is the maximum available to one team.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Teams’ standings",
+          "label": "Formula1.com official 2026 Teams' standings",
           "url": "https://www.formula1.com/en/results/2026/team"
         },
         {
@@ -40,13 +40,17 @@
     },
     {
       "topic": "FP1 classification",
-      "title": "FP1 classification confirms four additional-driver outings",
+      "title": "Verstappen leads Abu Dhabi FP1 as Ferrari take second and third",
       "date": "2026-12-04",
-      "summary": "Formula1.com’s 22-row FP1 classification is now published. It records Verstappen, Leclerc and Hamilton first through third and lists Ayumu Iwasa, Frederik Vesti, Jak Crawford and Stoffel Vandoorne among the classified participants. FIA Document 13 names those four as additional drivers eligible for FP1; the classification, not eligibility, confirms their actual participation.",
-      "why_it_matters": "The official table confirms the four additional drivers took part. FP1 positions are not a prediction of the Grand Prix order.",
+      "summary": "Max Verstappen topped the opening session in 1:26.381, 0.254s ahead of Charles Leclerc, with Lewis Hamilton third. Formula1.com's 22-row classification confirms FP1 outings for Ayumu Iwasa, Frederik Vesti, Jak Crawford and Stoffel Vandoorne; FIA Document 13 lists the four additional drivers eligible for the session. FIA Document 17 lists 44 entries for 14 drivers after track-limit breaches at Turns 1, 4, 7, 11 and 16, and orders deletion of the lap times shown.",
+      "why_it_matters": "The official table confirms the four additional drivers took part, while Document 17 records lap-time deletions rather than grid or points sanctions. FP1 positions are not a prediction of the Grand Prix order.",
       "sources": [
         {
-          "label": "Formula1.com official Abu Dhabi FP1 classification",
+          "label": "Formula1.com FP1 report",
+          "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl"
+        },
+        {
+          "label": "Official Abu Dhabi FP1 classification",
           "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
         },
         {
@@ -60,6 +64,10 @@
         {
           "label": "The Race: Mercedes' pre-session FP1 plan",
           "url": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
+        },
+        {
+          "label": "FIA Abu Dhabi Document 17, pages 2–3",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
         }
       ]
     },
