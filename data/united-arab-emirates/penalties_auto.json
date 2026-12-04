@@ -26,5 +26,61 @@
     "identity_status": "named",
     "identity_version": 1,
     "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
+  },
+  {
+    "doc": "Doc 24",
+    "no": "",
+    "driver": "Valtteri Bottas; Rafael Camara; Kimi Antonelli; Oliver Bearman",
+    "team": "",
+    "session": "Free Practice 2",
+    "fact": "The F1 Cars passed through a double waved yellow flag marshalling sector .",
+    "outcome": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "kind": "note",
+    "source_pdf": "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times_-_double_yellow_flags.pdf",
+    "identity_status": "named",
+    "identity_version": 1,
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times_-_double_yellow_flags.pdf"
+  },
+  {
+    "doc": "Doc 26",
+    "no": "10",
+    "driver": "Pierre Gasly",
+    "team": "BWT Alpine F1 Team",
+    "session": "Free Practice 2",
+    "fact": "Car 10 unnecessarily impeded Car 27 in turn 4.",
+    "outcome": "Driver: Reprimand (Driving). This is the driver’s first reprimand of the season.",
+    "kind": "reprimand",
+    "source_pdf": "2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf",
+    "identity_status": "named",
+    "identity_version": 1,
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf"
+  },
+  {
+    "doc": "Doc 27",
+    "no": "18",
+    "driver": "Lance Stroll",
+    "team": "Aston Martin Aramco F1 Team",
+    "session": "Free Practice 2",
+    "fact": "Car 18 unnecessarily impeded Car 81 after turn 2.",
+    "outcome": "Driver: Reprimand (Driving). This is the driver’s second reprimand of the season.",
+    "kind": "reprimand",
+    "source_pdf": "2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf",
+    "identity_status": "named",
+    "identity_version": 1,
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf"
+  },
+  {
+    "doc": "Doc 28",
+    "no": "",
+    "driver": "Sergio Perez; Lewis Hamilton; Lando Norris; Nico Hulkenberg; Pierre Gasly; Alexander Albon; Lance Stroll; Valtteri Bottas; Oliver Bearman; Oscar Piastri; Gabriel Bortoleto; Fernando Alonso; George Russell; Carlos Sainz; Liam Lawson; Franco Colapinto; Kimi Antonelli; Max Verstappen; Charles Leclerc",
+    "team": "",
+    "session": "Free Practice 2",
+    "fact": "The F1 Cars below did not use the track at turns 1, 2, 4, 5, 7, 10, 11 and 16.",
+    "outcome": "Deletion of the lap times shown in accordance with Article 12.4.1.e of the FIA International Sporting Code.",
+    "kind": "note",
+    "source_pdf": "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf",
+    "identity_status": "named",
+    "identity_version": 1,
+    "source_url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf"
   }
 ]
