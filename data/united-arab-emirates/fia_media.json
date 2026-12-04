@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T07:21:35+00:00",
-  "discovery_retrieved_at": "2026-12-04T07:21:33.338026+00:00",
+  "checked_at": "2026-12-04T08:00:49+00:00",
+  "discovery_retrieved_at": "2026-12-04T08:00:48.206293+00:00",
   "documents": [
     {
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf",
@@ -9,7 +9,7 @@
         "upgrades"
       ],
       "sha256": "032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
-      "fetched_at": "2026-12-04T07:21:35+00:00",
+      "fetched_at": "2026-12-04T08:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -221,7 +221,7 @@
         "upgrades"
       ],
       "sha256": "c91d1b82ef2316c877b012138963ffe1c2752560fc740cdc21b839738069b3d5",
-      "fetched_at": "2026-12-04T07:21:35+00:00",
+      "fetched_at": "2026-12-04T08:00:49+00:00",
       "pages": [
         {
           "page": 2,
