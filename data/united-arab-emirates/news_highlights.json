@@ -1,23 +1,77 @@
 {
-  "reviewed_at": "2026-12-04T13:30:27Z",
-  "expires_at": "2026-12-04T13:59:00Z",
-  "through_session": "Practice 1",
-  "feed_fingerprint": "d67c50100513c2f43ac9bc13514e2a0a57e0869cd347005df292919764eee544",
+  "reviewed_at": "2026-12-04T14:43:27Z",
+  "expires_at": "2026-12-05T09:30:00Z",
+  "through_session": "Practice 2",
+  "feed_fingerprint": "d3261ed2d2751a6c6d76fe613ac6fb4ec37fe4136ef6f29e5adeb9ff7042c87d",
   "items": [
+    {
+      "topic": "FP2 classification",
+      "title": "Norris leads Verstappen and Russell in Abu Dhabi FP2",
+      "date": "2026-12-04",
+      "summary": "Lando Norris topped the more representative twilight session in 1:25.178, 0.141s ahead of Max Verstappen. George Russell was third at +0.592s; all 22 race entrants appear in the FIA classification. Formula1.com also reports a sudden loss of power for Lance Stroll; no cause is identified.",
+      "why_it_matters": "The FP2 order provides the first practice comparison in representative conditions, but is not a qualifying or race prediction.",
+      "sources": [
+        {
+          "label": "Formula1.com FP2 report",
+          "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+        },
+        {
+          "label": "Formula1.com official FP2 classification",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/2"
+        },
+        {
+          "label": "FIA Document 22, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf#page=2"
+        }
+      ]
+    },
+    {
+      "topic": "FP2 stewarding",
+      "title": "Four FIA summons cover two alleged FP2 impeding incidents",
+      "date": "2026-12-04",
+      "summary": "Documents 18–21 summon Pierre Gasly and Nico Hulkenberg concerning an alleged Turn 4 incident involving cars 10 and 27, and Oscar Piastri and Lance Stroll concerning an alleged Turn 2 incident involving cars 81 and 18. At the 14:41:55 UTC FIA listing check, the documents remained summons; no subsequent decisions were listed.",
+      "why_it_matters": "A summons is not a finding or penalty. Keep the two incidents and their alleged direction distinct pending any published steward decision.",
+      "sources": [
+        {
+          "label": "FIA Abu Dhabi document listing",
+          "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
+        },
+        {
+          "label": "FIA Document 18 — Pierre Gasly summons",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_10_-_alleged_impeding_of_car_27.pdf"
+        },
+        {
+          "label": "FIA Document 19 — Nico Hulkenberg summons",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_27_-_alleged_impeding_by_car_10.pdf"
+        },
+        {
+          "label": "FIA Document 20 — Oscar Piastri summons",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_81_-_alleged_impeding_by_car_18.pdf"
+        },
+        {
+          "label": "FIA Document 21 — Lance Stroll summons",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_18_-_alleged_impeding_of_car_81.pdf"
+        }
+      ]
+    },
     {
       "topic": "Championships settled",
       "title": "Russell, Hamilton and Norris contest Drivers' P3 in the finale",
       "date": "2026-12-04",
-      "summary": "With one Grand Prix remaining, Kimi Antonelli leads the official Drivers' table on 427 points, ahead of Max Verstappen on 316. George Russell (282), Lewis Hamilton (275) and Lando Norris (274) are separated by eight points in the fight for third.",
-      "why_it_matters": "The titles are settled; the Abu Dhabi finale decides the remaining Drivers' Championship podium places.",
+      "summary": "The official Drivers' table has George Russell (282), Lewis Hamilton (275) and Lando Norris (274) contesting P3. Red Bull and McLaren are tied on 456 for Constructors' third; other team positions remain open.",
+      "why_it_matters": "The titles are settled, but the finale decides the Drivers' P3 fight and multiple team positions.",
       "sources": [
         {
-          "label": "Formula1.com official 2026 Drivers' standings",
+          "label": "Formula1.com official Drivers’ standings",
           "url": "https://www.formula1.com/en/results/2026/drivers"
         },
         {
           "label": "Formula1.com Abu Dhabi timetable",
           "url": "https://www.formula1.com/en/latest/article/formula-1-etihad-airways-abu-dhabi-grand-prix-2026.5mmDojxBdiltjPgeIxAKOq"
+        },
+        {
+          "label": "Formula1.com official Teams’ standings",
+          "url": "https://www.formula1.com/en/results/2026/team"
         }
       ]
     },
@@ -25,8 +79,8 @@
       "topic": "Constructors' standings",
       "title": "Three Constructors' positions remain open after Qatar",
       "date": "2026-12-04",
-      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 for third, with Red Bull ahead on race wins. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; Formula1.com says Haas hold the tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten. Abu Dhabi has no Sprint and up to 43 team points are available.",
-      "why_it_matters": "Third, fifth and seventh in the Teams' Championship remain undecided; Audi need at least P8 and Haas outside the top ten to take P7, while 43 points is the maximum available to one team.",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten to take the place.",
+      "why_it_matters": "Third and fifth remain mathematically open, while Haas hold the P7 tie-break over Audi.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams' standings",
@@ -39,65 +93,19 @@
       ]
     },
     {
-      "topic": "FP1 classification",
-      "title": "Verstappen leads Abu Dhabi FP1 as Ferrari take second and third",
+      "topic": "SC2–SC1 timing limit",
+      "title": "FIA sets a 1:35.0 SC2–SC1 limit for Abu Dhabi",
       "date": "2026-12-04",
-      "summary": "Max Verstappen topped the opening session in 1:26.381, 0.254s ahead of Charles Leclerc, with Lewis Hamilton third. Formula1.com's 22-row classification confirms FP1 outings for Ayumu Iwasa, Frederik Vesti, Jak Crawford and Stoffel Vandoorne; FIA Document 13 lists the four additional drivers eligible for the session. FIA Document 17 lists 44 entries for 14 drivers after track-limit breaches at Turns 1, 4, 7, 11 and 16, and orders deletion of the lap times shown.",
-      "why_it_matters": "The official table confirms the four additional drivers took part, while Document 17 records lap-time deletions rather than grid or points sanctions. FP1 positions are not a prediction of the Grand Prix order.",
+      "summary": "FIA Document 23 requires cars to stay below 1:35.0 between the Safety Car lines during and after Qualifying, and on reconnaissance laps when the pit exit is open for the Race. The notice was published after FP2; it is a lap-time limit, not a sector speed or Overtake/energy figure.",
+      "why_it_matters": "The published threshold replaces the earlier pending value. It applies to the specific qualifying and reconnaissance conditions stated by the Race Director.",
       "sources": [
         {
-          "label": "Formula1.com FP1 report",
-          "url": "https://www.formula1.com/en/latest/article/fp1-verstappen-fastest-in-opening-practice-from-leclerc-and-hamilton-in-abu-dhabi.4LlhjZAZ1bIfIuQZeVTobl"
+          "label": "FIA Document 23 — Race Director SC2–SC1 times, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_director_notes_-_sc2_-_sc1_times.pdf#page=1"
         },
         {
-          "label": "Official Abu Dhabi FP1 classification",
-          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
-        },
-        {
-          "label": "FIA Document 13, FP1-eligible drivers",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_entry_list.pdf#page=2"
-        },
-        {
-          "label": "Formula1.com: Aston Martin's pre-session FP1 plan",
-          "url": "https://www.formula1.com/en/latest/article/stroll-confident-that-hell-be-fit-as-aston-martin-run-reserves-in-abu-dhabi-fp1.3ObsIm2uSrERjAEkdaN0NV"
-        },
-        {
-          "label": "The Race: Mercedes' pre-session FP1 plan",
-          "url": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
-        },
-        {
-          "label": "FIA Abu Dhabi Document 17, pages 2–3",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
-        }
-      ]
-    },
-    {
-      "topic": "Mercedes practice experiment",
-      "title": "Mercedes' pre-session wing test plan has no confirmed outcome",
-      "date": "2026-12-04",
-      "summary": "The Race's 3 December preview said Mercedes planned a practice-only 2027-style rear-wing test on George Russell’s car. The official FP1 classification confirms Fred Vesti drove Russell’s car, but it does not identify which wing was fitted or confirm the test outcome.",
-      "why_it_matters": "A pre-session plan and the driver classification do not establish which technical specification ran; do not treat the planned test as an FIA filing or race setup.",
-      "sources": [
-        {
-          "label": "The Race: Mercedes to test a 2027 rear-wing concept",
-          "url": "https://www.the-race.com/formula-1/mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
-        },
-        {
-          "label": "Formula1.com official Abu Dhabi FP1 classification",
-          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
-        }
-      ]
-    },
-    {
-      "topic": "Pirelli technical preview",
-      "title": "Abu Dhabi tyre allocation: C3/C4/C5 and two Hard, three Medium, eight Soft",
-      "date": "2026-12-02",
-      "summary": "Formula1.com reports Pirelli selected C3, C4 and C5, with two Hard, three Medium and eight Soft sets per driver; an extra Soft is reserved for Q3 and two slick compounds are required in a dry race. These are allocations, not remaining sets or a strategy forecast.",
-      "why_it_matters": "The allocation is a weekend starting inventory; actual remaining sets and race strategy depend on session use.",
-      "sources": [
-        {
-          "label": "Formula1.com: Abu Dhabi tyre allocation",
-          "url": "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7"
+          "label": "FIA Abu Dhabi document listing",
+          "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
         }
       ]
     }

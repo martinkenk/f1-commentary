@@ -189,7 +189,7 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn("Haas (31) lead Audi (29)", item["summary"])
         self.assertIn(
-            "Haas hold the tie-break through Bearman’s China P5", item["summary"]
+            "Haas hold the P7 tie-break through Bearman’s China P5", item["summary"]
         )
         self.assertIn(
             "Audi need at least P8 with Haas outside the top ten", item["summary"]
@@ -275,6 +275,8 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("at least 26.0 psi front and rear", tyres)
         self.assertIn("-3.00 degrees front and -2.00 degrees rear", tyres)
         self.assertIn("subject to change after FP2", tyres)
+        self.assertIn("latest Abu Dhabi-specific release remains the 1 December preview", tyres)
+        self.assertIn("no newer pressure or camber limits", tyres)
         self.assertIn("last year's race sat on the one-/two-stop borderline", tyres)
         self.assertIn("cooler evening temperatures this year could make C5 more attractive", tyres)
         self.assertNotIn(
@@ -621,23 +623,47 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2",
                       pages["notes"]["body"])
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
+        self.assertIn("Latest completed session — FP2", pages["notes"]["body"])
+        self.assertIn("1:25.178", pages["notes"]["body"])
+        self.assertIn("FP2 reliability watch", pages["teams"]["body"])
+        self.assertIn(
+            "sudden loss of power",
+            " ".join(pages["teams"]["body"].split()),
+        )
+        for source in (
+            content_abu_dhabi.FIA_SUMMONS_GASLY,
+            content_abu_dhabi.FIA_SUMMONS_HULKENBERG,
+            content_abu_dhabi.FIA_SUMMONS_PIASTRI,
+            content_abu_dhabi.FIA_SUMMONS_STROLL,
+        ):
+            self.assertIn(source, pages["penalties"]["body"])
         briefing = json.loads(
             (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json")
             .read_text()
         )
         self.assertEqual(len(briefing["items"]), 5)
-        self.assertEqual(briefing["through_session"], "Practice 1")
-        fp1 = next(
+        self.assertEqual(briefing["through_session"], "Practice 2")
+        fp2 = next(
             item for item in briefing["items"]
-            if item["topic"] == "FP1 classification"
+            if item["topic"] == "FP2 classification"
         )
-        self.assertIn(content_abu_dhabi.FP1_RESULTS,
-                      {source["url"] for source in fp1["sources"]})
-        self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE,
-                      {source["url"] for source in fp1["sources"]})
-        self.assertIn("Ayumu Iwasa", fp1["summary"])
-        self.assertIn(content_abu_dhabi.FIA_ENTRY_LIST + "#page=2",
-                      {source["url"] for source in fp1["sources"]})
+        fp2_sources = {source["url"] for source in fp2["sources"]}
+        self.assertIn(content_abu_dhabi.FP2_RESULTS, fp2_sources)
+        self.assertIn(content_abu_dhabi.FP2_REPORT, fp2_sources)
+        self.assertIn(content_abu_dhabi.FIA_FP2_CLASSIFICATION + "#page=2", fp2_sources)
+        self.assertIn("1:25.178", fp2["summary"])
+        self.assertIn("Lance Stroll", fp2["summary"])
+        summons = next(
+            item for item in briefing["items"] if item["topic"] == "FP2 stewarding"
+        )
+        self.assertIn("no subsequent decisions were listed", summons["summary"])
+        self.assertIn("not a finding or penalty", summons["why_it_matters"])
+        self.assertTrue({
+            content_abu_dhabi.FIA_SUMMONS_GASLY,
+            content_abu_dhabi.FIA_SUMMONS_HULKENBERG,
+            content_abu_dhabi.FIA_SUMMONS_PIASTRI,
+            content_abu_dhabi.FIA_SUMMONS_STROLL,
+        }.issubset({source["url"] for source in summons["sources"]}))
         championship = next(
             item for item in briefing["items"] if item["topic"] == "Championships settled"
         )
@@ -645,21 +671,14 @@ class GPParityTests(unittest.TestCase):
                       championship["summary"])
         self.assertIn("https://www.formula1.com/en/results/2026/drivers",
                       {source["url"] for source in championship["sources"]})
-        mercedes = next(
+        sc2_sc1 = next(
             item for item in briefing["items"]
-            if item["topic"] == "Mercedes practice experiment"
+            if item["topic"] == "SC2–SC1 timing limit"
         )
-        self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT,
-                      {source["url"] for source in mercedes["sources"]})
-        self.assertIn("does not identify which wing was fitted", mercedes["summary"])
-        pirelli = next(
-            item for item in briefing["items"]
-            if item["topic"] == "Pirelli technical preview"
-        )
-        self.assertIn("two Hard, three Medium and eight Soft", pirelli["summary"])
+        self.assertIn("below 1:35.0", sc2_sc1["summary"])
         self.assertIn(
-            content_abu_dhabi.PIRELLI_TYRE_ALLOCATION,
-            {source["url"] for source in pirelli["sources"]},
+            content_abu_dhabi.FIA_SC2_SC1_LIMIT + "#page=1",
+            {source["url"] for source in sc2_sc1["sources"]},
         )
         constructors = next(
             item for item in briefing["items"]
@@ -682,10 +701,16 @@ class GPParityTests(unittest.TestCase):
         )
         for source, expected_pages in (
             (content_abu_dhabi.FIA_ENTRY_LIST, [2]),
+            (content_abu_dhabi.FIA_SC2_SC1_LIMIT, [1]),
             (
                 content_abu_dhabi.FIA_CAR_PRESENTATION_SUBMISSIONS,
                 list(range(2, 16)),
             ),
+            (content_abu_dhabi.FIA_FP2_CLASSIFICATION, [2]),
+            (content_abu_dhabi.FIA_SUMMONS_GASLY, [1]),
+            (content_abu_dhabi.FIA_SUMMONS_HULKENBERG, [1]),
+            (content_abu_dhabi.FIA_SUMMONS_PIASTRI, [1]),
+            (content_abu_dhabi.FIA_SUMMONS_STROLL, [1]),
         ):
             document = next(doc for doc in media["documents"] if doc["url"] == source)
             self.assertEqual(review["fia_sha256"][source], document["sha256"])
@@ -777,8 +802,9 @@ class GPParityTests(unittest.TestCase):
         )
         self.assertIn("invalidates that lap and the immediately following lap", circuit)
         self.assertIn("Safety Car resumption point is before Turn 9", circuit)
-        self.assertIn("SC2 to SC1", circuit)
-        self.assertIn("will be told the value after FP2", circuit)
+        self.assertIn("SC2-to-SC1 time", circuit)
+        self.assertIn("below 1:35.0 between the Safety Car lines", circuit)
+        self.assertIn(content_abu_dhabi.FIA_SC2_SC1_LIMIT + "#page=1", circuit)
         map_doc = next(
             doc for doc in media["documents"]
             if doc["url"] == content_abu_dhabi.FIA_CIRCUIT_MAP
@@ -795,9 +821,30 @@ class GPParityTests(unittest.TestCase):
         for source in (content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE,
                        content_abu_dhabi.FIA_COMPETITION_VISA,
                        content_abu_dhabi.FIA_CIRCUIT_MAP,
-                       content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES):
+                       content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES,
+                       content_abu_dhabi.FIA_SC2_SC1_LIMIT):
             self.assertRegex(review["fia_sha256"][source], r"^[0-9a-f]{64}$")
             self.assertTrue(any(doc["url"] == source for doc in media["documents"]))
+        sc2_sc1_doc = next(
+            doc for doc in media["documents"]
+            if doc["url"] == content_abu_dhabi.FIA_SC2_SC1_LIMIT
+        )
+        self.assertEqual(
+            review["fia_sha256"][content_abu_dhabi.FIA_SC2_SC1_LIMIT],
+            sc2_sc1_doc["sha256"],
+        )
+        circuit_media = f1lib.render_fia_media(
+            ctx, "circuit", pages["circuit"]["body"]
+        )
+        self.assertIn(sc2_sc1_doc["filename"], circuit_media)
+        self.assertIn(
+            "../assets/" + sc2_sc1_doc["pages"][0]["asset"],
+            circuit_media,
+        )
+        self.assertIn(
+            content_abu_dhabi.FIA_SC2_SC1_LIMIT + "#page=1",
+            circuit_media,
+        )
         for source in (
             content_abu_dhabi.FIA_PU_ELEMENTS_USED,
             content_abu_dhabi.FIA_CURFEW,

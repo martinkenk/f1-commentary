@@ -26,6 +26,34 @@ STROLL_FP1_ARTICLE = (
 FP1_RESULTS = (
     "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1"
 )
+FP2_RESULTS = (
+    "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/2"
+)
+FP2_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-"
+    "grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+)
+FIA_FP2_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf"
+)
+FIA_SUMMONS_GASLY = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_summons_-_car_10_-_alleged_impeding_of_car_27.pdf"
+)
+FIA_SUMMONS_HULKENBERG = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_summons_-_car_27_-_alleged_impeding_by_car_10.pdf"
+)
+FIA_SUMMONS_PIASTRI = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_summons_-_car_81_-_alleged_impeding_by_car_18.pdf"
+)
+FIA_SUMMONS_STROLL = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_summons_-_car_18_-_alleged_impeding_of_car_81.pdf"
+)
 FIA_PIT_LANE_SPEEDING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_car_27_-_pit_lane_speeding.pdf"
@@ -159,6 +187,10 @@ FIA_CIRCUIT_MAP = (
 FIA_RACE_DIRECTORS_NOTES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_race_directors_competition_notes.pdf"
+)
+FIA_SC2_SC1_LIMIT = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_race_director_notes_-_sc2_-_sc1_times.pdf"
 )
 SLATER_TEST = (
     "https://www.formula1.com/en/latest/article/"
@@ -358,12 +390,12 @@ Values were visually checked against the original images.</p>
 
 def _fia_race_directors_summary():
     return f"""
-<h2 class="sec">Race Director's Competition Notes — 3 December</h2>
-<p>The maximum time from SC2 to SC1 applies on any lap during and after
-Qualifying, and on reconnaissance laps when the pit exit is open. The FIA says
-teams and drivers will be told the value after FP2; no numeric limit is published
-yet. Cars entering or leaving the pit lane remain subject to the relevant sector's
-yellow or double-yellow state until they cross the marked blue line.</p>
+<h2 class="sec">Race Director's Competition Notes — updated 4 December</h2>
+<p>Cars must stay below 1:35.0 between the Safety Car lines during and after
+Qualifying, and on reconnaissance laps when the pit exit is open for the Race.
+The FIA published this SC2-to-SC1 time in Document 23 after FP2. Cars entering
+or leaving the pit lane remain subject to the relevant sector's yellow or
+double-yellow state until they cross the marked blue line.</p>
 <p>At Turn 16, a track-limits breach at entry or exit invalidates that lap and the
 immediately following lap. The Safety Car resumption point is before Turn 9.
 The notes also record an extended Turn 9 kerb, a widened white line and
@@ -371,6 +403,8 @@ repositioned blue line at the apex of Turn 6, and one bollard at each of Turns 9
 12 and 13.</p>
 <p class="src">Source: <a href="{FIA_RACE_DIRECTORS_NOTES}#page=2" target="_blank"
 rel="noopener">FIA Race Director's notes, qualifying time, page 2</a> ·
+<a href="{FIA_SC2_SC1_LIMIT}#page=1" target="_blank" rel="noopener">FIA Document 23,
+SC2–SC1 time, page 1</a> ·
 <a href="{FIA_RACE_DIRECTORS_NOTES}#page=3" target="_blank" rel="noopener">pit-lane
 marshalling, page 3</a> ·
 <a href="{FIA_RACE_DIRECTORS_NOTES}#page=5" target="_blank" rel="noopener">Safety
@@ -566,6 +600,11 @@ same session. These announcements describe practice plans, not race entries.
 <a href="{RED_BULL_FP1}">Red Bull announcement</a> ·
 <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
 {fp1_status_note}
+<p>In FP2, the official classification confirms the regular race drivers returned
+after the four FP1 substitutions. Rafael Camara finished 16th after a fluid leak
+limited his FP1 running.
+<a href="{FP2_RESULTS}">Formula1.com FP2 classification</a> ·
+<a href="{FP2_REPORT}">Formula1.com FP2 report</a>.</p>
 """ + pages["rookies"]["body"].replace(
         rookie_pending,
         f"""<p>FIA Document 13 lists all 22 event entries and separately names four
@@ -654,8 +693,10 @@ The pre-session report does not verify what was run in practice.
         f'T16 entry/exit track-limit breaches invalidate the current and next lap; '
         f'the Safety Car resumption point is before T9. The T9 kerb is extended, '
         f'the T6 white/blue lines have changed, and Turns 9, 12 and 13 each have '
-        f'one bollard. The SC2-to-SC1 maximum time applies during/after qualifying '
-        f'and on reconnaissance laps, but its value will be issued after FP2. '
+        f'one bollard. Cars must stay below 1:35.0 between the Safety Car lines '
+        f'during and after Qualifying and on reconnaissance laps when the pit exit '
+        f'is open for the Race. <a href="{FIA_SC2_SC1_LIMIT}#page=1">FIA Document '
+        f'23, page 1</a> · '
         f'<a href="{FIA_RACE_DIRECTORS_NOTES}#page=6">FIA notes, page 6</a> · '
         f'<a href="{FIA_RACE_DIRECTORS_NOTES}#page=2">page 2</a>.</div>'
         f'<div class="callout"><strong>Finale storylines:</strong> both titles are '
@@ -716,6 +757,14 @@ and delete the lap times shown. The page-specific source images remain in the
 reader attached to the single sortable ruling row below.
 <a href="{FIA_FP1_DELETED_LAPS}#page=2" target="_blank" rel="noopener">
 Original FIA Document 17, pages 2–3</a>.</div>
+<div class="callout accent"><strong>FP2 summons — FIA Documents 18–21:</strong>
+the stewards summoned Gasly and Hulkenberg over an alleged Turn 4 impeding
+incident, and Piastri and Stroll over an alleged Turn 2 incident. A summons is
+not a finding or penalty; check the current FIA listing for subsequent decisions.
+<a href="{FIA_SUMMONS_GASLY}#page=1" target="_blank" rel="noopener">Doc 18</a> ·
+<a href="{FIA_SUMMONS_HULKENBERG}#page=1" target="_blank" rel="noopener">Doc 19</a> ·
+<a href="{FIA_SUMMONS_PIASTRI}#page=1" target="_blank" rel="noopener">Doc 20</a> ·
+<a href="{FIA_SUMMONS_STROLL}#page=1" target="_blank" rel="noopener">Doc 21</a>.</div>
 """
     pages["penalties"] = {
         "kicker": "Stewards",
@@ -776,7 +825,41 @@ Hadjar remained the race driver. <a href="{RED_BULL_FP1}">Red Bull announcement<
         "bi-wrench",
         "accent",
     ) + pages["teams"]["body"]
+    pages["teams"]["body"] = card(
+        "FP2 reliability watch",
+        f"""<p>Formula1.com's FP2 report says Lance Stroll suffered a sudden loss
+of power late in the session. It does not identify a cause or report a resulting
+penalty; the FIA separately summoned Stroll and Oscar Piastri over an alleged
+Turn 2 impeding incident. FIA summons are not findings.
+<a href="{FP2_REPORT}">Formula1.com FP2 report</a> ·
+<a href="{FIA_SUMMONS_STROLL}">FIA Document 21</a> ·
+<a href="{FIA_SUMMONS_PIASTRI}">FIA Document 20</a>.</p>
+<p>Rafael Camara's FP1 running was restricted by a fluid leak; he completed
+30 laps in FP2 and was classified 16th.
+<a href="{FP2_REPORT}">Formula1.com FP2 report</a> ·
+<a href="{FP2_RESULTS}">official FP2 classification</a>.</p>""",
+        "bi-wrench",
+        "accent",
+    ) + pages["teams"]["body"]
     pages["notes"]["body"] = (
+        f'<div class="callout accent"><strong>Latest completed session — FP2:</strong> '
+        f'Lando Norris topped the FIA classification in 1:25.178, 0.141s ahead of '
+        f'Max Verstappen; George Russell was third at +0.592s. The full official '
+        f'table lists 22 entrants. '
+        f'<a href="{FP2_RESULTS}">Formula1.com classification</a> · '
+        f'<a href="{FIA_FP2_CLASSIFICATION}#page=2">FIA Document 22, page 2</a> · '
+        f'<a href="{FP2_REPORT}">Formula1.com report</a>.</div>'
+        f'<div class="callout accent"><strong>FP2 reliability and stewarding:</strong> '
+        f'Formula1.com reports a sudden loss of power for Lance Stroll; its report '
+        f'does not give a cause. FIA Documents 18–21 summon Pierre Gasly and Nico '
+        f'Hulkenberg over an alleged Turn 4 impeding incident, and Oscar Piastri '
+        f'and Lance Stroll over an alleged Turn 2 incident. At the 14:41:55 UTC FIA '
+        f'listing check, these were summons, not findings or penalties. '
+        f'<a href="{FP2_REPORT}">FP2 report</a> · '
+        f'<a href="{FIA_SUMMONS_GASLY}">Doc 18</a> · '
+        f'<a href="{FIA_SUMMONS_HULKENBERG}">Doc 19</a> · '
+        f'<a href="{FIA_SUMMONS_PIASTRI}">Doc 20</a> · '
+        f'<a href="{FIA_SUMMONS_STROLL}">Doc 21</a>.</div>'
         f'<div class="callout accent"><strong>Pre-session FP1 plans:</strong> Aston Martin '
         f'announced Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll said '
         f'he expected to be fit after his Qatar back issue. The Race reported Fred '

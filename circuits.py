@@ -618,7 +618,11 @@ CIRCUITS = {
             "For slicks, Pirelli lists minimum starting pressures of 25.0 psi front "
             "and rear, expected stabilized running pressure of at least 26.0 psi "
             "front and rear, and end-of-stint camber limits of -3.00 degrees front "
-            "and -2.00 degrees rear. The figures are subject to change after FP2."
+            "and -2.00 degrees rear. Pirelli said the figures are subject to change "
+            "after FP2. As checked on 4 December, its latest Abu Dhabi-specific "
+            "release remains the 1 December preview, and the FIA listing contains "
+            "no newer pressure or camber limits. Treat these as pre-weekend figures "
+            "and recheck before qualifying."
         ),
         "lineup_updates": [
             {
