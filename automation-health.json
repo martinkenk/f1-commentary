@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T07:24:47.689189+00:00",
-  "run_id": "47288455297",
-  "refresh_key": "",
-  "refresh_mode": "",
-  "collection_gp": "",
+  "generated_at": "2026-12-04T08:02:25.167019+00:00",
+  "run_id": "47293741124",
+  "refresh_key": "20261204T080000Z",
+  "refresh_mode": "upgrades",
+  "collection_gp": "united-arab-emirates",
   "collection": {
-    "calendar": "success",
+    "calendar": "skipped",
     "enrichment": "success",
     "fia_media": "success",
-    "race_tyres": "success",
-    "session_results": "success",
-    "standings": "success"
+    "race_tyres": "skipped",
+    "session_results": "skipped",
+    "standings": "skipped"
   },
   "last_collection_checks": {
     "calendar": {
@@ -20,13 +20,13 @@
     },
     "enrichment": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T07:23:13.355279+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T08:00:51.192333+00:00"
     },
     "fia_media": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T07:23:13.355279+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T08:00:51.192333+00:00"
     },
     "race_tyres": {
       "outcome": "success",
