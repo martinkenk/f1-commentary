@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T11:40:52+00:00",
-  "discovery_retrieved_at": "2026-12-04T11:40:50.266996+00:00",
+  "checked_at": "2026-12-04T12:00:49+00:00",
+  "discovery_retrieved_at": "2026-12-04T12:00:48.288659+00:00",
   "documents": [
     {
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_1_classification.pdf",
@@ -9,7 +9,7 @@
         "results"
       ],
       "sha256": "6913c6b81895681205d00d6bd6dce5438710c9ad441bf1888d4c8288e03827e9",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -25,7 +25,7 @@
         "penalties"
       ],
       "sha256": "74039a75afdfeac644af6270a218cc87197d904c74a7ae5563d34b0bec26030f",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 1,
@@ -41,7 +41,7 @@
         "upgrades"
       ],
       "sha256": "032ebdbdae3bed135ab98de31a0f9b63a0b135fdae7c304ba8dca31e3a95a0fc",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -109,7 +109,7 @@
         "schedule"
       ],
       "sha256": "07feff9fa990b6cd299434a0da8783b6f3abcfecc617e511c8eaa102259c5ba0",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -125,7 +125,7 @@
         "schedule"
       ],
       "sha256": "c4c455acd9eaf7ca20db40222e144f59fabab2ece7df2e39be8b54205b5b5f50",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 1,
@@ -141,7 +141,7 @@
         "schedule"
       ],
       "sha256": "f680202ec7f5241fe1221379cda06a4ecbeaa98fc13f841e1e25e67533362eb5",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 1,
@@ -157,7 +157,7 @@
         "powerunit"
       ],
       "sha256": "7970762ed365e835f40273e20f327ab4c52345650291dbe17b8f4787443d8259",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -173,7 +173,7 @@
         "powerunit"
       ],
       "sha256": "c66ee41baaf7b68fc5bbf1f5cf26723bce4f7be207ecda3e0c1df1e897b6420e",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -189,7 +189,7 @@
         "circuit"
       ],
       "sha256": "085505fa8865d3bf41a77bfb5633121197a94cd4d41e44a5e93ecea7872a8644",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -217,7 +217,7 @@
         "circuit"
       ],
       "sha256": "409725cb92cde24a4cbe0b1b46b3877e97781f1bf314f98f6c10f976ff4fc5c5",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -253,7 +253,7 @@
         "upgrades"
       ],
       "sha256": "c91d1b82ef2316c877b012138963ffe1c2752560fc740cdc21b839738069b3d5",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -269,7 +269,7 @@
         "powerunit"
       ],
       "sha256": "fa6444a30d5827d1be676015a87a4efd277cc7ace178ebb526b088db9745e8d1",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -285,7 +285,7 @@
         "powerunit"
       ],
       "sha256": "73699cf183635a35827ed55ca3226da161f765d44165579227df0d3191253943",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 1,
@@ -301,7 +301,7 @@
         "schedule"
       ],
       "sha256": "098efb46a37700857e5d4cd4b60abd1b380ef8f005817365be0da49f74b8a584",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -333,7 +333,7 @@
         "tyres"
       ],
       "sha256": "7e345630265cf98cc64c88a8381d52755e13d3e30cb98b6217b7306ea4170157",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
@@ -349,7 +349,7 @@
         "schedule"
       ],
       "sha256": "d77a64170cd31f9c16e65981383fbacde740c661bb2e3141884c7af712783213",
-      "fetched_at": "2026-12-04T11:40:52+00:00",
+      "fetched_at": "2026-12-04T12:00:49+00:00",
       "pages": [
         {
           "page": 2,
