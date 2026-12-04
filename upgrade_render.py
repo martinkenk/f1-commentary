@@ -4,9 +4,16 @@ from html import escape
 from f1lib import card, stat, ul
 
 
-def render_submissions(submissions, *, source_url, asset_prefix, document, event, issued):
+def render_submissions(
+    submissions, *, source_url, asset_prefix, document, event, issued,
+    diagram_pages=None,
+):
     rows, teams = [], []
     for team, page, updates in submissions:
+        if diagram_pages is None:
+            source_pages = [page, page + 1] if updates else [page]
+        else:
+            source_pages = [page, *diagram_pages.get(team, ())] if updates else [page]
         team = escape(team)
         areas = ", ".join(escape(component) for component, _, _ in updates) or "No updates submitted"
         rows.append(
@@ -15,7 +22,7 @@ def render_submissions(submissions, *, source_url, asset_prefix, document, event
             f'data-reader-title="{team} - {escape(document)}" '
             f'aria-label="Read {team} submission, FIA page {page}">Read page {page}</a></td></tr>')
         evidence = []
-        for source_page in ([page, page + 1] if updates else [page]):
+        for source_page in source_pages:
             label = ("component-location diagram" if source_page != page else
                      "component declaration" if updates else "nil-return declaration")
             evidence.append(

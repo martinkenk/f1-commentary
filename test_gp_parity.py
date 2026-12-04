@@ -541,6 +541,17 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(content_abu_dhabi.RED_BULL_FP1, pages[page]["body"])
             self.assertIn("Iwasa", pages[page]["body"])
         self.assertIn("Fred Vesti", pages["rookies"]["body"])
+        rookies = " ".join(pages["rookies"]["body"].split())
+        for pairing in (
+            "No. 36, Isack Hadjar's car",
+            "No. 72, George Russell's car",
+            "No. 34, Fernando Alonso's car",
+            "No. 35, Lance Stroll's car",
+            content_abu_dhabi.FIA_ENTRY_LIST + "#page=2",
+        ):
+            self.assertIn(pairing, rookies)
+        self.assertIn("Eligibility is not evidence of actual participation",
+                      pages["notes"]["body"])
         self.assertNotIn("Rookie FP1 line-ups for this round: awaiting", pages["rookies"]["body"])
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["teams"]["body"])
         self.assertIn(content_abu_dhabi.MERCEDES_TEST_REPORT, pages["teams"]["body"])
@@ -602,14 +613,55 @@ class GPParityTests(unittest.TestCase):
             (Path(__file__).parent / "data/united-arab-emirates/fia_media.json")
             .read_text()
         )
+        for source, expected_pages in (
+            (content_abu_dhabi.FIA_ENTRY_LIST, [2]),
+            (
+                content_abu_dhabi.FIA_CAR_PRESENTATION_SUBMISSIONS,
+                list(range(2, 16)),
+            ),
+        ):
+            document = next(doc for doc in media["documents"] if doc["url"] == source)
+            self.assertEqual(review["fia_sha256"][source], document["sha256"])
+            self.assertEqual(
+                [page["page"] for page in document["pages"]],
+                expected_pages,
+            )
+            for page in document["pages"]:
+                self.assertTrue(
+                    (Path(__file__).parent / "assets_src" / page["asset"]).is_file()
+                )
         schedule = " ".join(pages["schedule"]["body"].split())
         self.assertIn("between 12:00 and 13:00 local", schedule)
         self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2", schedule)
         upgrades = " ".join(pages["upgrades"]["body"].split())
-        self.assertIn("no car-presentation-submissions document", upgrades)
-        self.assertIn(
-            "the latest FIA event listing retrieved at 10:08:58 local and "
-            "reviewed at 10:11 local on Friday 4 December",
+        self.assertNotIn("no car-presentation-submissions document", upgrades)
+        self.assertNotIn("team declarations remain pending", upgrades)
+        self.assertEqual(len(content_abu_dhabi.UPGRADE_SUBMISSIONS), 11)
+        self.assertEqual(
+            sum(len(updates) for _, _, updates in content_abu_dhabi.UPGRADE_SUBMISSIONS),
+            3,
+        )
+        self.assertIn("Declared items", upgrades)
+        self.assertIn("Nil returns", upgrades)
+        for component in ("Rear wing", "Front wing endplate", "Front corner"):
+            self.assertIn(component, upgrades)
+        for detail in (
+            "drag/downforce delta from Corner Mode to Straight Mode",
+            "further developed from Las Vegas",
+            "improve flow around the rest of the car",
+            "All eleven teams are included",
+            "explicit no-update submissions",
+            content_abu_dhabi.FIA_CAR_PRESENTATION_SUBMISSIONS,
+        ):
+            self.assertIn(detail, upgrades)
+        for page in (5, 6, 13):
+            self.assertIn(
+                f'src="../assets/{content_abu_dhabi.FIA_UPGRADES_ASSET}-p{page}.png"',
+                upgrades,
+            )
+        self.assertNotIn(
+            f'alt="Mercedes Abu Dhabi Grand Prix component-location diagram, '
+            f'FIA Document 14 page 4"',
             upgrades,
         )
         self.assertIn(content_abu_dhabi.FIA_EVENT_LISTING, upgrades)

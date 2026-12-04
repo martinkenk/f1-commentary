@@ -2,6 +2,7 @@
 import content_generic
 from circuits import F1_ABU_DHABI_CIRCUIT_GUIDE
 from f1lib import card, render_penalties
+from upgrade_render import render_submissions
 
 
 F1DB_RELEASE = "https://github.com/f1db/f1db/releases/tag/v2026.22.0"
@@ -93,6 +94,43 @@ FIA_EVENT_LISTING = (
     "https://www.fia.com/documents/championships/fia-formula-one-world-"
     "championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
 )
+FIA_ENTRY_LIST = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_entry_list.pdf"
+)
+FIA_CAR_PRESENTATION_SUBMISSIONS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_car_presentation_submissions.pdf"
+)
+FIA_UPGRADES_ASSET = "fia-united-arab-emirates-7153657bf3b6-032ebdbdae3bed13"
+UPGRADE_SUBMISSIONS = (
+    ("McLaren", 2, ()),
+    ("Mercedes", 3, (
+        ("Rear wing", "Performance - Local Load",
+         "Reprofiled endplate and removed flap-tip winglets permit an inverted flap "
+         "under Straight Mode, increasing the drag/downforce delta from Corner Mode "
+         "to Straight Mode."),
+    )),
+    ("Red Bull", 4, (
+        ("Front wing endplate", "Performance - Local Load",
+         "A raised front-wing endplate dive-plane, further developed from Las Vegas, "
+         "is intended to improve flow stability around the front-wing outboard region "
+         "and downstream surfaces."),
+    )),
+    ("Ferrari", 7, ()),
+    ("Williams", 8, ()),
+    ("Racing Bulls", 9, ()),
+    ("Aston Martin", 10, ()),
+    ("Haas", 11, ()),
+    ("Audi", 12, (
+        ("Front corner", "Performance - Flow Conditioning",
+         "An updated lower front-brake-duct deflector continues the previous event's "
+         "geometry development to improve flow around the rest of the car."),
+    )),
+    ("Alpine", 14, ()),
+    ("Cadillac", 15, ()),
+)
+UPGRADE_DIAGRAM_PAGES = {"Red Bull": (5, 6), "Audi": (13,)}
 FIA_CAR_DISPLAY_PROCEDURE = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_car_display_procedure.pdf"
@@ -453,28 +491,52 @@ same session. These are practice outings, not changes to their teams' race entri
 <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
 """ + pages["rookies"]["body"].replace(
         rookie_pending,
-        '<p>Other FP1 line-up changes remain subject to team confirmation.</p>',
+        f"""<p>FIA Document 13 lists all 22 event entries and separately names four
+additional drivers eligible to take part in FP1 under Regulations B1.7.3 and
+B1.7.4: Ayumu Iwasa (No. 36, Isack Hadjar's car), Fred Vesti (No. 72, George
+Russell's car), Jak Crawford (No. 34, Fernando Alonso's car) and Stoffel Vandoorne
+(No. 35, Lance Stroll's car). This confirms the listed pairings and their
+eligibility, not proof of actual participation.
+<a href="{FIA_ENTRY_LIST}#page=2" target="_blank" rel="noopener">
+Original FIA Entry List, Document 13, page 2</a>.</p>""",
         1,
+    )
+    upgrade_pending = content_generic.pending(
+        "FIA car presentation submissions for this round",
+        "on the Friday of the race week",
+    )
+    if upgrade_pending not in pages["upgrades"]["body"]:
+        raise ValueError("Could not locate Abu Dhabi's FIA submission placeholder")
+    pages["upgrades"]["body"] = pages["upgrades"]["body"].replace(
+        upgrade_pending, "", 1
     )
     pages["upgrades"]["body"] += f"""
 <div class="callout accent"><strong>FIA car-display procedure — Document 6:</strong>
-the latest FIA event listing retrieved at 10:08:58 local and reviewed at 10:11
-local on Friday 4 December has no car-presentation-submissions document. This
-is before F1 FP1 at 13:30 local, so team declarations remain pending. The
-display procedure does not identify teams' parts or establish that upgrades
-were submitted.
+the Friday 12:00–13:00 local display is media logistics, separate from the
+car-presentation submissions in Document 14.
 <a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2" target="_blank" rel="noopener">
 Original FIA Document 6, page 2</a> ·
 <a href="{FIA_EVENT_LISTING}">FIA event document listing</a>.</div>
 """
+    pages["upgrades"]["body"] += render_submissions(
+        UPGRADE_SUBMISSIONS,
+        source_url=FIA_CAR_PRESENTATION_SUBMISSIONS,
+        asset_prefix=FIA_UPGRADES_ASSET,
+        document="FIA Document 14",
+        event="Abu Dhabi Grand Prix",
+        issued="4 December 2026",
+        diagram_pages=UPGRADE_DIAGRAM_PAGES,
+    )
     pages["upgrades"]["body"] += f"""
 <h2 class="sec">Mercedes practice-only development test</h2>
 <p>The Race reports Mercedes will test an experimental 2027-style rear wing on
 George Russell's car during practice, with Fred Vesti scheduled to drive it in
 FP1; the wing is not intended for qualifying or the race. The report also says
-Kimi Antonelli will run a hybrid aero specification. This is a reported test
-programme, not an FIA car-presentation submission or the Grand Prix
-specification. <a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a>.</p>
+Kimi Antonelli will run a hybrid aero specification. The FIA separately lists
+one Mercedes rear-wing submission for Abu Dhabi; the available sources do not
+establish whether it is the same part or test programme.
+<a href="{MERCEDES_TEST_REPORT}">The Race report, 3 December</a> ·
+<a href="{FIA_CAR_PRESENTATION_SUBMISSIONS}#page=3">FIA Document 14, page 3</a>.</p>
 """
     pages["notes"]["body"] = (
         f'<div class="callout accent"><strong>FIA power-unit map, Document 9 V2:</strong> '
@@ -614,10 +676,17 @@ Hadjar remains a race driver. <a href="{RED_BULL_FP1}">Red Bull announcement</a>
         f'<a href="{STROLL_FP1_ARTICLE}">Formula1.com</a> · '
         f'<a href="{MERCEDES_TEST_REPORT}">The Race</a> · '
         f'<a href="{RED_BULL_FP1}">Red Bull</a>. '
-        f'These are FP1 substitutions/tests, not the race line-up or race package.</div>'
+        f'FIA Document 13 confirms 22 race entries and separately lists Iwasa, '
+        f'Vesti, Crawford and Vandoorne as FP1-eligible; see the '
+        f'<a href="{FIA_ENTRY_LIST}#page=2">official entry list</a>. '
+        f'Eligibility is not evidence of actual participation.</div>'
+        f'<div class="callout accent"><strong>FIA car presentation, Document 14:</strong> '
+        f'Mercedes, Red Bull and Audi each filed one item; the other eight teams '
+        f'filed nil returns. <a href="upgrades.html">See the complete team-by-team '
+        f'table and page-specific declaration/diagram readers</a>.</div>'
         f'<div class="callout"><strong>FIA car display, Document 6:</strong> Friday '
         f'12:00–13:00 local; one car per team at its pit-stop position and the other '
-        f'in the garage. This is media logistics, not an upgrade submission. '
+        f'in the garage. This is media logistics, separate from Document 14. '
         f'<a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2">Original FIA notice, page 2</a>.</div>'
         + pages["notes"]["body"]
     )
