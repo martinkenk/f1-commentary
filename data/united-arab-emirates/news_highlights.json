@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-04T16:44:04Z",
+  "reviewed_at": "2026-12-04T16:50:01Z",
   "expires_at": "2026-12-05T08:30:00Z",
   "through_session": "Practice 2",
   "feed_fingerprint": "b77fbb0bb15e29d8503f449fbcfa520dc0f44b3231fc9975b6184fbae86641be",
@@ -79,7 +79,7 @@
       "topic": "Constructors' standings",
       "title": "Three Constructors' positions remain open after Qatar",
       "date": "2026-12-04",
-      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten to take the place.",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten to take the place.",
       "why_it_matters": "Third and fifth remain mathematically open, while Haas hold the P7 tie-break over Audi.",
       "sources": [
         {
@@ -89,6 +89,10 @@
         {
           "label": "Formula1.com: Haas and Audi's P7 tie-break scenarios, 4 December",
           "url": "https://www.formula1.com/en/latest/article/haas-and-audi-set-for-final-showdown-over-p7-in-abu-dhabi.4bVAsSTGPW2LwuaxfDZ2M0"
+        },
+        {
+          "label": "Formula1.com: Hadjar on Red Bull's P3 fight with McLaren, 4 December",
+          "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U"
         }
       ]
     },
