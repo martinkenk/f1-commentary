@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T09:19:56.274617+00:00",
-  "run_id": "47305065250",
-  "refresh_key": "",
-  "refresh_mode": "",
-  "collection_gp": "",
+  "generated_at": "2026-12-04T10:52:48.221334+00:00",
+  "run_id": "47319444031",
+  "refresh_key": "20261204T104900Z",
+  "refresh_mode": "results",
+  "collection_gp": "united-arab-emirates",
   "collection": {
-    "calendar": "success",
-    "enrichment": "success",
-    "fia_media": "success",
-    "race_tyres": "success",
+    "calendar": "skipped",
+    "enrichment": "skipped",
+    "fia_media": "skipped",
+    "race_tyres": "skipped",
     "session_results": "success",
     "standings": "success"
   },
@@ -35,13 +35,13 @@
     },
     "session_results": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T09:19:21.011910+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T10:50:28.812230+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T09:19:21.011910+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T10:50:28.812230+00:00"
     }
   },
   "events": {
@@ -502,9 +502,21 @@
       "results_checked_at": "2026-12-04T09:19:19+00:00"
     },
     "united-arab-emirates": {
-      "sessions": {},
-      "results_checked_at": null
+      "sessions": {
+        "Practice 1": {
+          "digest": "0d2c2d520e4fd48a194dcf6dd2a44790f809c9a667a9b3fb1d82c0724b282ca8",
+          "fetched_at": "2026-12-04T10:50:28+00:00",
+          "retained": false
+        }
+      },
+      "results_checked_at": "2026-12-04T10:50:28+00:00"
     }
   },
-  "findings": []
+  "findings": [
+    {
+      "gp": "united-arab-emirates",
+      "kind": "editorial",
+      "message": "The previous editorial briefing has expired."
+    }
+  ]
 }
