@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-04T00:03:14.609681+00:00",
-  "run_id": "47232324526",
+  "generated_at": "2026-12-04T01:21:48.802956+00:00",
+  "run_id": "47242371825",
   "refresh_key": "",
-  "refresh_mode": "",
-  "collection_gp": "",
+  "refresh_mode": "full",
+  "collection_gp": "qatar",
   "collection": {
     "calendar": "success",
     "enrichment": "success",
     "fia_media": "success",
-    "race_tyres": "success",
+    "race_tyres": "failure",
     "session_results": "success",
     "standings": "success"
   },
   "last_collection_checks": {
     "calendar": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T00:01:55.388539+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-04T01:21:11.102587+00:00"
     },
     "enrichment": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T00:01:55.388539+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-04T01:21:11.102587+00:00"
     },
     "fia_media": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T00:01:55.388539+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-04T01:21:11.102587+00:00"
     },
     "race_tyres": {
-      "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T00:01:55.388539+00:00"
+      "outcome": "failure",
+      "gp": "qatar",
+      "checked_at": "2026-12-04T01:21:11.102587+00:00"
     },
     "session_results": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T00:01:55.388539+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-04T01:21:11.102587+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T00:01:55.388539+00:00"
+      "gp": "qatar",
+      "checked_at": "2026-12-04T01:21:11.102587+00:00"
     }
   },
   "events": {
@@ -470,41 +470,47 @@
       "sessions": {
         "Practice 1": {
           "digest": "cfc1c6690caf6ecc4e788bc0e4d7b543da03bee6178ff997fe89a4f17cf3aa9f",
-          "fetched_at": "2026-12-04T00:01:51+00:00",
+          "fetched_at": "2026-12-04T01:21:10+00:00",
           "retained": false
         },
         "Practice 2": {
           "digest": "f89af34956c9f6fb62506006a06232c7b7dd13e24d9d7a5d1a6c33a7ef2520c3",
-          "fetched_at": "2026-12-04T00:01:51+00:00",
+          "fetched_at": "2026-12-04T01:21:10+00:00",
           "retained": false
         },
         "Practice 3": {
           "digest": "278a499291503b806b8123f457828f6bb9501185e6fdff047efe9d9db22a2071",
-          "fetched_at": "2026-12-04T00:01:51+00:00",
+          "fetched_at": "2026-12-04T01:21:10+00:00",
           "retained": false
         },
         "Qualifying": {
           "digest": "ac0b04b2c265813b416cdcefb735d49b057394f4284c9dccfb5d1603319820c6",
-          "fetched_at": "2026-12-04T00:01:51+00:00",
+          "fetched_at": "2026-12-04T01:21:10+00:00",
           "retained": false
         },
         "Starting Grid": {
           "digest": "e4944f25d4477b5bb79676a60d1adddf1bbd9cef2adedab07d6030a7d8fab642",
-          "fetched_at": "2026-12-04T00:01:51+00:00",
+          "fetched_at": "2026-12-04T01:21:10+00:00",
           "retained": false
         },
         "Race": {
           "digest": "84e76bcf6263c1eeb7a9c37246e85179bdd00c99337ac57e3d03230e64ccb7e6",
-          "fetched_at": "2026-12-04T00:01:51+00:00",
+          "fetched_at": "2026-12-04T01:21:10+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-12-04T00:01:51+00:00"
+      "results_checked_at": "2026-12-04T01:21:10+00:00"
     },
     "united-arab-emirates": {
       "sessions": {},
       "results_checked_at": null
     }
   },
-  "findings": []
+  "findings": [
+    {
+      "gp": "qatar",
+      "kind": "source_error",
+      "message": "race_tyres collector failed; retained data is not fresh"
+    }
+  ]
 }
