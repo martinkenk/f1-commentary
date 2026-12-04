@@ -243,7 +243,13 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Simone Berra", tyres)
         self.assertIn("low, consistent degradation", tyres)
         self.assertIn("C4/C5", tyres)
-        self.assertIn("not a per-driver stint table", tyres)
+        self.assertIn("PaddockIntel's revised OpenF1-based sample", tyres)
+        self.assertIn("1:29.532", tyres)
+        self.assertIn("1:29.806", tyres)
+        self.assertIn("1:30.164", tyres)
+        self.assertIn("1:30.759", tyres)
+        self.assertIn(content_abu_dhabi.PADDOCKINTEL_FP2_LONG_RUN, tyres)
+        self.assertIn("not a degradation curve", tyres)
         self.assertIn(content_abu_dhabi.FRIDAY_TEAMS_ROUNDUP, tyres)
         self.assertNotIn("Long-run degradation data: awaiting a verified update", tyres)
 
@@ -255,6 +261,7 @@ class GPParityTests(unittest.TestCase):
             "Long-run degradation data: awaiting a verified update", future_tyres
         )
         self.assertNotIn(content_abu_dhabi.FRIDAY_TEAMS_ROUNDUP, future_tyres)
+        self.assertNotIn(content_abu_dhabi.PADDOCKINTEL_FP2_LONG_RUN, future_tyres)
 
     def test_abu_dhabi_driver_p3_briefing_does_not_overattribute_threshold(self):
         briefing = json.loads(

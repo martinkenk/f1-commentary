@@ -45,6 +45,10 @@ FRIDAY_TEAMS_ROUNDUP = (
     "what-the-teams-said-friday-in-abu-dhabi-2026."
     "3EdrjRE3VUBzfMz7XoLzsR"
 )
+PADDOCKINTEL_FP2_LONG_RUN = (
+    "https://www.paddockintel.com/feed/"
+    "abu-dhabi-gp-2026-fp2-verstappen-long-run-0-29s-faster-than-norris/"
+)
 FIA_FP2_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf"
@@ -352,11 +356,32 @@ and track evolution was expected to reduce graining. The Soft offered the most
 grip, with degradation broadly in line with Medium and Hard. Pirelli considered
 the Medium viable, saw no clear advantage for the Hard, and said C4/C5
 combinations currently looked most attractive for either a one- or two-stop
-approach. This is a qualitative Friday assessment, not a per-driver stint
-table, numerical degradation rate or fixed race window.</p>
+approach. This is a qualitative Friday assessment; Pirelli did not publish
+per-driver average times, numerical degradation rates or fixed race windows.</p>
 <p class="src">Source: <a href="{FRIDAY_TEAMS_ROUNDUP}" target="_blank"
 rel="noopener">Formula1.com Friday team report, 4 December 2026</a>
 (Pirelli's Simone Berra).</p>
+"""
+
+
+def _fp2_long_run_analysis():
+    return f"""
+<h2 class="sec">Published FP2 soft-run averages</h2>
+<p>PaddockIntel's revised OpenF1-based sample excludes out-laps, in-laps and
+laps deleted for track limits. These are secondary-source averages from runs
+of different lengths, not a degradation curve or a controlled pace comparison;
+fuel loads are unpublished, so they are not a race forecast.</p>
+<div class="table-wrap"><table class="data compact">
+<thead><tr><th>Driver</th><th>Compound</th><th>Valid laps</th><th>Average</th></tr></thead>
+<tbody>
+<tr><td>Max Verstappen</td><td>Soft</td><td>9</td><td>1:29.532</td></tr>
+<tr><td>Lando Norris</td><td>Soft</td><td>13</td><td>1:29.806</td></tr>
+<tr><td>George Russell</td><td>Soft</td><td>8</td><td>1:30.164</td></tr>
+<tr><td>Lewis Hamilton</td><td>Soft</td><td>9</td><td>1:30.759</td></tr>
+</tbody></table></div>
+<p class="src">Source and method: <a href="{PADDOCKINTEL_FP2_LONG_RUN}"
+target="_blank" rel="noopener">PaddockIntel's Abu Dhabi FP2 analysis</a>,
+updated after FIA Document 28.</p>
 """
 
 
@@ -577,7 +602,9 @@ later FIA parts-use or decision documents before drawing those conclusions.
         if tyre_pending not in pages["tyres"]["body"]:
             raise ValueError("Could not locate Abu Dhabi's Friday tyre placeholder")
         pages["tyres"]["body"] = pages["tyres"]["body"].replace(
-            tyre_pending, _friday_tyre_wear_review(), 1
+            tyre_pending,
+            _friday_tyre_wear_review() + _fp2_long_run_analysis(),
+            1,
         )
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
