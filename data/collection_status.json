@@ -1,32 +1,32 @@
 {
   "calendar": {
     "outcome": "success",
-    "gp": "qatar",
-    "checked_at": "2026-12-04T01:21:11.102587+00:00"
+    "gp": "",
+    "checked_at": "2026-12-04T01:31:28.546437+00:00"
   },
   "enrichment": {
     "outcome": "success",
-    "gp": "qatar",
-    "checked_at": "2026-12-04T01:21:11.102587+00:00"
+    "gp": "",
+    "checked_at": "2026-12-04T01:31:28.546437+00:00"
   },
   "fia_media": {
     "outcome": "success",
-    "gp": "qatar",
-    "checked_at": "2026-12-04T01:21:11.102587+00:00"
+    "gp": "",
+    "checked_at": "2026-12-04T01:31:28.546437+00:00"
   },
   "race_tyres": {
-    "outcome": "failure",
-    "gp": "qatar",
-    "checked_at": "2026-12-04T01:21:11.102587+00:00"
+    "outcome": "success",
+    "gp": "",
+    "checked_at": "2026-12-04T01:31:28.546437+00:00"
   },
   "session_results": {
     "outcome": "success",
-    "gp": "qatar",
-    "checked_at": "2026-12-04T01:21:11.102587+00:00"
+    "gp": "",
+    "checked_at": "2026-12-04T01:31:28.546437+00:00"
   },
   "standings": {
     "outcome": "success",
-    "gp": "qatar",
-    "checked_at": "2026-12-04T01:21:11.102587+00:00"
+    "gp": "",
+    "checked_at": "2026-12-04T01:31:28.546437+00:00"
   }
 }
