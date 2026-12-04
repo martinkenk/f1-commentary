@@ -192,9 +192,11 @@ class GPParityTests(unittest.TestCase):
             "Haas hold the P7 tie-break through Bearman’s China P5", item["summary"]
         )
         self.assertIn(
-            "Audi need at least P8 with Haas outside the top ten", item["summary"]
+            "an Audi P8 (4 points) and Haas P10 (1 point)", item["summary"]
         )
+        self.assertIn("P10 is sufficient under these points values", item["summary"])
         self.assertIn(content_abu_dhabi.HAAS_AUDI_P7_REPORT, sources)
+        self.assertIn(content_abu_dhabi.QATAR_RACE_RESULT, sources)
         uae = next(
             ctx for ctx in build.season_gps()
             if ctx["dir"] == "united-arab-emirates"
@@ -203,10 +205,30 @@ class GPParityTests(unittest.TestCase):
         pages = content_abu_dhabi.build_pages(uae, self.env)
         for surface in ("teams", "notes"):
             self.assertIn("Bearman", pages[surface]["body"])
-            self.assertIn("at least P8", pages[surface]["body"])
+            self.assertIn("P8 (4 points)", pages[surface]["body"])
+            self.assertIn("P10 (1 point)", pages[surface]["body"])
             self.assertIn(
                 content_abu_dhabi.HAAS_AUDI_P7_REPORT, pages[surface]["body"]
             )
+
+    def test_abu_dhabi_friday_reliability_reports_new_racing_bulls_failures(self):
+        uae = next(
+            ctx for ctx in build.season_gps()
+            if ctx["dir"] == "united-arab-emirates"
+        )
+        uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(uae, self.env)
+        for surface in ("teams", "reliability", "powerunit", "notes"):
+            self.assertIn(
+                content_abu_dhabi.RACING_BULLS_FRIDAY_REPORT,
+                pages[surface]["body"],
+            )
+        self.assertIn("seven laps in FP2", pages["reliability"]["body"])
+        self.assertIn("No official Race classification", pages["reliability"]["body"])
+        self.assertIn(
+            "regulated PU elements were replaced",
+            pages["powerunit"]["body"],
+        )
 
     def test_abu_dhabi_driver_p3_briefing_does_not_overattribute_threshold(self):
         briefing = json.loads(

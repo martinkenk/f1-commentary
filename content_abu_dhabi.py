@@ -1,7 +1,7 @@
 """Source-reviewed team watch for the 2026 Abu Dhabi season finale."""
 import content_generic
 from circuits import F1_ABU_DHABI_CIRCUIT_GUIDE
-from f1lib import card, render_penalties
+from f1lib import card, render_penalties, render_reliability
 from upgrade_render import render_submissions
 
 
@@ -13,6 +13,7 @@ F1_ABU_DHABI_NEED_TO_KNOW = (
 )
 TEAM_STANDINGS = "https://www.formula1.com/en/results/2026/team"
 DRIVER_STANDINGS = "https://www.formula1.com/en/results/2026/drivers"
+QATAR_RACE_RESULT = "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
 ABU_DHABI_SCHEDULE = (
     "https://www.formula1.com/en/latest/article/"
     "formula-1-etihad-airways-abu-dhabi-grand-prix-2026."
@@ -33,6 +34,11 @@ FP2_REPORT = (
     "https://www.formula1.com/en/latest/article/"
     "fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-"
     "grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+)
+RACING_BULLS_FRIDAY_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-"
+    "in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd"
 )
 FIA_FP2_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
@@ -532,6 +538,15 @@ Technical Regulations; these are checks, not a breach or penalty.
 <a href="{FIA_FP1_FP2_SCRUTINEERING}#page=1" target="_blank"
 rel="noopener">Original FIA Document 25, pages 1–4</a>.</p>
 """
+    pages["powerunit"]["body"] += f"""
+<h2 class="sec">Team-reported Friday power-unit change</h2>
+<p>Racing Bulls Team Principal Alan Permane said Liam Lawson's power unit was
+changed after FP1 so he could run in FP2. The report does not identify which
+regulated PU elements were replaced or establish a sporting penalty; check any
+later FIA parts-use or decision documents before drawing those conclusions.
+<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a> ·
+<a href="{FIA_PU_ELEMENTS_USED}#page=2">FIA Document 10, page 2</a>.</p>
+"""
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
@@ -736,12 +751,16 @@ The pre-session report does not verify what was run in practice.
         f'Verstappen hopes Red Bull can be more in the fight after Qatar; this is '
         f'his final race with engineer Gianpiero Lambiase. Hamilton called Ferrari’s '
         f'Qatar hold-station order a good decision, not a regular plan. Haas hold '
-        f'the P7 tie-break over Audi via Bearman’s China P5; Audi need at least P8 '
-        f'with Haas outside the top ten to take the place. '
+        f'the P7 tie-break over Audi via Bearman’s China P5. With a two-point gap, '
+        f'Audi scoring P8 (4 points) while Haas finish P10 (1 point) would put Audi '
+        f'a point ahead; a points tie keeps Haas ahead. Formula1.com’s linked preview '
+        f'says Haas must be outside the top ten, but P10 is sufficient under these '
+        f'points values. '
         f'<a href="{VERSTAPPEN_ABU_DHABI}">Formula1.com on Verstappen</a> · '
         f'<a href="{HAMILTON_TEAM_ORDERS}">Formula1.com on Hamilton</a> · '
         f'<a href="{HAAS_AUDI_P7_REPORT}">Formula1.com on the Haas–Audi P7 tie-break</a> · '
         f'<a href="{TEAM_STANDINGS}">official team standings</a> · '
+        f'<a href="{QATAR_RACE_RESULT}">official race points for P8/P10</a> · '
         f'<a href="{DRIVER_STANDINGS}">official driver standings</a>.</div>'
         '<div class="callout accent"><strong>FIA tyre check:</strong> '
         'the event prescription now confirms slick, intermediate and wet limits; '
@@ -833,11 +852,14 @@ seventh. One non-Sprint Grand Prix remains, with up to 43 points available to
 a team; Alpine can still catch Racing Bulls. Audi's Gabriel Bortoleto scored
 the final point in Qatar; Haas's Oliver Bearman finished 11th and attributed
 the lost chance to strategy. Haas hold the P7 tie-break through Bearman's China
-P5, so Audi need at least P8 with Haas outside the top ten to take seventh.
+P5. With a two-point deficit, an Audi P8 (4 points) and Haas P10 (1 point)
+would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's
+preview says Haas must be outside the top ten, but P10 is sufficient.
 <a href="{TEAM_STANDINGS}">Official Teams' standings</a> ·
 <a href="{AUDI_REPORT}">Formula1.com on Bortoleto</a> ·
 <a href="{HAAS_REPORT}">Formula1.com on Bearman</a> ·
 <a href="{HAAS_AUDI_P7_REPORT}">Formula1.com on the P7 tie-break, 4 December</a> ·
+<a href="{QATAR_RACE_RESULT}">official 2026 race points for P8/P10</a> ·
 <a href="{ABU_DHABI_SCHEDULE}">official Abu Dhabi timetable</a> ·
 <a href="{CONSTRUCTORS_GUIDE}">Constructors' scoring guide</a>.</p>
 <p>Haas (31), Audi (29), Williams (16), Aston Martin (7) and Cadillac (0)
@@ -886,6 +908,18 @@ Hulkenberg at Turn 4. These are stewarding outcomes, not grid penalties.
         "bi-wrench",
         "accent",
     ) + pages["teams"]["body"]
+    pages["teams"]["body"] = card(
+        "Racing Bulls' difficult Friday",
+        f"""<p>Team Principal Alan Permane said the team changed Liam Lawson's
+power unit after FP1 so he could run in FP2. A gearbox change for Arvid Lindblad
+was followed by another gearbox problem; Permane also reported a rare rear
+suspension-part failure. Lindblad managed seven laps in FP2. These are
+team-reported faults; the report does not identify Lawson's replaced PU
+elements or establish a grid penalty.
+<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a>.</p>""",
+        "bi-wrench",
+        "accent",
+    ) + pages["teams"]["body"]
     pages["notes"]["body"] = (
         f'<div class="callout accent"><strong>Latest completed session — FP2:</strong> '
         f'Lando Norris topped the FIA classification in 1:25.178, 0.141s ahead of '
@@ -919,6 +953,12 @@ Hulkenberg at Turn 4. These are stewarding outcomes, not grid penalties.
         f'a breach or penalty. '
         f'<a href="{FIA_FP1_FP2_SCRUTINEERING}#page=1">Original report, pages 1–4</a> · '
         f'<a href="powerunit.html">Full technical context</a>.</div>'
+        f'<div class="callout accent"><strong>Racing Bulls Friday reliability:</strong> '
+        f'Permane reported a Lawson power-unit change after FP1, a gearbox problem '
+        f'and a separate rear-suspension-part failure affecting Lindblad; he managed '
+        f'seven FP2 laps. The team report does not identify the replaced PU elements '
+        f'or establish a penalty. '
+        f'<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a>.</div>'
         f'<div class="callout accent"><strong>Pre-session FP1 plans:</strong> Aston Martin '
         f'announced Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll said '
         f'he expected to be fit after his Qatar back issue. The Race reported Fred '
@@ -942,4 +982,21 @@ Hulkenberg at Turn 4. These are stewarding outcomes, not grid penalties.
         f'<a href="{FIA_CAR_DISPLAY_PROCEDURE}#page=2">Original FIA notice, page 2</a>.</div>'
         + pages["notes"]["body"]
     )
+    practice_reliability = f"""
+<h2 class="sec">Friday practice reliability</h2>
+<p>Racing Bulls Team Principal Alan Permane said Liam Lawson's power unit was
+changed after FP1. The team also changed Arvid Lindblad's gearbox before FP2,
+then encountered another gearbox problem and a separate rear-suspension-part
+failure; Lindblad managed seven laps in FP2. These are team-reported faults.
+The report does not identify the replaced PU elements or establish a sporting
+penalty; check later FIA parts-use and decision documents before drawing those
+conclusions.
+<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a>.</p>
+"""
+    pages["reliability"] = {
+        "kicker": "Reliability & Pits",
+        "title": "Reliability & Pit Stops",
+        "sub": "Friday practice issues are separated from official race retirements and confirmed failures.",
+        "body": render_reliability(ctx, intro_html=practice_reliability),
+    }
     return pages

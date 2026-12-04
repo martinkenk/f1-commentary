@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-04T16:50:01Z",
+  "reviewed_at": "2026-12-04T18:02:28Z",
   "expires_at": "2026-12-05T08:30:00Z",
   "through_session": "Practice 2",
   "feed_fingerprint": "b77fbb0bb15e29d8503f449fbcfa520dc0f44b3231fc9975b6184fbae86641be",
@@ -8,8 +8,8 @@
       "topic": "FP2 classification",
       "title": "Norris leads Verstappen and Russell in Abu Dhabi FP2",
       "date": "2026-12-04",
-      "summary": "Lando Norris topped the more representative twilight session in 1:25.178, 0.141s ahead of Max Verstappen. George Russell was third at +0.592s; he said Mercedes expected a difficult weekend and was using split car specifications for data gathering. Oscar Piastri finished seventh after a lap that would have put him third was deleted for exceeding track limits; he said the potential was there and he felt comfortable. Formula1.com also reports a sudden loss of power for Lance Stroll; it identifies no cause.",
-      "why_it_matters": "The FP2 order provides the first practice comparison in representative conditions, but is not a qualifying or race prediction.",
+      "summary": "Lando Norris topped the more representative twilight session in 1:25.178, 0.141s ahead of Max Verstappen. George Russell was third at +0.592s; he said Mercedes expected a difficult weekend and was using split car specifications for data gathering. Oscar Piastri finished seventh after a lap that would have put him third was deleted for exceeding track limits; he said the potential was there and he felt comfortable. Formula1.com reports a sudden loss of power for Lance Stroll, without an established cause. In a separate Friday report, Racing Bulls principal Alan Permane said Lawson's power unit was changed after FP1; a gearbox problem and a separate rear-suspension-part failure affected Lindblad, who managed seven FP2 laps. That team account does not identify Lawson's replaced PU elements or establish a penalty.",
+      "why_it_matters": "The FP2 order is not a qualifying prediction, while the team-reported Friday faults make Saturday running important; do not infer a PU-element allocation or penalty.",
       "sources": [
         {
           "label": "Formula1.com FP2 report",
@@ -30,6 +30,10 @@
         {
           "label": "Formula1.com: Piastri on McLaren's Abu Dhabi pace",
           "url": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN"
+        },
+        {
+          "label": "Formula1.com: Racing Bulls' Friday problems",
+          "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd"
         }
       ]
     },
@@ -79,8 +83,8 @@
       "topic": "Constructors' standings",
       "title": "Three Constructors' positions remain open after Qatar",
       "date": "2026-12-04",
-      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5, so Audi need at least P8 with Haas outside the top ten to take the place.",
-      "why_it_matters": "Third and fifth remain mathematically open, while Haas hold the P7 tie-break over Audi.",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values.",
+      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams' standings",
@@ -93,6 +97,10 @@
         {
           "label": "Formula1.com: Hadjar on Red Bull's P3 fight with McLaren, 4 December",
           "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U"
+        },
+        {
+          "label": "Formula1.com official Qatar race result (2026 P8/P10 points)",
+          "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },
