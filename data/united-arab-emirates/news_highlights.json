@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-04T14:43:27Z",
-  "expires_at": "2026-12-05T09:30:00Z",
+  "reviewed_at": "2026-12-04T16:44:04Z",
+  "expires_at": "2026-12-05T08:30:00Z",
   "through_session": "Practice 2",
-  "feed_fingerprint": "d3261ed2d2751a6c6d76fe613ac6fb4ec37fe4136ef6f29e5adeb9ff7042c87d",
+  "feed_fingerprint": "b77fbb0bb15e29d8503f449fbcfa520dc0f44b3231fc9975b6184fbae86641be",
   "items": [
     {
       "topic": "FP2 classification",
       "title": "Norris leads Verstappen and Russell in Abu Dhabi FP2",
       "date": "2026-12-04",
-      "summary": "Lando Norris topped the more representative twilight session in 1:25.178, 0.141s ahead of Max Verstappen. George Russell was third at +0.592s; all 22 race entrants appear in the FIA classification. Formula1.com also reports a sudden loss of power for Lance Stroll; no cause is identified.",
+      "summary": "Lando Norris topped the more representative twilight session in 1:25.178, 0.141s ahead of Max Verstappen. George Russell was third at +0.592s; he said Mercedes expected a difficult weekend and was using split car specifications for data gathering. Oscar Piastri finished seventh after a lap that would have put him third was deleted for exceeding track limits; he said the potential was there and he felt comfortable. Formula1.com also reports a sudden loss of power for Lance Stroll; it identifies no cause.",
       "why_it_matters": "The FP2 order provides the first practice comparison in representative conditions, but is not a qualifying or race prediction.",
       "sources": [
         {
@@ -22,35 +22,35 @@
         {
           "label": "FIA Document 22, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com: Russell on Mercedes' Abu Dhabi challenge",
+          "url": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK"
+        },
+        {
+          "label": "Formula1.com: Piastri on McLaren's Abu Dhabi pace",
+          "url": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN"
         }
       ]
     },
     {
       "topic": "FP2 stewarding",
-      "title": "Four FIA summons cover two alleged FP2 impeding incidents",
+      "title": "Gasly and Stroll receive driving reprimands for FP2 impeding incidents",
       "date": "2026-12-04",
-      "summary": "Documents 18–21 summon Pierre Gasly and Nico Hulkenberg concerning an alleged Turn 4 incident involving cars 10 and 27, and Oscar Piastri and Lance Stroll concerning an alleged Turn 2 incident involving cars 81 and 18. At the 14:41:55 UTC FIA listing check, the documents remained summons; no subsequent decisions were listed.",
-      "why_it_matters": "A summons is not a finding or penalty. Keep the two incidents and their alleged direction distinct pending any published steward decision.",
+      "summary": "FIA Documents 26 and 27 record that Pierre Gasly unnecessarily impeded Nico Hulkenberg at Turn 4 and received his first driving reprimand of the season; Lance Stroll unnecessarily impeded Oscar Piastri after Turn 2 and received his second. The decisions describe the reviewed incidents and reprimands; neither is a grid penalty.",
+      "why_it_matters": "The two FP2 hearings now have published outcomes, replacing the earlier summons-only status. Keep both reprimands distinct from grid penalties and do not infer a further sanction.",
       "sources": [
         {
           "label": "FIA Abu Dhabi document listing",
           "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
         },
         {
-          "label": "FIA Document 18 — Pierre Gasly summons",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_10_-_alleged_impeding_of_car_27.pdf"
+          "label": "FIA Document 26 — Pierre Gasly, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf#page=1"
         },
         {
-          "label": "FIA Document 19 — Nico Hulkenberg summons",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_27_-_alleged_impeding_by_car_10.pdf"
-        },
-        {
-          "label": "FIA Document 20 — Oscar Piastri summons",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_81_-_alleged_impeding_by_car_18.pdf"
-        },
-        {
-          "label": "FIA Document 21 — Lance Stroll summons",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_18_-_alleged_impeding_of_car_81.pdf"
+          "label": "FIA Document 27 — Lance Stroll, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf#page=1"
         }
       ]
     },

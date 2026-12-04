@@ -562,6 +562,11 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("A3 90/140 m after T5", pages["notes"]["body"])
         self.assertIn("A4 70 m after T8 entry/50 m after T8", pages["notes"]["body"])
         self.assertIn("FIA power-unit map, Document 9 V2", pages["notes"]["body"])
+        self.assertIn("FP1 and FP2 technical checks — FIA Document 25",
+                      pages["powerunit"]["body"])
+        self.assertIn("All listed items complied", pages["powerunit"]["body"])
+        self.assertIn(content_abu_dhabi.FIA_FP1_FP2_SCRUTINEERING + "#page=1",
+                      pages["powerunit"]["body"])
         self.assertIn("Finale storylines", pages["notes"]["body"])
         self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI,
                       pages["notes"]["body"])
@@ -630,6 +635,22 @@ class GPParityTests(unittest.TestCase):
             "sudden loss of power",
             " ".join(pages["teams"]["body"].split()),
         )
+        self.assertIn("second driving reprimand", pages["teams"]["body"])
+        self.assertIn("88 entries", pages["penalties"]["body"])
+        self.assertIn("four entries through a double-waved-yellow sector",
+                      pages["penalties"]["body"])
+        powerunit = " ".join(pages["powerunit"]["body"].split())
+        self.assertIn("fuel and engine-oil samples were taken from car", powerunit)
+        self.assertIn("car 77", powerunit)
+        self.assertIn("car 14", powerunit)
+        self.assertIn("car 16 was weighed", powerunit)
+        for source in (
+            content_abu_dhabi.FIA_FP2_DOUBLE_YELLOW,
+            content_abu_dhabi.FIA_FP2_DELETED_LAPS,
+            content_abu_dhabi.FIA_FP2_GASLY_DECISION,
+            content_abu_dhabi.FIA_FP2_STROLL_DECISION,
+        ):
+            self.assertIn(source, pages["penalties"]["body"])
         for source in (
             content_abu_dhabi.FIA_SUMMONS_GASLY,
             content_abu_dhabi.FIA_SUMMONS_HULKENBERG,
@@ -653,17 +674,17 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_abu_dhabi.FIA_FP2_CLASSIFICATION + "#page=2", fp2_sources)
         self.assertIn("1:25.178", fp2["summary"])
         self.assertIn("Lance Stroll", fp2["summary"])
-        summons = next(
+        stewarding = next(
             item for item in briefing["items"] if item["topic"] == "FP2 stewarding"
         )
-        self.assertIn("no subsequent decisions were listed", summons["summary"])
-        self.assertIn("not a finding or penalty", summons["why_it_matters"])
+        self.assertIn("first driving reprimand", stewarding["summary"])
+        self.assertIn("second", stewarding["summary"])
+        self.assertIn("replacing the earlier summons-only status",
+                      stewarding["why_it_matters"])
         self.assertTrue({
-            content_abu_dhabi.FIA_SUMMONS_GASLY,
-            content_abu_dhabi.FIA_SUMMONS_HULKENBERG,
-            content_abu_dhabi.FIA_SUMMONS_PIASTRI,
-            content_abu_dhabi.FIA_SUMMONS_STROLL,
-        }.issubset({source["url"] for source in summons["sources"]}))
+            content_abu_dhabi.FIA_FP2_GASLY_DECISION + "#page=1",
+            content_abu_dhabi.FIA_FP2_STROLL_DECISION + "#page=1",
+        }.issubset({source["url"] for source in stewarding["sources"]}))
         championship = next(
             item for item in briefing["items"] if item["topic"] == "Championships settled"
         )
@@ -711,6 +732,11 @@ class GPParityTests(unittest.TestCase):
             (content_abu_dhabi.FIA_SUMMONS_HULKENBERG, [1]),
             (content_abu_dhabi.FIA_SUMMONS_PIASTRI, [1]),
             (content_abu_dhabi.FIA_SUMMONS_STROLL, [1]),
+            (content_abu_dhabi.FIA_FP2_DOUBLE_YELLOW, [2]),
+            (content_abu_dhabi.FIA_FP2_DELETED_LAPS, [2, 3, 4, 5]),
+            (content_abu_dhabi.FIA_FP2_GASLY_DECISION, [1, 2]),
+            (content_abu_dhabi.FIA_FP2_STROLL_DECISION, [1, 2]),
+            (content_abu_dhabi.FIA_FP1_FP2_SCRUTINEERING, [1, 2, 3, 4]),
         ):
             document = next(doc for doc in media["documents"] if doc["url"] == source)
             self.assertEqual(review["fia_sha256"][source], document["sha256"])

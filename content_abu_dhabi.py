@@ -62,6 +62,26 @@ FIA_FP1_DELETED_LAPS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf"
 )
+FIA_FP2_DOUBLE_YELLOW = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times_-_double_yellow_flags.pdf"
+)
+FIA_FP2_DELETED_LAPS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf"
+)
+FIA_FP2_GASLY_DECISION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf"
+)
+FIA_FP2_STROLL_DECISION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf"
+)
+FIA_FP1_FP2_SCRUTINEERING = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_fp1_and_fp2_scrutineering.pdf"
+)
 MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
@@ -500,6 +520,18 @@ def build_pages(ctx, env):
         "a Saturday-to-Sunday speed difference.",
         1,
     )
+    pages["powerunit"]["body"] += f"""
+<h2 class="sec">FP1 and FP2 technical checks — FIA Document 25</h2>
+<p>The Technical Delegate reports tyre-pressure checks on all cars in both
+sessions, followed by checks of fuel, engine, energy-recovery, control and
+software systems. After FP1, fuel and engine-oil samples were taken from car
+77. After FP2, car 16 was weighed and fuel and engine-oil samples were taken
+from car 14; the report says those samples matched approved references and
+remained within permitted limits. All listed items complied with the 2026
+Technical Regulations; these are checks, not a breach or penalty.
+<a href="{FIA_FP1_FP2_SCRUTINEERING}#page=1" target="_blank"
+rel="noopener">Original FIA Document 25, pages 1–4</a>.</p>
+"""
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()
     pages["schedule"]["body"] = (
         _fia_visa_summary()
@@ -757,14 +789,25 @@ and delete the lap times shown. The page-specific source images remain in the
 reader attached to the single sortable ruling row below.
 <a href="{FIA_FP1_DELETED_LAPS}#page=2" target="_blank" rel="noopener">
 Original FIA Document 17, pages 2–3</a>.</div>
-<div class="callout accent"><strong>FP2 summons — FIA Documents 18–21:</strong>
-the stewards summoned Gasly and Hulkenberg over an alleged Turn 4 impeding
-incident, and Piastri and Stroll over an alleged Turn 2 incident. A summons is
-not a finding or penalty; check the current FIA listing for subsequent decisions.
+<div class="callout accent"><strong>FP2 impeding decisions — FIA Documents 26 and 27:</strong>
+Pierre Gasly received his first driving reprimand of the season for unnecessarily
+impeding car 27 at Turn 4; Lance Stroll received his second for impeding car 81
+after Turn 2. Both decisions are reprimands, not grid penalties. The sortable
+rows below keep each original decision reader with its ruling.
+<a href="{FIA_FP2_GASLY_DECISION}#page=1" target="_blank" rel="noopener">Doc 26</a> ·
+<a href="{FIA_FP2_STROLL_DECISION}#page=1" target="_blank" rel="noopener">Doc 27</a>.
+Documents 18–21 are the original summons and remain available for context:
 <a href="{FIA_SUMMONS_GASLY}#page=1" target="_blank" rel="noopener">Doc 18</a> ·
 <a href="{FIA_SUMMONS_HULKENBERG}#page=1" target="_blank" rel="noopener">Doc 19</a> ·
 <a href="{FIA_SUMMONS_PIASTRI}#page=1" target="_blank" rel="noopener">Doc 20</a> ·
 <a href="{FIA_SUMMONS_STROLL}#page=1" target="_blank" rel="noopener">Doc 21</a>.</div>
+<div class="callout accent"><strong>FP2 lap-time deletions — FIA Documents 24 and 28:</strong>
+Document 24 lists four entries through a double-waved-yellow sector. Document 28
+lists 88 entries involving 19 drivers at Turns 1, 2, 4, 5, 7, 10, 11 and 16.
+The stewards ordered deletion of the listed lap times; these are not additional
+grid or race penalties. The complete page images remain with each sortable row.
+<a href="{FIA_FP2_DOUBLE_YELLOW}#page=2" target="_blank" rel="noopener">Doc 24, page 2</a> ·
+<a href="{FIA_FP2_DELETED_LAPS}#page=2" target="_blank" rel="noopener">Doc 28, pages 2–4</a>.</div>
 """
     pages["penalties"] = {
         "kicker": "Stewards",
@@ -828,12 +871,14 @@ Hadjar remained the race driver. <a href="{RED_BULL_FP1}">Red Bull announcement<
     pages["teams"]["body"] = card(
         "FP2 reliability watch",
         f"""<p>Formula1.com's FP2 report says Lance Stroll suffered a sudden loss
-of power late in the session. It does not identify a cause or report a resulting
-penalty; the FIA separately summoned Stroll and Oscar Piastri over an alleged
-Turn 2 impeding incident. FIA summons are not findings.
+of power late in the session and does not identify its cause. FIA Document 27
+separately records a throttle issue after Turn 1 during the Turn 2 incident;
+Stroll received his second driving reprimand of the season for impeding Oscar
+Piastri. Pierre Gasly received his first driving reprimand for impeding Nico
+Hulkenberg at Turn 4. These are stewarding outcomes, not grid penalties.
 <a href="{FP2_REPORT}">Formula1.com FP2 report</a> ·
-<a href="{FIA_SUMMONS_STROLL}">FIA Document 21</a> ·
-<a href="{FIA_SUMMONS_PIASTRI}">FIA Document 20</a>.</p>
+<a href="{FIA_FP2_STROLL_DECISION}">FIA Document 27</a> ·
+<a href="{FIA_FP2_GASLY_DECISION}">FIA Document 26</a>.</p>
 <p>Rafael Camara's FP1 running was restricted by a fluid leak; he completed
 30 laps in FP2 and was classified 16th.
 <a href="{FP2_REPORT}">Formula1.com FP2 report</a> ·
@@ -850,16 +895,30 @@ Turn 2 impeding incident. FIA summons are not findings.
         f'<a href="{FIA_FP2_CLASSIFICATION}#page=2">FIA Document 22, page 2</a> · '
         f'<a href="{FP2_REPORT}">Formula1.com report</a>.</div>'
         f'<div class="callout accent"><strong>FP2 reliability and stewarding:</strong> '
-        f'Formula1.com reports a sudden loss of power for Lance Stroll; its report '
-        f'does not give a cause. FIA Documents 18–21 summon Pierre Gasly and Nico '
-        f'Hulkenberg over an alleged Turn 4 impeding incident, and Oscar Piastri '
-        f'and Lance Stroll over an alleged Turn 2 incident. At the 14:41:55 UTC FIA '
-        f'listing check, these were summons, not findings or penalties. '
+        f'Formula1.com reports a sudden loss of power for Lance Stroll but gives '
+        f'no cause. FIA Document 27 separately records a throttle issue after '
+        f'Turn 1 during the Turn 2 incident; Stroll received his second driving '
+        f'reprimand of the season for impeding Oscar Piastri. Document 26 gives '
+        f'Pierre Gasly his first driving reprimand for impeding Nico Hulkenberg '
+        f'at Turn 4. These are reprimands, not grid penalties. '
         f'<a href="{FP2_REPORT}">FP2 report</a> · '
-        f'<a href="{FIA_SUMMONS_GASLY}">Doc 18</a> · '
-        f'<a href="{FIA_SUMMONS_HULKENBERG}">Doc 19</a> · '
-        f'<a href="{FIA_SUMMONS_PIASTRI}">Doc 20</a> · '
-        f'<a href="{FIA_SUMMONS_STROLL}">Doc 21</a>.</div>'
+        f'<a href="{FIA_FP2_GASLY_DECISION}">Doc 26</a> · '
+        f'<a href="{FIA_FP2_STROLL_DECISION}">Doc 27</a>.</div>'
+        f'<div class="callout accent"><strong>FP2 lap-time deletions:</strong> '
+        f'Document 24 lists four entries through a double-waved-yellow sector; '
+        f'Document 28 lists 88 entries at Turns 1, 2, 4, 5, 7, 10, 11 and 16. '
+        f'The stewards ordered deletion of the listed laps. '
+        f'<a href="{FIA_FP2_DOUBLE_YELLOW}#page=2">Doc 24, page 2</a> · '
+        f'<a href="{FIA_FP2_DELETED_LAPS}#page=2">Doc 28, pages 2–4</a> · '
+        f'<a href="penalties.html">Sortable source-linked rows</a>.</div>'
+        f'<div class="callout accent"><strong>FP1/FP2 technical checks — FIA Document 25:</strong> '
+        f'the Technical Delegate reports all listed items compliant. Car 77 '
+        f'supplied fuel and engine-oil samples after FP1; car 16 was weighed and '
+        f'car 14 supplied samples after FP2. The car 14 samples matched approved '
+        f'references and remained within permitted limits. These are checks, not '
+        f'a breach or penalty. '
+        f'<a href="{FIA_FP1_FP2_SCRUTINEERING}#page=1">Original report, pages 1–4</a> · '
+        f'<a href="powerunit.html">Full technical context</a>.</div>'
         f'<div class="callout accent"><strong>Pre-session FP1 plans:</strong> Aston Martin '
         f'announced Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll said '
         f'he expected to be fit after his Qatar back issue. The Race reported Fred '
