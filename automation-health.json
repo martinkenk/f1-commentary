@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T11:45:12.907262+00:00",
-  "run_id": "47327252723",
-  "refresh_key": "",
-  "refresh_mode": "",
-  "collection_gp": "",
+  "generated_at": "2026-12-04T12:03:19.481587+00:00",
+  "run_id": "47330178254",
+  "refresh_key": "20261204T120000Z",
+  "refresh_mode": "pre-session",
+  "collection_gp": "united-arab-emirates",
   "collection": {
     "calendar": "success",
     "enrichment": "success",
@@ -15,33 +15,33 @@
   "last_collection_checks": {
     "calendar": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T11:42:52.737669+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T12:01:03.168176+00:00"
     },
     "enrichment": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T11:42:52.737669+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T12:01:03.168176+00:00"
     },
     "fia_media": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T11:42:52.737669+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T12:01:03.168176+00:00"
     },
     "race_tyres": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T11:42:52.737669+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T12:01:03.168176+00:00"
     },
     "session_results": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T11:42:52.737669+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T12:01:03.168176+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-04T11:42:52.737669+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-04T12:01:03.168176+00:00"
     }
   },
   "events": {
@@ -505,11 +505,11 @@
       "sessions": {
         "Practice 1": {
           "digest": "0d2c2d520e4fd48a194dcf6dd2a44790f809c9a667a9b3fb1d82c0724b282ca8",
-          "fetched_at": "2026-12-04T11:42:51+00:00",
+          "fetched_at": "2026-12-04T12:01:02+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-12-04T11:42:51+00:00"
+      "results_checked_at": "2026-12-04T12:01:02+00:00"
     }
   },
   "findings": []
