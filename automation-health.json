@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-05T18:27:34.404604+00:00",
-  "run_id": "47553232436",
-  "refresh_key": "",
-  "refresh_mode": "",
-  "collection_gp": "",
+  "generated_at": "2026-12-05T18:52:47.726311+00:00",
+  "run_id": "47555936419",
+  "refresh_key": "20261205T184900Z",
+  "refresh_mode": "results",
+  "collection_gp": "united-arab-emirates",
   "collection": {
-    "calendar": "success",
-    "enrichment": "success",
-    "fia_media": "success",
-    "race_tyres": "success",
-    "session_results": "failure",
+    "calendar": "skipped",
+    "enrichment": "skipped",
+    "fia_media": "skipped",
+    "race_tyres": "skipped",
+    "session_results": "success",
     "standings": "success"
   },
   "last_collection_checks": {
@@ -34,14 +34,14 @@
       "checked_at": "2026-12-05T18:25:16.215022+00:00"
     },
     "session_results": {
-      "outcome": "failure",
-      "gp": "",
-      "checked_at": "2026-12-05T18:25:16.215022+00:00"
+      "outcome": "success",
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T18:50:42.960975+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T18:25:16.215022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T18:50:42.960975+00:00"
     }
   },
   "events": {
@@ -505,48 +505,38 @@
       "sessions": {
         "Practice 1": {
           "digest": "0d2c2d520e4fd48a194dcf6dd2a44790f809c9a667a9b3fb1d82c0724b282ca8",
-          "fetched_at": "2026-12-05T18:25:13+00:00",
+          "fetched_at": "2026-12-05T18:50:42+00:00",
           "retained": false
         },
         "Practice 2": {
           "digest": "4fa8f4ecb7cd379b63bf31e813c9747e3a782504d1081708d2236f46f73477cf",
-          "fetched_at": "2026-12-05T18:25:13+00:00",
+          "fetched_at": "2026-12-05T18:50:42+00:00",
           "retained": false
         },
         "Practice 3": {
           "digest": "a320bf408a85736fc0c893907aebd34d1d8e67befde2285a3bb6a7e3eaadf531",
-          "fetched_at": "2026-12-05T18:25:13+00:00",
+          "fetched_at": "2026-12-05T18:50:42+00:00",
           "retained": false
         },
         "Qualifying": {
           "digest": "adfd95d9c0b0b4eaa5c4043ad84176e45f819b13a5d90dc2462c60d5430eed78",
-          "fetched_at": "2026-12-05T18:25:13+00:00",
+          "fetched_at": "2026-12-05T18:50:42+00:00",
+          "retained": false
+        },
+        "Starting Grid": {
+          "digest": "58074d2f9ea5709825ed522fb537a87d5fd989e660367b815edcc577f79e26f9",
+          "fetched_at": "2026-12-05T18:50:42+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-12-05T18:25:13+00:00"
+      "results_checked_at": "2026-12-05T18:50:42+00:00"
     }
   },
   "findings": [
     {
       "gp": "united-arab-emirates",
-      "kind": "results",
-      "message": "Starting Grid overdue since 2026-12-05T19:15:00+04:00"
-    },
-    {
-      "gp": "united-arab-emirates",
-      "kind": "source_error",
-      "message": "Starting Grid: Official classification table is not published"
-    },
-    {
-      "gp": "united-arab-emirates",
       "kind": "expected_source",
       "message": "Race tyre inventory/strategy due for source review; collection: not_found"
-    },
-    {
-      "gp": "collection",
-      "kind": "source_error",
-      "message": "session_results collector failed; retained data is not fresh"
     }
   ]
 }
