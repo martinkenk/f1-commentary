@@ -5,11 +5,11 @@
   "feed_fingerprint": "b77fbb0bb15e29d8503f449fbcfa520dc0f44b3231fc9975b6184fbae86641be",
   "items": [
     {
-      "topic": "Practice 3 status",
-      "title": "Formula1.com opens live coverage for Abu Dhabi FP3",
+      "topic": "FP2 classification",
+      "title": "Formula1.com opens FP3 live coverage; Norris leads the latest completed classification",
       "date": "2026-12-05",
-      "summary": "Formula1.com opened a live coverage thread at 10:15 UTC for Saturday's final practice. The official FP3 results page still reports no results available; FP2 remains the latest published classification, with Norris first in 1:25.178, Verstappen +0.141s and Russell +0.592s. No FP3 order or times are inferred.",
-      "why_it_matters": "Keep the completed-session view on FP2 until official FP3 results appear; a live coverage thread is not a classification.",
+      "summary": "Formula1.com opened a live coverage thread at 10:15 UTC for Saturday's final practice. The official FP3 results page still reports no results available, so Friday's FP2 classification remains the latest: Lando Norris was first in 1:25.178, 0.141s ahead of Max Verstappen; George Russell was third at +0.592s. No FP3 order or times are inferred. Russell said Mercedes expected a difficult weekend and was using split car specifications. Oscar Piastri finished seventh after his faster lap was deleted for exceeding track limits. Formula1.com reported a sudden loss of power for Lance Stroll without an established cause. Racing Bulls principal Alan Permane said Lawson's PU was changed after FP1; a separate gearbox problem and rear-suspension-part failure affected Lindblad, who managed seven FP2 laps. No PU-element allocation or penalty is inferred.",
+      "why_it_matters": "The FP2 order is not a qualifying prediction. Follow FP3 live, but keep the completed-session view on FP2 until an official classification appears; do not infer a PU-element allocation or penalty.",
       "sources": [
         {
           "label": "Formula1.com FP3 live coverage",
@@ -26,6 +26,22 @@
         {
           "label": "Formula1.com official FP2 report",
           "url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
+        },
+        {
+          "label": "FIA Document 22, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com: Russell on Mercedes' Abu Dhabi challenge",
+          "url": "https://www.formula1.com/en/latest/article/never-a-strong-circuit-for-us-russell-on-how-mercedes-knew-abu-dhabi-would-be-a-bit-of-a-challenge.2EdXmrV2s0ZyQ58ddAjJbK"
+        },
+        {
+          "label": "Formula1.com: Piastri on McLaren's Abu Dhabi pace",
+          "url": "https://www.formula1.com/en/latest/article/the-potential-is-definitely-there-piastri-encouraged-by-mclarens-pace-in-abu-dhabi-as-norris-tops-fp2.Oubv1npi0w85HAFnzz9rN"
+        },
+        {
+          "label": "Formula1.com: Racing Bulls' Friday problems",
+          "url": "https://www.formula1.com/en/latest/article/permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd"
         }
       ]
     },

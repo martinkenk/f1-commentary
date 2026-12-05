@@ -773,6 +773,17 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_abu_dhabi.FIA_FP2_CLASSIFICATION + "#page=2", fp2_sources)
         self.assertIn("1:25.178", fp2["summary"])
         self.assertIn("Lance Stroll", fp2["summary"])
+        self.assertIn("Formula1.com opened a live coverage thread", fp2["summary"])
+        self.assertIn("No FP3 order or times are inferred", fp2["summary"])
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
+            fp2_sources,
+        )
+        self.assertIn(
+            "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
+            fp2_sources,
+        )
         stewarding = next(
             item for item in briefing["items"] if item["topic"] == "FP2 stewarding"
         )
