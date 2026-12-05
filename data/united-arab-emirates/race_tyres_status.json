@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-05T21:53:02+00:00",
-  "state": "access_restricted",
+  "checked_at": "2026-12-05T22:35:29+00:00",
+  "state": "available",
   "error": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6: Published article is access-restricted; no login or protected API attempted",
   "attempts": [
     {
@@ -10,13 +10,18 @@
     },
     {
       "url": "https://coffeecornermotorsport.com/feed/",
-      "state": "not_found",
-      "message": "Public discovery parsed; 0 candidate article(s)"
+      "state": "available",
+      "message": "Public discovery parsed; 1 candidate article(s)"
     },
     {
       "url": "https://www.formula1.com/en/latest/article/strategy-guide-what-are-the-tactical-options-for-the-abu-dhabi-gp.2zBOXUfMHyjCX9UQi4APg6",
       "state": "access_restricted",
       "message": "Published article is access-restricted; no login or protected API attempted"
+    },
+    {
+      "url": "https://coffeecornermotorsport.com/wp-content/uploads/2026/12/CCM-Abu-Dhabi-2026-Tyres-Available-1600x900.webp",
+      "state": "available",
+      "message": "Full 1600×900 WEBP decoded and hashed; secondary-reproduction; numeric counts not verified"
     }
   ]
 }
