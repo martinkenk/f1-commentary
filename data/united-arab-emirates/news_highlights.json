@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T12:01:04Z",
+  "reviewed_at": "2026-12-05T12:15:47Z",
   "expires_at": "2026-12-05T13:45:00Z",
   "through_session": "Practice 3",
   "feed_fingerprint": "a5602c5e8d7c696f1c980c308a78fbd96c677e850f8ea3b7c8f6c5dbb7d8ea94",
@@ -93,27 +93,19 @@
       ]
     },
     {
-      "topic": "FP3 race-control procedures",
-      "title": "FIA adds pit-exit and VSC procedures ahead of Abu Dhabi FP3",
+      "topic": "FP3 stewarding",
+      "title": "Stewards delete FP3 lap times after Turn 16 double yellow",
       "date": "2026-12-05",
-      "summary": "FIA Document 31, Race Director's Competition Notes V2, adds an FP3 collective test: after the last car's grid practice start, a Virtual Safety Car is to be deployed while the primary marshalling-system communications link is remotely disabled on several cars, requiring backup communications; the VSC is to end before all cars return to the pit lane. The revision also bars practice starts at the pit exit or on the pit-exit road, except for the specified left-side practice start during Race reconnaissance before Safety Car Line 2. Cars not making a start must join the normal line at the earliest opportunity and must not cross back. Document 23 separately sets the below-1:35.0 SC2–SC1 limit.",
-      "why_it_matters": "FP3 includes a planned VSC and backup-communications test around grid practice starts, not a response to an incident. The revised notes also define the restricted pit-exit practice-start procedure.",
+      "summary": "FIA Document 33 lists four Free Practice 3 entries at Turn 16: Gabriel Bortoleto twice (one line marked PIT), Oliver Bearman and Nico Hulkenberg. The stewards ordered deletion of the listed lap times under Article 12.4.1.e; no separate grid or race penalty is stated.",
+      "why_it_matters": "This is a lap-time deletion ruling, not an additional grid or race sanction. The Penalties page keeps the full source image with its sortable ruling row.",
       "sources": [
+        {
+          "label": "FIA Document 33 — FP3 double-yellow lap-time deletions, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times_-_double_yellow_flags.pdf#page=2"
+        },
         {
           "label": "FIA Abu Dhabi document listing",
           "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
-        },
-        {
-          "label": "FIA Document 31 V2, FP3 collective test, page 7",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_directors_competition_notes_v2.pdf#page=7"
-        },
-        {
-          "label": "FIA Document 31 V2, race reconnaissance practice starts, page 3",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_directors_competition_notes_v2.pdf#page=3"
-        },
-        {
-          "label": "FIA Document 23, SC2–SC1 times, page 1",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_race_director_notes_-_sc2_-_sc1_times.pdf#page=1"
         }
       ]
     }

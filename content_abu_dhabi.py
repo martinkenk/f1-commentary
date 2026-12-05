@@ -102,6 +102,10 @@ FIA_FP2_DOUBLE_YELLOW = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times_-_double_yellow_flags.pdf"
 )
+FIA_FP3_DOUBLE_YELLOW = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times_-_double_yellow_flags.pdf"
+)
 FIA_FP2_DELETED_LAPS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf"
@@ -1012,6 +1016,15 @@ The stewards ordered deletion of the listed lap times; these are not additional
 grid or race penalties. The complete page images remain with each sortable row.
 <a href="{FIA_FP2_DOUBLE_YELLOW}#page=2" target="_blank" rel="noopener">Doc 24, page 2</a> ·
 <a href="{FIA_FP2_DELETED_LAPS}#page=2" target="_blank" rel="noopener">Doc 28, pages 2–4</a>.</div>
+<div class="callout accent"><strong>FP3 double-yellow ruling — FIA Document 33:</strong>
+four entries at Turn 16 cover Gabriel Bortoleto twice (one marked PIT), Oliver
+Bearman and Nico Hulkenberg. The stewards ordered deletion of the listed lap
+times under Article 12.4.1.e of the International Sporting Code; the document
+cites Article B1.8.4b of the FIA Formula 1 Regulations. This is a lap-time
+deletion, not a separate grid or race penalty. The complete page image stays
+with its sortable row below.
+<a href="{FIA_FP3_DOUBLE_YELLOW}#page=2" target="_blank" rel="noopener">
+Original FIA Document 33, page 2</a>.</div>
 """
     pages["penalties"] = {
         "kicker": "Stewards",
@@ -1114,6 +1127,14 @@ elements or establish a grid penalty.
         f'<a href="{FP3_RESULTS}">Formula1.com classification</a> · '
         f'<a href="{FIA_FP3_CLASSIFICATION}#page=2">FIA Document 32, page 2</a> · '
         f'<a href="{FP3_REPORT}">Formula1.com report</a>.</div>'
+        f'<div class="callout accent"><strong>FP3 double-yellow ruling — FIA Document 33:</strong> '
+        f'four entries at Turn 16 cover Gabriel Bortoleto twice (one marked PIT), '
+        f'Oliver Bearman and Nico Hulkenberg. The stewards ordered deletion of the '
+        f'listed lap times under Article 12.4.1.e of the International Sporting Code; '
+        f'the document cites Article B1.8.4b of the FIA Formula 1 Regulations. This '
+        f'is a lap-time deletion, not a separate grid or race penalty. '
+        f'<a href="{FIA_FP3_DOUBLE_YELLOW}#page=2">FIA Document 33, page 2</a> · '
+        f'<a href="penalties.html">Sortable source-linked ruling</a>.</div>'
         f'<div class="callout accent"><strong>FP2 reliability and stewarding:</strong> '
         f'Formula1.com reports a sudden loss of power for Lance Stroll but gives '
         f'no cause. FIA Document 27 separately records a throttle issue after '

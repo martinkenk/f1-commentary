@@ -744,12 +744,17 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("car 14", powerunit)
         self.assertIn("car 16 was weighed", powerunit)
         for source in (
+            content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW,
             content_abu_dhabi.FIA_FP2_DOUBLE_YELLOW,
             content_abu_dhabi.FIA_FP2_DELETED_LAPS,
             content_abu_dhabi.FIA_FP2_GASLY_DECISION,
             content_abu_dhabi.FIA_FP2_STROLL_DECISION,
         ):
             self.assertIn(source, pages["penalties"]["body"])
+        self.assertIn("four entries at Turn 16", pages["penalties"]["body"])
+        self.assertIn("Bortoleto twice (one marked PIT)", pages["penalties"]["body"])
+        self.assertIn("not a separate grid or race penalty",
+                      pages["penalties"]["body"])
         for source in (
             content_abu_dhabi.FIA_SUMMONS_GASLY,
             content_abu_dhabi.FIA_SUMMONS_HULKENBERG,
@@ -778,6 +783,8 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Latest completed session — FP3", notes)
         self.assertIn("1:24.902", notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_CLASSIFICATION, notes)
+        self.assertIn(content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW, notes)
+        self.assertIn("four entries at Turn 16", notes)
         stewarding = next(
             item for item in briefing["items"] if item["topic"] == "FP2 stewarding"
         )
@@ -796,16 +803,16 @@ class GPParityTests(unittest.TestCase):
                       championship["summary"])
         self.assertIn("https://www.formula1.com/en/results/2026/drivers",
                       {source["url"] for source in championship["sources"]})
-        fp3_test = next(
+        fp3_ruling = next(
             item for item in briefing["items"]
-            if item["topic"] == "FP3 race-control procedures"
+            if item["topic"] == "FP3 stewarding"
         )
-        self.assertIn("primary marshalling-system communications link",
-                      fp3_test["summary"])
-        self.assertIn("below-1:35.0", fp3_test["summary"])
+        self.assertIn("four Free Practice 3 entries at Turn 16",
+                      fp3_ruling["summary"])
+        self.assertIn("Bortoleto twice", fp3_ruling["summary"])
         self.assertIn(
-            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2 + "#page=7",
-            {source["url"] for source in fp3_test["sources"]},
+            content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW + "#page=2",
+            {source["url"] for source in fp3_ruling["sources"]},
         )
         constructors = next(
             item for item in briefing["items"]
@@ -834,6 +841,7 @@ class GPParityTests(unittest.TestCase):
                 list(range(2, 16)),
             ),
             (content_abu_dhabi.FIA_FP2_CLASSIFICATION, [2]),
+            (content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW, [2]),
             (content_abu_dhabi.FIA_SUMMONS_GASLY, [1]),
             (content_abu_dhabi.FIA_SUMMONS_HULKENBERG, [1]),
             (content_abu_dhabi.FIA_SUMMONS_PIASTRI, [1]),
