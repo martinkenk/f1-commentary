@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "checked_at": "2026-12-05T14:57:59+00:00",
+  "checked_at": "2026-12-05T15:04:34+00:00",
   "expected": [
     "australia/qualifying",
     "australia/race-result",
@@ -45,9 +45,16 @@
     "las-vegas/qualifying",
     "las-vegas/race-result",
     "qatar/qualifying",
-    "qatar/race-result"
+    "qatar/race-result",
+    "united-arab-emirates/qualifying"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "key": "united-arab-emirates/qualifying",
+      "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying",
+      "error": "Incomplete Qualifying classification: 1 rows"
+    }
+  ],
   "sessions": [
     {
       "key": "australia/qualifying",
@@ -7913,7 +7920,7 @@
       "label": "Qualifying",
       "date": "2026-11-28",
       "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
-      "fetched_at": "2026-12-05T14:57:59+00:00",
+      "fetched_at": "2026-12-05T15:04:34+00:00",
       "drivers": [
         {
           "code": "RUS",
@@ -8101,7 +8108,7 @@
       "label": "Race",
       "date": "2026-11-29",
       "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-      "fetched_at": "2026-12-05T14:57:59+00:00",
+      "fetched_at": "2026-12-05T15:04:34+00:00",
       "drivers": [
         {
           "code": "ANT",
