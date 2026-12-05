@@ -595,8 +595,14 @@ CIRCUITS = {
             '<a href="https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/">'
             "Pirelli's 1 December preview</a> says last year's race sat on the one-/two-stop "
             "borderline; cooler evening temperatures this year could make C5 more attractive "
-            "as a race tyre. Turn 9 most stresses the left-hand tyres, and the more abrasive "
-            "surface than Qatar helps limit graining. This is pre-weekend guidance, not a strategy forecast."
+            "as a race tyre. On Turn 9, Pirelli's 1 December preview says the right-hand tyres "
+            "are most stressed, while "
+            '<a href="https://www.formula1.com/en/latest/article/'
+            "what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix."
+            '6WBwC0BfRpZdK4j7VFTna7">Formula1.com’s 2 December article</a> quotes it as '
+            "the left-hand tyres. The published sources conflict; the side is unresolved. "
+            "Both describe the surface as more abrasive than Qatar and say this helps limit "
+            "graining. This is pre-weekend guidance, not a strategy forecast."
         ),
         "tyre_compounds": ("C3 Hard", "C4 Medium", "C5 Soft"),
         "tyre_compounds_source": (

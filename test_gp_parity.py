@@ -261,10 +261,19 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Bottas and Perez each ran 21 laps on a C5 Soft set", tyres)
         self.assertIn("Gasly ran 26 laps on C3 Hards", tyres)
         self.assertIn("observed practice stints, not race-set counts", tyres)
+        self.assertIn("Pirelli's 1 December preview says the right-hand tyres", tyres)
+        self.assertIn("Formula1.com’s 2 December article", tyres)
+        self.assertIn("The published sources conflict; the side is unresolved", tyres)
+        self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, tyres)
+        self.assertIn(content_abu_dhabi.PIRELLI_TYRE_ALLOCATION, tyres)
         self.assertIn("2,651 km on C5 across 37 sets", tyres)
         self.assertIn("2,049 km on C4 across 29 sets", tyres)
         self.assertIn("1,468 km on C3 across 21 sets", tyres)
         self.assertIn("not the drivers' remaining race inventory", tyres)
+        notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
+        self.assertIn("Turn 9 tyre-side source conflict", notes)
+        self.assertIn("Pirelli’s 1 December preview says the right-hand tyres", notes)
+        self.assertIn("Formula1.com’s 2 December article quotes the preview as saying left-hand", notes)
         self.assertIn(content_abu_dhabi.PIRELLI_FRIDAY_GRAPHIC_SOURCE, tyres)
         self.assertEqual(
             tyres.count(

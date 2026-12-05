@@ -941,6 +941,12 @@ The pre-session report does not verify what was run in practice.
         f'in its pre-weekend graphic; this is not a measured race value. '
         f'<a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com, 2 December</a> · '
         f'<a href="{PIRELLI_PREVIEW}">Pirelli preview, 1 December</a>.</div>'
+        f'<div class="callout accent"><strong>Turn 9 tyre-side source conflict:</strong> '
+        f'Pirelli’s 1 December preview says the right-hand tyres are most stressed; '
+        f'Formula1.com’s 2 December article quotes the preview as saying left-hand. '
+        f'The published sources conflict, so the side remains unresolved. '
+        f'<a href="{PIRELLI_PREVIEW}">Pirelli preview</a> · '
+        f'<a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com article</a>.</div>'
         + _edition_count_note()
         + pages["notes"]["body"]
     )
