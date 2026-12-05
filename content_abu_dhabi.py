@@ -169,6 +169,18 @@ FIA_FP1_FP2_SCRUTINEERING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_fp1_and_fp2_scrutineering.pdf"
 )
+FIA_FP3_QUALIFYING_SCRUTINEERING = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_fp3_and_qualifying_scrutineering.pdf"
+)
+FIA_FINAL_QUALIFYING_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_final_qualifying_classification.pdf"
+)
+FIA_PROVISIONAL_STARTING_GRID = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_provisional_starting_grid.pdf"
+)
 MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
@@ -762,6 +774,18 @@ Technical Regulations; these are checks, not a breach or penalty.
 rel="noopener">Original FIA Document 25, pages 1–4</a>.</p>
 """
     pages["powerunit"]["body"] += f"""
+<h2 class="sec">FP3 and qualifying technical checks — FIA Document 42</h2>
+<p>The Technical Delegate's 5 December report records a front-wing range check
+on car 18 before FP3; checks of tyre pressures and power-unit, energy-recovery
+and fuel systems during FP3; and component, weighing and bodywork checks during
+qualifying. Fuel samples were taken from cars 55, 41 and 10 before qualifying,
+and an engine-oil sample from car 3 after FP3 and car 44 after qualifying.
+The report states that all listed items complied with the 2026 Technical
+Regulations. These are inspection results, not a new parts allocation or
+penalty. <a href="{FIA_FP3_QUALIFYING_SCRUTINEERING}#page=1" target="_blank"
+rel="noopener">Original FIA Document 42, all six pages</a>.</p>
+"""
+    pages["powerunit"]["body"] += f"""
 <h2 class="sec">Team-reported Friday power-unit change</h2>
 <p>Racing Bulls Team Principal Alan Permane said Liam Lawson's power unit was
 changed after FP1 so he could run in FP2. The report does not identify which
@@ -1244,13 +1268,15 @@ elements or establish a grid penalty.
         f'<div class="callout accent"><strong>Latest completed session — Qualifying '
         f'(provisional):</strong> Isack Hadjar took pole in 1:23.956, ahead of Kimi '
         f'Antonelli at +0.117s; George Russell was third at +0.204s and Max Verstappen '
-        f'fourth at +0.208s. The provisional FIA and Formula1.com classifications '
-        f'agree across all 22 entrants. The official Starting Grid is now published '
-        f'and confirms Hadjar, Antonelli, Russell and Verstappen in the first four '
-        f'places. See Results for all 22 official grid rows. '
+        f'fourth at +0.208s. FIA Document 43 and Formula1.com agree across all 22 '
+        f'Qualifying rows. The official Starting Grid is now published; Document 44’s '
+        f'provisional grid matches the Formula1.com grid across all 22 places, with '
+        f'no change from the Qualifying order. See Results for the complete official grid. '
         f'<a href="{STARTING_GRID_RESULTS}">Formula1.com official Starting Grid</a> · '
         f'<a href="{QUALIFYING_RESULTS}">Formula1.com qualifying classification</a> · '
-        f'<a href="{FIA_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 37, page 2</a>.</div>'
+        f'<a href="{FIA_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 37, page 2</a> · '
+        f'<a href="{FIA_FINAL_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 43, page 2</a> · '
+        f'<a href="{FIA_PROVISIONAL_STARTING_GRID}#page=2">FIA Document 44, page 2</a>.</div>'
         f'<div class="callout accent"><strong>Post-qualifying procedure — FIA Document 38:</strong> '
         f'all cars used in Qualifying must be covered and ready for FIA seals by '
         f'21:07 local under Article B3.4.3a. This is a Parc Fermé procedure, not a '
@@ -1309,6 +1335,13 @@ elements or establish a grid penalty.
         f'references and remained within permitted limits. These are checks, not '
         f'a breach or penalty. '
         f'<a href="{FIA_FP1_FP2_SCRUTINEERING}#page=1">Original report, pages 1–4</a> · '
+        f'<a href="powerunit.html">Full technical context</a>.</div>'
+        f'<div class="callout accent"><strong>FP3 and qualifying technical checks — FIA Document 42:</strong> '
+        f'the Technical Delegate reports checks of tyre pressures, power-unit, '
+        f'energy-recovery and fuel systems, samples, weighing and selected bodywork. '
+        f'All listed items were compliant with the 2026 Technical Regulations; this '
+        f'is not a parts allocation or penalty. '
+        f'<a href="{FIA_FP3_QUALIFYING_SCRUTINEERING}#page=1">Original report, all six pages</a> · '
         f'<a href="powerunit.html">Full technical context</a>.</div>'
         f'<div class="callout accent"><strong>Racing Bulls Friday reliability:</strong> '
         f'Permane reported a Lawson power-unit change after FP1, a gearbox problem '

@@ -1,14 +1,14 @@
 {
-  "reviewed_at": "2026-12-05T19:08:10Z",
-  "expires_at": "2026-12-06T12:00:00Z",
+  "reviewed_at": "2026-12-05T19:59:54Z",
+  "expires_at": "2026-12-06T11:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "ba415e281ee1ba81b3f805f986a52002ad18f4f832ad8be636689c387c08dde8",
+  "feed_fingerprint": "2c75cc4af69d5bc35d50766fb891f48e919e8451d69e43f024eb542c8f3beea6",
   "items": [
     {
       "topic": "Qualifying classification",
       "title": "Hadjar takes maiden pole as Mercedes recover to the front row",
       "date": "2026-12-05",
-      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 37 page 2 provisional qualifying classification and the official Qualifying table agree across all 22 entrants. The official Starting Grid now confirms Hadjar first in 1:23.956, Kimi Antonelli second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164; all 22 grid positions match the qualifying order. Post-qualifying interviews report Mercedes’ recovery from a difficult Friday while testing different specifications ahead of 2027; Russell locked up after going purple in Sector 1, and Antonelli cited the roughly 10°C track-temperature drop from FP3.",
+      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 43 page 2 and the official Qualifying table agree across all 22 entrants. The official Starting Grid now confirms Hadjar first in 1:23.956, Kimi Antonelli second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164; FIA Document 44’s provisional grid matches all 22 places, unchanged from qualifying. Gabriel Bortoleto is listed P16 without a grid time after his Q2 stoppage. Post-qualifying interviews describe Mercedes’ recovery from a difficult Friday while testing different specifications ahead of 2027; Russell locked up after going purple in Sector 1, and Antonelli cited the roughly 10°C track-temperature drop from FP3. The Race’s analysis describes Mercedes finding a better setup window while McLaren lost relative pace; its account of a Leclerc power-unit handicap is a reported inference, not an FIA finding.",
       "why_it_matters": "The published grid now settles the starting order, while the Mercedes recovery adds context to qualifying. Practice-to-qualifying setup and track-condition changes do not establish race form.",
       "sources": [
         {
@@ -30,6 +30,22 @@
         {
           "label": "FIA Document 37, provisional Qualifying classification, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_qualifying_classification.pdf#page=2"
+        },
+        {
+          "label": "FIA Document 43, final Qualifying classification, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_qualifying_classification.pdf#page=2"
+        },
+        {
+          "label": "FIA Document 44, provisional Starting Grid, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_starting_grid.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com: What the teams said — Qualifying",
+          "url": "https://www.formula1.com/en/latest/article/what-the-teams-said-qualifying-in-abu-dhabi-2026.4FeP73yCK59mVyOBrsGLmX"
+        },
+        {
+          "label": "The Race: Three factors behind Abu Dhabi's qualifying pecking-order change",
+          "url": "https://www.the-race.com/formula-1/three-factors-behind-f1-abu-dhabi-pecking-order-shake-up/"
         },
         {
           "label": "Formula1.com official Starting Grid",

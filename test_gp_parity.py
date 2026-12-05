@@ -727,6 +727,23 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("All listed items complied", pages["powerunit"]["body"])
         self.assertIn(content_abu_dhabi.FIA_FP1_FP2_SCRUTINEERING + "#page=1",
                       pages["powerunit"]["body"])
+        self.assertIn(
+            "FP3 and qualifying technical checks — FIA Document 42",
+            pages["powerunit"]["body"],
+        )
+        self.assertIn("all listed items complied with the 2026 Technical",
+                      pages["powerunit"]["body"])
+        self.assertIn(
+            content_abu_dhabi.FIA_FP3_QUALIFYING_SCRUTINEERING + "#page=1",
+            pages["powerunit"]["body"],
+        )
+        self.assertIn("FIA Document 43 and Formula1.com agree across all 22",
+                      pages["notes"]["body"])
+        self.assertIn("FIA Document 44, page 2", pages["notes"]["body"])
+        self.assertIn(
+            content_abu_dhabi.FIA_FP3_QUALIFYING_SCRUTINEERING + "#page=1",
+            pages["notes"]["body"],
+        )
         self.assertIn("Finale storylines", pages["notes"]["body"])
         self.assertIn(content_abu_dhabi.VERSTAPPEN_ABU_DHABI,
                       pages["notes"]["body"])
@@ -851,6 +868,14 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_abu_dhabi.STARTING_GRID_RESULTS, qualifying_sources)
         self.assertIn(
             content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION + "#page=2",
+            qualifying_sources,
+        )
+        self.assertIn(
+            content_abu_dhabi.FIA_FINAL_QUALIFYING_CLASSIFICATION + "#page=2",
+            qualifying_sources,
+        )
+        self.assertIn(
+            content_abu_dhabi.FIA_PROVISIONAL_STARTING_GRID + "#page=2",
             qualifying_sources,
         )
         self.assertIn("1:23.956", qualifying["summary"])
