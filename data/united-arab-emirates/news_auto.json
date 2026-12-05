@@ -616,6 +616,20 @@
     ]
   },
   {
+    "id": "098eec4ef89c",
+    "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc",
+    "title": "2026 Formula 1 Abu Dhabi Grand Prix Free Practice 3 report: Lando Norris beats George Russell and Oscar Piastri in final",
+    "source": "Formula1.com",
+    "src_kind": "f1",
+    "when": "5 Dec",
+    "date": "2026-12-05",
+    "kind": "session",
+    "session": "Practice 3",
+    "paragraphs": [
+      "Lando Norris finished fastest in Free Practice 3 ahead of the Abu Dhabi Grand Prix, the McLaren driver beating George Russell and team mate Oscar Piastri. Norris topped the final one-hour practice session of the season on Saturday at the Yas Marina Circuit after posting a 1m 24.902s, leaving him 0.160s clear of Russell's Mercedes. With the hot and sunny conditions unrepresentative compared to what"
+    ]
+  },
+  {
     "id": "bce6f5d1f3e1",
     "url": "https://www.formula1.com/en/latest/article/live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
     "title": "LIVE COVERAGE: Follow all the action from final practice for the Abu Dhabi Grand Prix",
@@ -626,7 +640,21 @@
     "kind": "general",
     "session": "Practice 3",
     "paragraphs": [
-      "Formula1.com has opened live coverage of Saturday's final practice session. Its official FP3 results page currently reports no results available; Friday's FP2 classification remains the latest published practice result."
+      "Formula1.com opened live coverage of Saturday's final practice session before the classification was published; the completed result is covered in the separate FP3 report."
+    ]
+  },
+  {
+    "id": "9310097a2981",
+    "url": "https://www.the-race.com/formula-1/f1-2026-abu-dhabi-gp-final-practice-norris-mclaren-fastest/",
+    "title": "What happened in final F1 practice session of 2026 at Abu Dhabi GP",
+    "source": "The Race",
+    "src_kind": "race",
+    "when": "05 Dec",
+    "date": "2026-12-05",
+    "kind": "general",
+    "session": "",
+    "paragraphs": [
+      "Lando Norris kept McLaren on top at the Abu Dhabi Grand Prix by topping the final practice session of the 2026 Formula 1 season. The outgoing champion set a new fastest time of the weekend, a 1m24.902s, to beat George Russell by 0.160s. The pair are two of the three drivers trying to secure third in the drivers' championship this season."
     ]
   }
 ]

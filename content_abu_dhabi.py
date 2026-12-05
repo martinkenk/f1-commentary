@@ -35,6 +35,14 @@ FP2_REPORT = (
     "fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-"
     "grand-prix.1gtQ2m62uZSdyDg3i2Hmv1"
 )
+FP3_RESULTS = (
+    "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3"
+)
+FP3_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-"
+    "abu-dhabi.110C4RNqACNPpZEesXaNPc"
+)
 RACING_BULLS_FRIDAY_REPORT = (
     "https://www.formula1.com/en/latest/article/"
     "permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-"
@@ -61,6 +69,10 @@ PADDOCKINTEL_FP2_LONG_RUN = (
 FIA_FP2_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_free_practice_2_classification.pdf"
+)
+FIA_FP3_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_free_practice_3_classification.pdf"
 )
 FIA_SUMMONS_GASLY = (
     "https://www.fia.com/system/files/decision-document/"
@@ -1094,13 +1106,14 @@ elements or establish a grid penalty.
         "accent",
     ) + pages["teams"]["body"]
     pages["notes"]["body"] = (
-        f'<div class="callout accent"><strong>Latest completed session — FP2:</strong> '
-        f'Lando Norris topped the FIA classification in 1:25.178, 0.141s ahead of '
-        f'Max Verstappen; George Russell was third at +0.592s. The full official '
-        f'table lists 22 entrants. '
-        f'<a href="{FP2_RESULTS}">Formula1.com classification</a> · '
-        f'<a href="{FIA_FP2_CLASSIFICATION}#page=2">FIA Document 22, page 2</a> · '
-        f'<a href="{FP2_REPORT}">Formula1.com report</a>.</div>'
+        f'<div class="callout accent"><strong>Latest completed session — FP3:</strong> '
+        f'Lando Norris topped the FIA classification in 1:24.902, 0.160s ahead of '
+        f'George Russell; Oscar Piastri was third at +0.202s and Max Verstappen '
+        f'fourth at +0.253s. The FIA and Formula1.com tables agree across all 22 '
+        f'entrants. These are practice times, not a qualifying prediction. '
+        f'<a href="{FP3_RESULTS}">Formula1.com classification</a> · '
+        f'<a href="{FIA_FP3_CLASSIFICATION}#page=2">FIA Document 32, page 2</a> · '
+        f'<a href="{FP3_REPORT}">Formula1.com report</a>.</div>'
         f'<div class="callout accent"><strong>FP2 reliability and stewarding:</strong> '
         f'Formula1.com reports a sudden loss of power for Lance Stroll but gives '
         f'no cause. FIA Document 27 separately records a throttle issue after '

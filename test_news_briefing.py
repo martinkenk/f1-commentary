@@ -93,10 +93,14 @@ class BriefingTests(unittest.TestCase):
     def test_practice_reports_and_contract_news_are_priority_candidates(self):
         items = briefing.automatic_items([
             article("FP1: Driver tops the opening session", "https://example.org/fp1"),
+            article("Free Practice 3 report: Norris tops final session",
+                    "https://example.org/fp3"),
             article("Driver signs new contract", "https://example.org/contract")],
-            dict(CTX, results=[{"label": "Practice 1"}]), NOW)
+            dict(CTX, results=[{"label": "Practice 1"}, {"label": "Practice 3"}]), NOW)
         self.assertEqual(items[0]["topic"], "Session outcome")
         self.assertEqual(len(items), 2)
+        self.assertIn("https://example.org/fp3",
+                      {source["url"] for source in items[0]["sources"]})
 
     def test_completed_event_does_not_promote_the_next_gp_preview(self):
         ctx = dict(CTX, race_date="2026-09-06", results=[{"label": "Race"}])

@@ -237,7 +237,7 @@ class GPParityTests(unittest.TestCase):
         )
         uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         live_notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
-        self.assertIn("Latest completed session — FP2", live_notes)
+        self.assertIn("Latest completed session — FP3", live_notes)
         self.assertNotIn("Session-by-session commentary notes: awaiting", live_notes)
 
         uae["status"] = "future"
@@ -727,8 +727,8 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("fourth of four permitted individual exceptions",
                       pages["notes"]["body"])
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
-        self.assertIn("Latest completed session — FP2", pages["notes"]["body"])
-        self.assertIn("1:25.178", pages["notes"]["body"])
+        self.assertIn("Latest completed session — FP3", pages["notes"]["body"])
+        self.assertIn("1:24.902", pages["notes"]["body"])
         self.assertIn("FP2 reliability watch", pages["teams"]["body"])
         self.assertIn(
             "sudden loss of power",
@@ -762,28 +762,22 @@ class GPParityTests(unittest.TestCase):
             .read_text()
         )
         self.assertEqual(len(briefing["items"]), 5)
-        self.assertEqual(briefing["through_session"], "Practice 2")
-        fp2 = next(
+        self.assertEqual(briefing["through_session"], "Practice 3")
+        fp3 = next(
             item for item in briefing["items"]
-            if item["topic"] == "FP2 classification"
+            if item["topic"] == "FP3 classification"
         )
-        fp2_sources = {source["url"] for source in fp2["sources"]}
-        self.assertIn(content_abu_dhabi.FP2_RESULTS, fp2_sources)
-        self.assertIn(content_abu_dhabi.FP2_REPORT, fp2_sources)
-        self.assertIn(content_abu_dhabi.FIA_FP2_CLASSIFICATION + "#page=2", fp2_sources)
-        self.assertIn("1:25.178", fp2["summary"])
-        self.assertIn("Lance Stroll", fp2["summary"])
-        self.assertIn("Formula1.com opened a live coverage thread", fp2["summary"])
-        self.assertIn("No FP3 order or times are inferred", fp2["summary"])
-        self.assertIn(
-            "https://www.formula1.com/en/latest/article/"
-            "live-coverage-third-practice-in-abu-dhabi-2026.1wT9Co4SID1mimcUqSS662",
-            fp2_sources,
-        )
-        self.assertIn(
-            "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
-            fp2_sources,
-        )
+        fp3_sources = {source["url"] for source in fp3["sources"]}
+        self.assertIn(content_abu_dhabi.FP3_RESULTS, fp3_sources)
+        self.assertIn(content_abu_dhabi.FP3_REPORT, fp3_sources)
+        self.assertIn(content_abu_dhabi.FIA_FP3_CLASSIFICATION + "#page=2", fp3_sources)
+        self.assertIn("1:24.902", fp3["summary"])
+        self.assertIn("+0.160s", fp3["summary"])
+        self.assertIn("Qualifying has not yet run", fp3["summary"])
+        notes = " ".join(pages["notes"]["body"].split())
+        self.assertIn("Latest completed session — FP3", notes)
+        self.assertIn("1:24.902", notes)
+        self.assertIn(content_abu_dhabi.FIA_FP3_CLASSIFICATION, notes)
         stewarding = next(
             item for item in briefing["items"] if item["topic"] == "FP2 stewarding"
         )

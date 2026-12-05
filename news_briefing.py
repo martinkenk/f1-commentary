@@ -18,7 +18,8 @@ TOPICS = [
      r"contract|re.sign\w*|cancelled|postponed|"
      r"lawson.*(?:stay|continues)|tsunoda.*(?:return|continues))\b"),
     ("Stewards and grid", r"\b(penalt\w*|disqualif\w*|grid drop|pit.lane start|appeal)\b"),
-    ("Session outcome", r"\b(wins?|victory|pole|fp[123]|qualifying results|race results|sprint results)\b"),
+    ("Session outcome", r"\b(wins?|victory|pole|fp[123]|free practice [123]|"
+     r"qualifying results|race results|sprint results)\b"),
     ("Team relations", r"(hamilton.*leclerc|leclerc.*hamilton|ferrari.*talks|team.orders)"),
     ("Championship", r"\b(championship|title|standings|russell.*team mate)\b"),
     ("Technical and circuit", r"\b(upgrades?|power unit|aero|front wings?|tyres?|pirelli|"
