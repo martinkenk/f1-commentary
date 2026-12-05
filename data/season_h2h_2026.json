@@ -1,6 +1,6 @@
 {
   "year": 2026,
-  "checked_at": "2026-12-05T22:52:47+00:00",
+  "checked_at": "2026-12-05T23:36:04+00:00",
   "expected": [
     "australia/qualifying",
     "australia/race-result",
@@ -7914,7 +7914,7 @@
       "label": "Qualifying",
       "date": "2026-11-28",
       "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
-      "fetched_at": "2026-12-05T22:52:47+00:00",
+      "fetched_at": "2026-12-05T23:36:04+00:00",
       "drivers": [
         {
           "code": "RUS",
@@ -8102,7 +8102,7 @@
       "label": "Race",
       "date": "2026-11-29",
       "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
-      "fetched_at": "2026-12-05T22:52:47+00:00",
+      "fetched_at": "2026-12-05T23:36:04+00:00",
       "drivers": [
         {
           "code": "ANT",
@@ -8290,7 +8290,7 @@
       "label": "Qualifying",
       "date": "2026-12-05",
       "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying",
-      "fetched_at": "2026-12-05T22:52:47+00:00",
+      "fetched_at": "2026-12-05T23:36:04+00:00",
       "drivers": [
         {
           "code": "HAD",
