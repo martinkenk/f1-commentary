@@ -90,6 +90,14 @@ FIA_SUMMONS_STROLL = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_summons_-_car_18_-_alleged_impeding_of_car_81.pdf"
 )
+FIA_SUMMONS_VERSTAPPEN = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_summons_-_car_3_-_alleged_unsafe_release_by_car_87.pdf"
+)
+FIA_SUMMONS_BEARMAN = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_summons_-_car_87_-_alleged_unsafe_release.pdf"
+)
 FIA_PIT_LANE_SPEEDING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_car_27_-_pit_lane_speeding.pdf"
@@ -994,6 +1002,17 @@ individual exceptions for each named team; the FIA says no action should be
 taken. This is a curfew report, not a driver penalty.
 <a href="{FIA_CURFEW_PERIOD_3}#page=1" target="_blank" rel="noopener">
 Original FIA Document 30, page 1</a>.</div>
+<div class="callout accent"><strong>Unsafe-release summons — FIA Documents 35–36:</strong>
+Document 36 summons Max Verstappen (car 3) over an alleged unsafe release by
+car 87 at 18:43; Document 35 separately summons Oliver Bearman (car 87) in
+relation to the same alleged release. Both direct the driver and team
+representative to report to the stewards at 19:30 local. These are summons,
+not findings or penalties; check the FIA listing for any later decision.
+<a href="{FIA_SUMMONS_VERSTAPPEN}#page=1" target="_blank" rel="noopener">
+Document 36, page 1</a> ·
+<a href="{FIA_SUMMONS_BEARMAN}#page=1" target="_blank" rel="noopener">
+Document 35, page 1</a> ·
+<a href="{FIA_EVENT_LISTING}">FIA event listing</a>.</div>
 <div class="callout accent"><strong>FP1 pit-lane speeding — FIA Document 15:</strong>
 car 27 (Nico Hulkenberg) was recorded at 85.9 km/h against the event's 80 km/h
 limit, 5.9 km/h over. The stewards fined competitor Audi Revolut F1 Team €600;
@@ -1147,6 +1166,15 @@ elements or establish a grid penalty.
         f'<a href="{FP3_RESULTS}">Formula1.com classification</a> · '
         f'<a href="{FIA_FP3_CLASSIFICATION}#page=2">FIA Document 32, page 2</a> · '
         f'<a href="{FP3_REPORT}">Formula1.com report</a>.</div>'
+        f'<div class="callout accent"><strong>Unsafe-release summons — FIA Documents 35–36:</strong> '
+        f'Document 36 summons Max Verstappen (car 3) over an alleged unsafe release '
+        f'by car 87 at 18:43; Document 35 separately summons Oliver Bearman (car 87) '
+        f'in relation to the same alleged release. Both direct the driver and team '
+        f'representative to report to the stewards at 19:30 local. These are summons, '
+        f'not findings or penalties; check the FIA listing for any later decision. '
+        f'<a href="{FIA_SUMMONS_VERSTAPPEN}#page=1">Doc 36, page 1</a> · '
+        f'<a href="{FIA_SUMMONS_BEARMAN}#page=1">Doc 35, page 1</a> · '
+        f'<a href="{FIA_EVENT_LISTING}">FIA event listing</a>.</div>'
         f'<div class="callout accent"><strong>FP3 double-yellow ruling — FIA Document 33:</strong> '
         f'four entries at Turn 16 cover Gabriel Bortoleto twice (one marked PIT), '
         f'Oliver Bearman and Nico Hulkenberg. The stewards ordered deletion of the '

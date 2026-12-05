@@ -1,6 +1,6 @@
 {
-  "reviewed_at": "2026-12-05T13:59:11Z",
-  "expires_at": "2026-12-05T14:30:00Z",
+  "reviewed_at": "2026-12-05T15:18:46Z",
+  "expires_at": "2026-12-05T15:50:00Z",
   "through_session": "Practice 3",
   "feed_fingerprint": "a5602c5e8d7c696f1c980c308a78fbd96c677e850f8ea3b7c8f6c5dbb7d8ea94",
   "items": [
@@ -8,8 +8,8 @@
       "topic": "FP3 classification",
       "title": "Norris leads Russell, Piastri and Verstappen in final practice",
       "date": "2026-12-05",
-      "summary": "Formula1.com and FIA Document 32 agree that Lando Norris topped the final practice session in 1:24.902. George Russell was second at +0.160s, Oscar Piastri third at +0.202s and Max Verstappen fourth at +0.253s; all 22 drivers are listed in the official classification. Qualifying has not yet run.",
-      "why_it_matters": "FP3 is the latest completed session, not a qualifying prediction. The hot, sunny practice conditions were unrepresentative of the cooler qualifying conditions expected later today.",
+      "summary": "Formula1.com and FIA Document 32 agree that Lando Norris topped the final practice session in 1:24.902. George Russell was second at +0.160s, Oscar Piastri third at +0.202s and Max Verstappen fourth at +0.253s; all 22 drivers are listed in the official classification. At 15:18 UTC, Formula1.com's Qualifying results page still displayed “No results available”; no qualifying order is transcribed.",
+      "why_it_matters": "FP3 is the latest published classification, not a qualifying prediction. The official qualifying table remains unavailable at review time, so neither its order nor the starting grid is inferred.",
       "sources": [
         {
           "label": "Formula1.com FP3 report",
@@ -22,27 +22,31 @@
         {
           "label": "FIA Document 32, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_3_classification.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com official Qualifying results",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
         }
       ]
     },
     {
-      "topic": "FP2 stewarding",
-      "title": "Gasly and Stroll receive driving reprimands for FP2 impeding incidents",
-      "date": "2026-12-04",
-      "summary": "FIA Documents 26 and 27 record that Pierre Gasly unnecessarily impeded Nico Hulkenberg at Turn 4 and received his first driving reprimand of the season; Lance Stroll unnecessarily impeded Oscar Piastri after Turn 2 and received his second. The decisions describe the reviewed incidents and reprimands; neither is a grid penalty.",
-      "why_it_matters": "The two FP2 hearings now have published outcomes, replacing the earlier summons-only status. Keep both reprimands distinct from grid penalties and do not infer a further sanction.",
+      "topic": "Unsafe-release summons",
+      "title": "Verstappen and Bearman summoned over alleged unsafe release",
+      "date": "2026-12-05",
+      "summary": "FIA Document 36 summons Max Verstappen (car 3) over an alleged unsafe release by car 87 at 18:43. Document 35 separately summons Oliver Bearman (car 87) in relation to the same alleged release. Both direct the driver and team representative to report to the stewards at 19:30 local. These are summons, not findings or penalties.",
+      "why_it_matters": "The hearing is scheduled for after qualifying; no outcome is asserted from the summons. Check the FIA listing for a later decision before describing any sanction.",
       "sources": [
+        {
+          "label": "FIA Document 36 — Max Verstappen summons, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_3_-_alleged_unsafe_release_by_car_87.pdf#page=1"
+        },
+        {
+          "label": "FIA Document 35 — Oliver Bearman summons, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_87_-_alleged_unsafe_release.pdf#page=1"
+        },
         {
           "label": "FIA Abu Dhabi document listing",
           "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
-        },
-        {
-          "label": "FIA Document 26 — Pierre Gasly, page 1",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf#page=1"
-        },
-        {
-          "label": "FIA Document 27 — Lance Stroll, page 1",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf#page=1"
         }
       ]
     },
