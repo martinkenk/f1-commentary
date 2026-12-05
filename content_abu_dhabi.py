@@ -74,6 +74,13 @@ FIA_FP3_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_free_practice_3_classification.pdf"
 )
+QUALIFYING_RESULTS = (
+    "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
+)
+FIA_QUALIFYING_CLASSIFICATION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_provisional_qualifying_classification.pdf"
+)
 FIA_SUMMONS_GASLY = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_summons_-_car_10_-_alleged_impeding_of_car_27.pdf"
@@ -1158,14 +1165,14 @@ elements or establish a grid penalty.
         "accent",
     ) + pages["teams"]["body"]
     pages["notes"]["body"] = (
-        f'<div class="callout accent"><strong>Latest completed session — FP3:</strong> '
-        f'Lando Norris topped the FIA classification in 1:24.902, 0.160s ahead of '
-        f'George Russell; Oscar Piastri was third at +0.202s and Max Verstappen '
-        f'fourth at +0.253s. The FIA and Formula1.com tables agree across all 22 '
-        f'entrants. These are practice times, not a qualifying prediction. '
-        f'<a href="{FP3_RESULTS}">Formula1.com classification</a> · '
-        f'<a href="{FIA_FP3_CLASSIFICATION}#page=2">FIA Document 32, page 2</a> · '
-        f'<a href="{FP3_REPORT}">Formula1.com report</a>.</div>'
+        f'<div class="callout accent"><strong>Latest completed session — Qualifying '
+        f'(provisional):</strong> Isack Hadjar took pole in 1:23.956, ahead of Kimi '
+        f'Antonelli at +0.117s; George Russell was third at +0.204s and Max Verstappen '
+        f'fourth at +0.208s. The provisional FIA and Formula1.com classifications '
+        f'agree across all 22 entrants. The official Starting Grid remains unpublished; '
+        f'no starting order is inferred. '
+        f'<a href="{QUALIFYING_RESULTS}">Formula1.com qualifying classification</a> · '
+        f'<a href="{FIA_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 37, page 2</a>.</div>'
         f'<div class="callout accent"><strong>Unsafe-release summons — FIA Documents 35–36:</strong> '
         f'Document 36 summons Max Verstappen (car 3) over an alleged unsafe release '
         f'by car 87 at 18:43; Document 35 separately summons Oliver Bearman (car 87) '

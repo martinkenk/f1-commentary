@@ -270,7 +270,7 @@ class GPParityTests(unittest.TestCase):
         )
         uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         live_notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
-        self.assertIn("Latest completed session — FP3", live_notes)
+        self.assertIn("Latest completed session — Qualifying (provisional)", live_notes)
         self.assertNotIn("Session-by-session commentary notes: awaiting", live_notes)
 
         uae["status"] = "future"
@@ -769,8 +769,9 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("fourth of four permitted individual exceptions",
                       pages["notes"]["body"])
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
-        self.assertIn("Latest completed session — FP3", pages["notes"]["body"])
-        self.assertIn("1:24.902", pages["notes"]["body"])
+        self.assertIn("Latest completed session — Qualifying (provisional)",
+                      pages["notes"]["body"])
+        self.assertIn("1:23.956", pages["notes"]["body"])
         self.assertIn("FP2 reliability watch", pages["teams"]["body"])
         self.assertIn(
             "sudden loss of power",
@@ -815,26 +816,26 @@ class GPParityTests(unittest.TestCase):
             .read_text()
         )
         self.assertEqual(len(briefing["items"]), 5)
-        self.assertEqual(briefing["through_session"], "Practice 3")
-        fp3 = next(
+        self.assertEqual(briefing["through_session"], "Qualifying")
+        qualifying = next(
             item for item in briefing["items"]
-            if item["topic"] == "FP3 classification"
+            if item["topic"] == "Qualifying classification"
         )
-        fp3_sources = {source["url"] for source in fp3["sources"]}
-        self.assertIn(content_abu_dhabi.FP3_RESULTS, fp3_sources)
-        self.assertIn(content_abu_dhabi.FP3_REPORT, fp3_sources)
-        self.assertIn(content_abu_dhabi.FIA_FP3_CLASSIFICATION + "#page=2", fp3_sources)
-        self.assertIn("1:24.902", fp3["summary"])
-        self.assertIn("+0.160s", fp3["summary"])
-        self.assertIn("No results available", fp3["summary"])
+        qualifying_sources = {source["url"] for source in qualifying["sources"]}
+        self.assertIn(content_abu_dhabi.QUALIFYING_RESULTS, qualifying_sources)
         self.assertIn(
-            "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying",
-            fp3_sources,
+            content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION + "#page=2",
+            qualifying_sources,
         )
+        self.assertIn("1:23.956", qualifying["summary"])
+        self.assertIn("1:24.073", qualifying["summary"])
+        self.assertIn("provisional", qualifying["summary"])
+        self.assertNotIn("No results available", qualifying["summary"])
         notes = " ".join(pages["notes"]["body"].split())
-        self.assertIn("Latest completed session — FP3", notes)
-        self.assertIn("1:24.902", notes)
-        self.assertIn(content_abu_dhabi.FIA_FP3_CLASSIFICATION, notes)
+        self.assertIn("Latest completed session — Qualifying (provisional)", notes)
+        self.assertIn("1:23.956", notes)
+        self.assertIn("official Starting Grid remains unpublished", notes)
+        self.assertIn(content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION, notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW, notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_TRACK_USE, notes)
         self.assertIn("four entries at Turn 16", notes)
@@ -1061,7 +1062,8 @@ class GPParityTests(unittest.TestCase):
                        content_abu_dhabi.FIA_COMPETITION_VISA,
                        content_abu_dhabi.FIA_CIRCUIT_MAP,
                        content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES,
-                       content_abu_dhabi.FIA_SC2_SC1_LIMIT):
+                       content_abu_dhabi.FIA_SC2_SC1_LIMIT,
+                       content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION):
             self.assertRegex(review["fia_sha256"][source], r"^[0-9a-f]{64}$")
             self.assertTrue(any(doc["url"] == source for doc in media["documents"]))
         sc2_sc1_doc = next(
@@ -1072,6 +1074,15 @@ class GPParityTests(unittest.TestCase):
             review["fia_sha256"][content_abu_dhabi.FIA_SC2_SC1_LIMIT],
             sc2_sc1_doc["sha256"],
         )
+        qualifying_doc = next(
+            doc for doc in media["documents"]
+            if doc["url"] == content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION
+        )
+        self.assertEqual(
+            review["fia_sha256"][content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION],
+            qualifying_doc["sha256"],
+        )
+        self.assertEqual([page["page"] for page in qualifying_doc["pages"]], [2])
         circuit_media = f1lib.render_fia_media(
             ctx, "circuit", pages["circuit"]["body"]
         )

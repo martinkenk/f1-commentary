@@ -1,31 +1,27 @@
 {
-  "reviewed_at": "2026-12-05T15:18:46Z",
-  "expires_at": "2026-12-05T15:50:00Z",
-  "through_session": "Practice 3",
-  "feed_fingerprint": "a5602c5e8d7c696f1c980c308a78fbd96c677e850f8ea3b7c8f6c5dbb7d8ea94",
+  "reviewed_at": "2026-12-05T15:30:07Z",
+  "expires_at": "2026-12-05T15:40:00Z",
+  "through_session": "Qualifying",
+  "feed_fingerprint": "c7052599e35b115550d12758eab305eed02e245ae1d84d1ba9d3425dc8ca8355",
   "items": [
     {
-      "topic": "FP3 classification",
-      "title": "Norris leads Russell, Piastri and Verstappen in final practice",
+      "topic": "Qualifying classification",
+      "title": "Hadjar takes provisional pole ahead of Antonelli and Russell",
       "date": "2026-12-05",
-      "summary": "Formula1.com and FIA Document 32 agree that Lando Norris topped the final practice session in 1:24.902. George Russell was second at +0.160s, Oscar Piastri third at +0.202s and Max Verstappen fourth at +0.253s; all 22 drivers are listed in the official classification. At 15:18 UTC, Formula1.com's Qualifying results page still displayed “No results available”; no qualifying order is transcribed.",
-      "why_it_matters": "FP3 is the latest published classification, not a qualifying prediction. The official qualifying table remains unavailable at review time, so neither its order nor the starting grid is inferred.",
+      "summary": "FIA Document 37 page 2 and Formula1.com's official Qualifying table agree across all 22 entrants. Isack Hadjar took provisional pole in 1:23.956, ahead of Kimi Antonelli (1:24.073) and George Russell (1:24.160); Max Verstappen was fourth in 1:24.164. Formula1.com has not published the Starting Grid.",
+      "why_it_matters": "The provisional qualifying classification is now the latest completed session. Do not treat it as the final starting order while the official Starting Grid remains unpublished.",
       "sources": [
-        {
-          "label": "Formula1.com FP3 report",
-          "url": "https://www.formula1.com/en/latest/article/fp3-norris-beats-russell-and-piastri-in-final-practice-session-of-2026-in-abu-dhabi.110C4RNqACNPpZEesXaNPc"
-        },
-        {
-          "label": "Formula1.com official FP3 results",
-          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3"
-        },
-        {
-          "label": "FIA Document 32, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_free_practice_3_classification.pdf#page=2"
-        },
         {
           "label": "Formula1.com official Qualifying results",
           "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
+        },
+        {
+          "label": "FIA Document 37, provisional Qualifying classification, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_provisional_qualifying_classification.pdf#page=2"
+        },
+        {
+          "label": "Formula1.com official Starting Grid",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/starting-grid"
         }
       ]
     },
