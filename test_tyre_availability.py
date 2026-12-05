@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import json
 from pathlib import Path
 import tempfile
@@ -206,6 +207,27 @@ class PublishedRaceTyreTests(unittest.TestCase):
         self.assertEqual(review["drivers"]["RUS"], [0, 4, 1, 0, 1, 0])
         self.assertEqual(review["drivers"]["STR"], [3, 2, 1, 0, 1, 0])
         self.assertEqual(review["drivers"]["ALO"], [4, 1, 1, 0, 1, 0])
+
+    def test_abu_dhabi_review_matches_exact_chart_and_renders_table(self):
+        root = Path(__file__).parent
+        snapshot = json.loads(
+            (root / "data/united-arab-emirates/race_tyres.json").read_text()
+        )
+        ctx = next(
+            event for event in build.season_gps()
+            if event["dir"] == "united-arab-emirates"
+        )
+        review = f1lib.reviewed_race_tyres(ctx, snapshot)
+        image = root / "assets_src" / snapshot["chart"]["asset"]
+        image_sha = hashlib.sha256(image.read_bytes()).hexdigest()
+
+        self.assertEqual(review["state"], "verified")
+        self.assertEqual(review["source_sha256"], image_sha)
+        self.assertEqual(review["entrants"], 22)
+        self.assertIn(
+            "Tyre sets available for the race (reviewed transcription)",
+            f1lib.render_race_tyres(ctx),
+        )
 
 
 if __name__ == "__main__":
