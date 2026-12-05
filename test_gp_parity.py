@@ -791,14 +791,16 @@ class GPParityTests(unittest.TestCase):
                       championship["summary"])
         self.assertIn("https://www.formula1.com/en/results/2026/drivers",
                       {source["url"] for source in championship["sources"]})
-        sc2_sc1 = next(
+        fp3_test = next(
             item for item in briefing["items"]
-            if item["topic"] == "SC2–SC1 timing limit"
+            if item["topic"] == "FP3 race-control procedures"
         )
-        self.assertIn("below 1:35.0", sc2_sc1["summary"])
+        self.assertIn("primary marshalling-system communications link",
+                      fp3_test["summary"])
+        self.assertIn("below-1:35.0", fp3_test["summary"])
         self.assertIn(
-            content_abu_dhabi.FIA_SC2_SC1_LIMIT + "#page=1",
-            {source["url"] for source in sc2_sc1["sources"]},
+            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2 + "#page=7",
+            {source["url"] for source in fp3_test["sources"]},
         )
         constructors = next(
             item for item in briefing["items"]
@@ -838,6 +840,7 @@ class GPParityTests(unittest.TestCase):
             (content_abu_dhabi.FIA_FP1_FP2_SCRUTINEERING, [1, 2, 3, 4]),
             (content_abu_dhabi.FIA_POST_QUALIFYING_PROCEDURE, [2, 3, 4]),
             (content_abu_dhabi.FIA_CURFEW_PERIOD_3, [1]),
+            (content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2, [2, 3, 4, 5, 6, 7]),
         ):
             document = next(doc for doc in media["documents"] if doc["url"] == source)
             self.assertEqual(review["fia_sha256"][source], document["sha256"])
@@ -864,6 +867,11 @@ class GPParityTests(unittest.TestCase):
             self.assertIn(f"../assets/{asset}", schedule_gallery)
         schedule = " ".join(pages["schedule"]["body"].split())
         self.assertIn("fourth of four individual exceptions", schedule)
+        self.assertIn("planned FP3 test, not a response to an incident", schedule)
+        self.assertIn(
+            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2 + "#page=7",
+            schedule,
+        )
         self.assertIn("between 12:00 and 13:00 local", schedule)
         self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2", schedule)
         upgrades = " ".join(pages["upgrades"]["body"].split())
@@ -938,14 +946,26 @@ class GPParityTests(unittest.TestCase):
             circuit,
         )
         self.assertIn(
-            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES + "#page=6",
+            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2 + "#page=7",
             circuit,
         )
+        self.assertIn(
+            content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2 + "#page=3",
+            circuit,
+        )
+        self.assertIn("practice starts are not permitted at the pit exit", circuit)
+        self.assertIn("Overtaking on the pit-exit road is prohibited", circuit)
         self.assertIn("invalidates that lap and the immediately following lap", circuit)
         self.assertIn("Safety Car resumption point is before Turn 9", circuit)
         self.assertIn("SC2-to-SC1 time", circuit)
         self.assertIn("below 1:35.0 between the Safety Car lines", circuit)
         self.assertIn(content_abu_dhabi.FIA_SC2_SC1_LIMIT + "#page=1", circuit)
+        self.assertIn("backup link", schedule)
+        updated_notes = " ".join(pages["notes"]["body"].split())
+        self.assertIn("Race Director’s Competition Notes V2 — Document 31",
+                      updated_notes)
+        self.assertIn(content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2 + "#page=4",
+                      updated_notes)
         map_doc = next(
             doc for doc in media["documents"]
             if doc["url"] == content_abu_dhabi.FIA_CIRCUIT_MAP
@@ -978,6 +998,19 @@ class GPParityTests(unittest.TestCase):
             ctx, "circuit", pages["circuit"]["body"]
         )
         self.assertIn(sc2_sc1_doc["filename"], circuit_media)
+        v2_doc = next(
+            doc for doc in media["documents"]
+            if doc["url"] == content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2
+        )
+        self.assertEqual(
+            review["fia_sha256"][content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2],
+            v2_doc["sha256"],
+        )
+        self.assertEqual(
+            [page["page"] for page in v2_doc["pages"]],
+            [2, 3, 4, 5, 6, 7],
+        )
+        self.assertIn(v2_doc["filename"], circuit_media)
         self.assertIn(
             "../assets/" + sc2_sc1_doc["pages"][0]["asset"],
             circuit_media,

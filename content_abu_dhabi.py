@@ -240,6 +240,10 @@ FIA_RACE_DIRECTORS_NOTES = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_race_directors_competition_notes.pdf"
 )
+FIA_RACE_DIRECTORS_NOTES_V2 = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_race_directors_competition_notes_v2.pdf"
+)
 FIA_SC2_SC1_LIMIT = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_race_director_notes_-_sc2_-_sc1_times.pdf"
@@ -513,7 +517,7 @@ Values were visually checked against the original images.</p>
 
 def _fia_race_directors_summary():
     return f"""
-<h2 class="sec">Race Director's Competition Notes — updated 4 December</h2>
+<h2 class="sec">Race Director's Competition Notes V2 — 5 December</h2>
 <p>Cars must stay below 1:35.0 between the Safety Car lines during and after
 Qualifying, and on reconnaissance laps when the pit exit is open for the Race.
 The FIA published this SC2-to-SC1 time in Document 23 after FP2. Cars entering
@@ -524,17 +528,41 @@ immediately following lap. The Safety Car resumption point is before Turn 9.
 The notes also record an extended Turn 9 kerb, a widened white line and
 repositioned blue line at the apex of Turn 6, and one bollard at each of Turns 9,
 12 and 13.</p>
-<p class="src">Source: <a href="{FIA_RACE_DIRECTORS_NOTES}#page=2" target="_blank"
-rel="noopener">FIA Race Director's notes, qualifying time, page 2</a> ·
+<p>Document 31 V2 clarifies that practice starts are not permitted at the pit
+exit or on the pit-exit road. On Race reconnaissance, a practice start may be
+made only on the left-hand side before Safety Car Line 2; cars not making a
+start must cross the marked white line at the earliest opportunity and must
+not cross back. Overtaking on the pit-exit road is prohibited except for an
+obvious problem or when a car is stopped for a practice start on reconnaissance.
+<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=3" target="_blank" rel="noopener">
+Document 31 V2, page 3</a> ·
+<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=4" target="_blank" rel="noopener">
+page 4</a>.</p>
+<p class="src">Source: <a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=2" target="_blank"
+rel="noopener">FIA Race Director's Competition Notes V2, page 2</a> ·
 <a href="{FIA_SC2_SC1_LIMIT}#page=1" target="_blank" rel="noopener">FIA Document 23,
 SC2–SC1 time, page 1</a> ·
-<a href="{FIA_RACE_DIRECTORS_NOTES}#page=3" target="_blank" rel="noopener">pit-lane
-marshalling, page 3</a> ·
-<a href="{FIA_RACE_DIRECTORS_NOTES}#page=5" target="_blank" rel="noopener">Safety
-Car resumption, page 5</a> ·
-<a href="{FIA_RACE_DIRECTORS_NOTES}#page=6" target="_blank" rel="noopener">track
-limits and circuit changes, page 6</a>. Values and instructions were visually
-checked against the original images.</p>
+<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=3" target="_blank" rel="noopener">pit-lane
+marshalling and practice starts, page 3</a> ·
+<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=6" target="_blank" rel="noopener">Safety
+Car resumption, page 6</a> ·
+<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=7" target="_blank" rel="noopener">track
+limits and circuit changes, page 7</a>. Values and instructions were visually
+checked against the original images. Document 31 V2 was reviewed separately;
+its FP3 collective test is shown on Schedule.</p>
+"""
+
+
+def _fia_fp3_test_summary():
+    return f"""
+<h2 class="sec">FIA FP3 collective test — Document 31 V2</h2>
+<p>After the last car performs its grid practice start, the Race Director's
+notes call for a Virtual Safety Car while the primary marshalling-system
+communications link is remotely disabled on several cars, requiring those
+cars to use the backup link. The VSC is to end before all cars return to the
+pit lane. This is a planned FP3 test, not a response to an incident.
+<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=7" target="_blank" rel="noopener">
+FIA Document 31 V2, page 7</a>.</p>
 """
 
 
@@ -662,6 +690,7 @@ later FIA parts-use or decision documents before drawing those conclusions.
         _fia_visa_summary()
         + _fia_timetable_summary()
         + _fia_car_display_summary()
+        + _fia_fp3_test_summary()
         + f'<p><strong>Post-season test, Tuesday 8 December:</strong> Cadillac '
         f'confirms Zhou Guanyu in its Pirelli tire-testing car and Felipe Drugovich '
         f'in the Young Driver test car. '
@@ -855,7 +884,7 @@ The pre-session report does not verify what was run in practice.
         f'and 16, and delete the lap times shown. The full source reader stays '
         f'with its single sortable ruling row on <a href="penalties.html">Penalties</a>. '
         f'<a href="{FIA_FP1_DELETED_LAPS}#page=2">Original FIA Document 17, pages 2–3</a>.</div>'
-        f'<div class="callout accent"><strong>Race Director’s notes, 3 December:</strong> '
+        f'<div class="callout accent"><strong>Race Director’s Competition Notes V2 — Document 31:</strong> '
         f'T16 entry/exit track-limit breaches invalidate the current and next lap; '
         f'the Safety Car resumption point is before T9. The T9 kerb is extended, '
         f'the T6 white/blue lines have changed, and Turns 9, 12 and 13 each have '
@@ -863,8 +892,9 @@ The pre-session report does not verify what was run in practice.
         f'during and after Qualifying and on reconnaissance laps when the pit exit '
         f'is open for the Race. <a href="{FIA_SC2_SC1_LIMIT}#page=1">FIA Document '
         f'23, page 1</a> · '
-        f'<a href="{FIA_RACE_DIRECTORS_NOTES}#page=6">FIA notes, page 6</a> · '
-        f'<a href="{FIA_RACE_DIRECTORS_NOTES}#page=2">page 2</a>.</div>'
+        f'<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=3">Document 31 V2, page 3</a> · '
+        f'<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=4">page 4</a> · '
+        f'<a href="{FIA_RACE_DIRECTORS_NOTES_V2}#page=7">FP3 test, page 7</a>.</div>'
         f'<div class="callout"><strong>Finale storylines:</strong> both titles are '
         f'settled, but Driver P3 and several Constructors’ positions remain open. '
         f'Verstappen hopes Red Bull can be more in the fight after Qatar; this is '
