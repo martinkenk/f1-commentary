@@ -45,6 +45,15 @@ FRIDAY_TEAMS_ROUNDUP = (
     "what-the-teams-said-friday-in-abu-dhabi-2026."
     "3EdrjRE3VUBzfMz7XoLzsR"
 )
+PIRELLI_FRIDAY_REPORT = (
+    "https://press.pirelli.com/norris-tops-friday-in-abu-dhabi-on-soft/"
+)
+PIRELLI_FRIDAY_GRAPHIC = "pirelli-abu-dhabi-2026-friday-report.jpg"
+PIRELLI_FRIDAY_GRAPHIC_SOURCE = (
+    "https://content.presspage.com/uploads/2363/"
+    "c7526390-1c7c-4bc1-9440-7d4bbbc550fe/1920_23-ae26-practice3-en.jpg"
+    "?10000"
+)
 PADDOCKINTEL_FP2_LONG_RUN = (
     "https://www.paddockintel.com/feed/"
     "abu-dhabi-gp-2026-fp2-verstappen-long-run-0-29s-faster-than-norris/"
@@ -349,18 +358,50 @@ Grand Prix?”, 2 December 2026</a>.</p>
 def _friday_tyre_wear_review():
     return f"""
 <h2 class="sec">Pirelli's Friday tyre assessment</h2>
-<p>Pirelli Chief Engineer Simone Berra reported that representative stints on all
-three compounds showed low, consistent degradation. Front-tyre graining varied
-by team and driver; cooler FP2 conditions eased rear-tyre thermal management,
-and track evolution was expected to reduce graining. The Soft offered the most
-grip, with degradation broadly in line with Medium and Hard. Pirelli considered
-the Medium viable, saw no clear advantage for the Hard, and said C4/C5
-combinations currently looked most attractive for either a one- or two-stop
-approach. This is a qualitative Friday assessment; Pirelli did not publish
-per-driver average times, numerical degradation rates or fixed race windows.</p>
-<p class="src">Source: <a href="{FRIDAY_TEAMS_ROUNDUP}" target="_blank"
-rel="noopener">Formula1.com Friday team report, 4 December 2026</a>
-(Pirelli's Simone Berra).</p>
+<p>Pirelli reported track temperature falling from nearly 43°C in FP1 to 28°C
+by the end of FP2, while air temperature fell from 30°C to 26°C. In FP2,
+Antonelli completed 23 laps on one C4 Medium set; Bottas and Perez each ran
+21 laps on a C5 Soft set, and Gasly ran 26 laps on C3 Hards. These are observed
+practice stints, not race-set counts or recommended race stint lengths.</p>
+<p>Pirelli Chief Engineer Simone Berra said representative stints on all three
+compounds showed low, consistent degradation. Front-tyre graining varied by
+team and driver; cooler FP2 conditions eased rear-tyre thermal management, and
+track evolution was expected to reduce graining. The Soft offered the most grip,
+with degradation broadly in line with Medium and Hard. Pirelli considered the
+Medium viable, saw no clear advantage for the Hard, and said C4/C5 combinations
+currently looked most attractive for either a one- or two-stop approach. This
+is a qualitative Friday assessment; Pirelli did not publish numerical
+degradation rates or fixed race windows.</p>
+<p>Pirelli's Friday graphic records 2,651 km on C5 across 37 sets, 2,049 km on
+C4 across 29 sets, and 1,468 km on C3 across 21 sets. These are totals across
+practice sessions, not the drivers' remaining race inventory.</p>
+<p class="src">Source: <a href="{PIRELLI_FRIDAY_REPORT}" target="_blank"
+rel="noopener">Pirelli's official Friday report, 4 December 2026</a> ·
+<a href="{FRIDAY_TEAMS_ROUNDUP}" target="_blank" rel="noopener">
+Formula1.com Friday team report, 4 December 2026</a> (Simone Berra).</p>
+"""
+
+
+def _friday_pirelli_graphic():
+    return f"""
+<figure class="circuit-fig">
+<img class="circuit-img tyre-preview-img"
+src="../assets/{PIRELLI_FRIDAY_GRAPHIC}"
+alt="Pirelli's complete Abu Dhabi Friday report infographic: FP1 and FP2 top-three lap times and best times by compound, with practice-only totals of 2,651 km and 37 sets on C5, 2,049 km and 29 sets on C4, and 1,468 km and 21 sets on C3."
+loading="lazy" role="button" tabindex="0"
+onclick="zoomImg(this)"
+onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();zoomImg(this)}}"
+title="Click to zoom / full screen">
+<figcaption>Complete, uncropped Pirelli Friday report graphic. Its tyre statistics
+are aggregate practice use, not remaining race-set inventory.
+<strong>Click to zoom / full screen.</strong>
+<a href="../assets/{PIRELLI_FRIDAY_GRAPHIC}">Full-resolution image</a> ·
+<a href="{PIRELLI_FRIDAY_GRAPHIC_SOURCE}" target="_blank" rel="noopener">
+Published original graphic</a> ·
+<a href="{PIRELLI_FRIDAY_REPORT}" target="_blank" rel="noopener">
+Pirelli's Friday report, 4 December</a>.
+The graphic states rights free for media use.</figcaption>
+</figure>
 """
 
 
@@ -603,7 +644,9 @@ later FIA parts-use or decision documents before drawing those conclusions.
             raise ValueError("Could not locate Abu Dhabi's Friday tyre placeholder")
         pages["tyres"]["body"] = pages["tyres"]["body"].replace(
             tyre_pending,
-            _friday_tyre_wear_review() + _fp2_long_run_analysis(),
+            _friday_tyre_wear_review()
+            + _friday_pirelli_graphic()
+            + _fp2_long_run_analysis(),
             1,
         )
     pages["tyres"]["body"] += _fia_tyre_prescriptions() + _pirelli_tyre_allocation()

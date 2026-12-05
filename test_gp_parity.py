@@ -254,7 +254,31 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.build_pages(uae, self.env)["tyres"]["body"].split()
         )
         self.assertIn("Pirelli's Friday tyre assessment", tyres)
+        self.assertIn(content_abu_dhabi.PIRELLI_FRIDAY_REPORT, tyres)
         self.assertIn("Simone Berra", tyres)
+        self.assertIn("43°C in FP1 to 28°C", tyres)
+        self.assertIn("Antonelli completed 23 laps on one C4 Medium set", tyres)
+        self.assertIn("Bottas and Perez each ran 21 laps on a C5 Soft set", tyres)
+        self.assertIn("Gasly ran 26 laps on C3 Hards", tyres)
+        self.assertIn("observed practice stints, not race-set counts", tyres)
+        self.assertIn("2,651 km on C5 across 37 sets", tyres)
+        self.assertIn("2,049 km on C4 across 29 sets", tyres)
+        self.assertIn("1,468 km on C3 across 21 sets", tyres)
+        self.assertIn("not the drivers' remaining race inventory", tyres)
+        self.assertIn(content_abu_dhabi.PIRELLI_FRIDAY_GRAPHIC_SOURCE, tyres)
+        self.assertEqual(
+            tyres.count(
+                f'src="../assets/{content_abu_dhabi.PIRELLI_FRIDAY_GRAPHIC}"'
+            ),
+            1,
+        )
+        self.assertIn("Complete, uncropped Pirelli Friday report graphic", tyres)
+        self.assertIn('role="button" tabindex="0"', tyres)
+        self.assertIn("Click to zoom / full screen", tyres)
+        self.assertTrue(
+            (Path(build.ROOT) / "assets_src"
+             / content_abu_dhabi.PIRELLI_FRIDAY_GRAPHIC).is_file()
+        )
         self.assertIn("low, consistent degradation", tyres)
         self.assertIn("C4/C5", tyres)
         self.assertIn("PaddockIntel's revised OpenF1-based sample", tyres)
