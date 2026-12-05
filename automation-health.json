@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T09:17:09.129029+00:00",
-  "run_id": "47503109841",
-  "refresh_key": "",
-  "refresh_mode": "",
-  "collection_gp": "",
+  "generated_at": "2026-12-05T09:33:01.077956+00:00",
+  "run_id": "47504548641",
+  "refresh_key": "20261205T093000Z",
+  "refresh_mode": "pre-session",
+  "collection_gp": "united-arab-emirates",
   "collection": {
     "calendar": "success",
     "enrichment": "success",
@@ -15,33 +15,33 @@
   "last_collection_checks": {
     "calendar": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T09:16:15.402022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T09:31:25.221559+00:00"
     },
     "enrichment": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T09:16:15.402022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T09:31:25.221559+00:00"
     },
     "fia_media": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T09:16:15.402022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T09:31:25.221559+00:00"
     },
     "race_tyres": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T09:16:15.402022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T09:31:25.221559+00:00"
     },
     "session_results": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T09:16:15.402022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T09:31:25.221559+00:00"
     },
     "standings": {
       "outcome": "success",
-      "gp": "",
-      "checked_at": "2026-12-05T09:16:15.402022+00:00"
+      "gp": "united-arab-emirates",
+      "checked_at": "2026-12-05T09:31:25.221559+00:00"
     }
   },
   "events": {
@@ -505,16 +505,16 @@
       "sessions": {
         "Practice 1": {
           "digest": "0d2c2d520e4fd48a194dcf6dd2a44790f809c9a667a9b3fb1d82c0724b282ca8",
-          "fetched_at": "2026-12-05T09:16:11+00:00",
+          "fetched_at": "2026-12-05T09:31:24+00:00",
           "retained": false
         },
         "Practice 2": {
           "digest": "4fa8f4ecb7cd379b63bf31e813c9747e3a782504d1081708d2236f46f73477cf",
-          "fetched_at": "2026-12-05T09:16:11+00:00",
+          "fetched_at": "2026-12-05T09:31:24+00:00",
           "retained": false
         }
       },
-      "results_checked_at": "2026-12-05T09:16:11+00:00"
+      "results_checked_at": "2026-12-05T09:31:24+00:00"
     }
   },
   "findings": []
