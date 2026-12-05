@@ -174,6 +174,14 @@ FIA_CURFEW = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_curfew.pdf"
 )
+FIA_CURFEW_PERIOD_3 = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_curfew_period_3.pdf"
+)
+FIA_POST_QUALIFYING_PROCEDURE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_post-qualifying_procedure.pdf"
+)
 FIA_SELF_SCRUTINEERING = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_self_scrutineering.pdf"
@@ -828,6 +836,15 @@ The pre-session report does not verify what was run in practice.
         f'Vandoorne. <a href="{FIA_PU_ELEMENTS_USED}#page=2">Doc 10</a> · '
         f'<a href="{FIA_CURFEW}#page=1">Doc 11</a> · '
         f'<a href="{FIA_SELF_SCRUTINEERING}#page=1">Doc 12</a>.</div>'
+        f'<div class="callout accent"><strong>Latest FIA procedure and curfew reports — Documents 29–30:</strong> '
+        f'Document 29 sets out the post-qualifying return, weighing and interview '
+        f'procedure for the fastest three, the other drivers’ weighing requirements, '
+        f'and restricted Parc Fermé access. Document 30 reports personnel from '
+        f'McLaren, Red Bull Racing, Racing Bulls and Aston Martin within the circuit '
+        f'for 13.5 hours ending three hours before FP3; this was their fourth of four '
+        f'permitted individual exceptions, so the FIA says no action should be taken. '
+        f'<a href="{FIA_POST_QUALIFYING_PROCEDURE}#page=2">Doc 29, page 2</a> · '
+        f'<a href="{FIA_CURFEW_PERIOD_3}#page=1">Doc 30, page 1</a>.</div>'
         f'<div class="callout accent"><strong>FP1 pit-lane fine — FIA Document 15:</strong> '
         f'Nico Hulkenberg’s car exceeded the event’s 80 km/h pit-lane limit by '
         f'5.9 km/h, at 85.9 km/h. The stewards fined competitor Audi Revolut F1 '
@@ -888,6 +905,22 @@ source-specific explanation.
 <a href="{FIA_SELF_SCRUTINEERING}#page=1">FIA Document 12</a> ·
 <a href="{FIA_CURFEW}#page=1">FIA Document 11</a>.</p>
 """
+    pages["schedule"]["body"] += f"""
+<h2 class="sec">Qualifying procedure and curfew — FIA Documents 29–30</h2>
+<p>Document 29 sets the post-qualifying route and media procedure: the fastest
+three return to the Pit Lane, are weighed by the FIA, then complete interviews
+in Parc Fermé; other drivers also have specified weighing requirements, and
+access to the designated area is restricted. Its diagrams show the Parc Fermé
+route and qualifying layout.
+<a href="{FIA_POST_QUALIFYING_PROCEDURE}#page=2">Original FIA Document 29,
+pages 2–4</a>.</p>
+<p>Document 30 reports personnel from McLaren, Red Bull Racing, Racing Bulls
+and Aston Martin within the circuit from 22:00 on 4 December until 11:30 on
+5 December, a 13.5-hour period ending three hours before FP3. It was the fourth
+of four individual exceptions permitted for each named team this season; the
+FIA says no action should be taken. This is a curfew report, not a penalty.
+<a href="{FIA_CURFEW_PERIOD_3}#page=1">Original FIA Document 30, page 1</a>.</p>
+"""
     penalty_intro = f"""
 <div class="callout accent"><strong>Curfew report — FIA Document 11, 4 December:</strong>
 the FIA Technical Delegate reports that Mercedes night personnel were within
@@ -897,6 +930,14 @@ of six permitted individual exceptions for the season; the report says no
 action should be taken. It is a curfew report, not a driver penalty.
 <a href="{FIA_CURFEW}#page=1" target="_blank" rel="noopener">
 Original FIA Document 11, page 1</a>.</div>
+<div class="callout accent"><strong>Latest curfew report — FIA Document 30, 5 December:</strong>
+McLaren, Red Bull Racing, Racing Bulls and Aston Martin personnel were within
+the circuit from 22:00 on 4 December until 11:30 on 5 December, a 13.5-hour
+period ending three hours before FP3. It was the fourth of four permitted
+individual exceptions for each named team; the FIA says no action should be
+taken. This is a curfew report, not a driver penalty.
+<a href="{FIA_CURFEW_PERIOD_3}#page=1" target="_blank" rel="noopener">
+Original FIA Document 30, page 1</a>.</div>
 <div class="callout accent"><strong>FP1 pit-lane speeding — FIA Document 15:</strong>
 car 27 (Nico Hulkenberg) was recorded at 85.9 km/h against the event's 80 km/h
 limit, 5.9 km/h over. The stewards fined competitor Audi Revolut F1 Team €600;

@@ -720,6 +720,12 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["notes"]["body"])
         self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2",
                       pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.FIA_POST_QUALIFYING_PROCEDURE + "#page=2",
+                      pages["notes"]["body"])
+        self.assertIn(content_abu_dhabi.FIA_CURFEW_PERIOD_3 + "#page=1",
+                      pages["notes"]["body"])
+        self.assertIn("fourth of four permitted individual exceptions",
+                      pages["notes"]["body"])
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
         self.assertIn("Latest completed session — FP2", pages["notes"]["body"])
         self.assertIn("1:25.178", pages["notes"]["body"])
@@ -830,6 +836,8 @@ class GPParityTests(unittest.TestCase):
             (content_abu_dhabi.FIA_FP2_GASLY_DECISION, [1, 2]),
             (content_abu_dhabi.FIA_FP2_STROLL_DECISION, [1, 2]),
             (content_abu_dhabi.FIA_FP1_FP2_SCRUTINEERING, [1, 2, 3, 4]),
+            (content_abu_dhabi.FIA_POST_QUALIFYING_PROCEDURE, [2, 3, 4]),
+            (content_abu_dhabi.FIA_CURFEW_PERIOD_3, [1]),
         ):
             document = next(doc for doc in media["documents"] if doc["url"] == source)
             self.assertEqual(review["fia_sha256"][source], document["sha256"])
@@ -841,7 +849,21 @@ class GPParityTests(unittest.TestCase):
                 self.assertTrue(
                     (Path(__file__).parent / "assets_src" / page["asset"]).is_file()
                 )
+        schedule_gallery = f1lib.render_fia_media(
+            ctx, "schedule", pages["schedule"]["body"]
+        )
+        self.assertIn("Original FIA Document 29", pages["schedule"]["body"])
+        self.assertIn("This is a curfew report, not a driver penalty",
+                      pages["penalties"]["body"])
+        for asset in (
+            "fia-united-arab-emirates-b90bf5b185db-bac2ba99b37bc195-p2.png",
+            "fia-united-arab-emirates-b90bf5b185db-bac2ba99b37bc195-p3.png",
+            "fia-united-arab-emirates-b90bf5b185db-bac2ba99b37bc195-p4.png",
+            "fia-united-arab-emirates-b750a75745bd-ab7918989719061e-p1.png",
+        ):
+            self.assertIn(f"../assets/{asset}", schedule_gallery)
         schedule = " ".join(pages["schedule"]["body"].split())
+        self.assertIn("fourth of four individual exceptions", schedule)
         self.assertIn("between 12:00 and 13:00 local", schedule)
         self.assertIn(content_abu_dhabi.FIA_CAR_DISPLAY_PROCEDURE + "#page=2", schedule)
         upgrades = " ".join(pages["upgrades"]["body"].split())
