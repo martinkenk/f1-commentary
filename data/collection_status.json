@@ -1,32 +1,32 @@
 {
   "calendar": {
     "outcome": "success",
-    "gp": "united-arab-emirates",
-    "checked_at": "2026-12-05T09:31:25.221559+00:00"
+    "gp": "",
+    "checked_at": "2026-12-05T10:53:25.065145+00:00"
   },
   "enrichment": {
     "outcome": "success",
-    "gp": "united-arab-emirates",
-    "checked_at": "2026-12-05T09:31:25.221559+00:00"
+    "gp": "",
+    "checked_at": "2026-12-05T10:53:25.065145+00:00"
   },
   "fia_media": {
     "outcome": "success",
-    "gp": "united-arab-emirates",
-    "checked_at": "2026-12-05T09:31:25.221559+00:00"
+    "gp": "",
+    "checked_at": "2026-12-05T10:53:25.065145+00:00"
   },
   "race_tyres": {
     "outcome": "success",
-    "gp": "united-arab-emirates",
-    "checked_at": "2026-12-05T09:31:25.221559+00:00"
+    "gp": "",
+    "checked_at": "2026-12-05T10:53:25.065145+00:00"
   },
   "session_results": {
     "outcome": "success",
-    "gp": "united-arab-emirates",
-    "checked_at": "2026-12-05T09:31:25.221559+00:00"
+    "gp": "",
+    "checked_at": "2026-12-05T10:53:25.065145+00:00"
   },
   "standings": {
     "outcome": "success",
-    "gp": "united-arab-emirates",
-    "checked_at": "2026-12-05T09:31:25.221559+00:00"
+    "gp": "",
+    "checked_at": "2026-12-05T10:53:25.065145+00:00"
   }
 }
