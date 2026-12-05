@@ -94,14 +94,18 @@
     },
     {
       "topic": "FP3 stewarding",
-      "title": "Stewards delete FP3 lap times after Turn 16 double yellow",
+      "title": "Stewards issue separate FP3 double-yellow and track-use rulings",
       "date": "2026-12-05",
-      "summary": "FIA Document 33 lists four Free Practice 3 entries at Turn 16: Gabriel Bortoleto twice (one line marked PIT), Oliver Bearman and Nico Hulkenberg. The stewards ordered deletion of the listed lap times under Article 12.4.1.e; no separate grid or race penalty is stated.",
-      "why_it_matters": "This is a lap-time deletion ruling, not an additional grid or race sanction. The Penalties page keeps the full source image with its sortable ruling row.",
+      "summary": "FIA Document 33 lists four Free Practice 3 entries at Turn 16 for the separate double-yellow ruling: Gabriel Bortoleto twice (one marked PIT), Oliver Bearman and Nico Hulkenberg. Document 34 lists 31 entries involving 15 drivers for not using the track at Turns 1, 7, 9, 12 and 16. Both decisions order deletion of the listed lap times under Article 12.4.1.e; neither states a separate grid or race penalty.",
+      "why_it_matters": "These are two distinct FP3 rulings: Document 33 concerns double yellow at Turn 16, while Document 34 cites the track-use provisions. The Penalties page keeps each sortable row with its own complete source images.",
       "sources": [
         {
           "label": "FIA Document 33 — FP3 double-yellow lap-time deletions, page 2",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times_-_double_yellow_flags.pdf#page=2"
+        },
+        {
+          "label": "FIA Document 34 — FP3 track-use lap-time deletions, pages 2–3",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf#page=2"
         },
         {
           "label": "FIA Abu Dhabi document listing",

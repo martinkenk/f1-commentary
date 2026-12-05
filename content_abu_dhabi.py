@@ -106,6 +106,10 @@ FIA_FP3_DOUBLE_YELLOW = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times_-_double_yellow_flags.pdf"
 )
+FIA_FP3_TRACK_USE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf"
+)
 FIA_FP2_DELETED_LAPS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf"
@@ -1025,6 +1029,16 @@ deletion, not a separate grid or race penalty. The complete page image stays
 with its sortable row below.
 <a href="{FIA_FP3_DOUBLE_YELLOW}#page=2" target="_blank" rel="noopener">
 Original FIA Document 33, page 2</a>.</div>
+<div class="callout accent"><strong>Separate FP3 track-use ruling — FIA Document 34:</strong>
+the stewards list 31 entries involving 15 drivers for not using the track at
+Turns 1, 7, 9, 12 and 16. They ordered deletion of the lap times shown under
+Article 12.4.1.e of the International Sporting Code, citing Appendix L,
+Chapter IV, Article 2(c) and Article B1.8.6 of the FIA Formula 1 Regulations.
+This is distinct from Document 33's double-yellow ruling and specifies no
+separate grid or race penalty. Both substantive page images remain with the
+sortable ruling row below.
+<a href="{FIA_FP3_TRACK_USE}#page=2" target="_blank" rel="noopener">
+Original FIA Document 34, pages 2–3</a>.</div>
 """
     pages["penalties"] = {
         "kicker": "Stewards",
@@ -1134,6 +1148,14 @@ elements or establish a grid penalty.
         f'the document cites Article B1.8.4b of the FIA Formula 1 Regulations. This '
         f'is a lap-time deletion, not a separate grid or race penalty. '
         f'<a href="{FIA_FP3_DOUBLE_YELLOW}#page=2">FIA Document 33, page 2</a> · '
+        f'<a href="penalties.html">Sortable source-linked ruling</a>.</div>'
+        f'<div class="callout accent"><strong>Separate FP3 track-use ruling — FIA Document 34:</strong> '
+        f'the stewards list 31 entries involving 15 drivers for not using the track '
+        f'at Turns 1, 7, 9, 12 and 16, and order deletion of the lap times shown under '
+        f'Article 12.4.1.e. They cite Appendix L, Chapter IV, Article 2(c) and Article '
+        f'B1.8.6 of the FIA Formula 1 Regulations. This is distinct from Document 33’s '
+        f'double-yellow ruling; no separate grid or race penalty is stated. '
+        f'<a href="{FIA_FP3_TRACK_USE}#page=2">FIA Document 34, pages 2–3</a> · '
         f'<a href="penalties.html">Sortable source-linked ruling</a>.</div>'
         f'<div class="callout accent"><strong>FP2 reliability and stewarding:</strong> '
         f'Formula1.com reports a sudden loss of power for Lance Stroll but gives '

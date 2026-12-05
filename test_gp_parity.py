@@ -755,6 +755,12 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Bortoleto twice (one marked PIT)", pages["penalties"]["body"])
         self.assertIn("not a separate grid or race penalty",
                       pages["penalties"]["body"])
+        self.assertIn("31 entries involving 15 drivers",
+                      pages["penalties"]["body"])
+        self.assertIn("Turns 1, 7, 9, 12 and 16",
+                      pages["penalties"]["body"])
+        self.assertIn(content_abu_dhabi.FIA_FP3_TRACK_USE,
+                      pages["penalties"]["body"])
         for source in (
             content_abu_dhabi.FIA_SUMMONS_GASLY,
             content_abu_dhabi.FIA_SUMMONS_HULKENBERG,
@@ -784,7 +790,9 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("1:24.902", notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_CLASSIFICATION, notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW, notes)
+        self.assertIn(content_abu_dhabi.FIA_FP3_TRACK_USE, notes)
         self.assertIn("four entries at Turn 16", notes)
+        self.assertIn("31 entries involving 15 drivers", notes)
         stewarding = next(
             item for item in briefing["items"] if item["topic"] == "FP2 stewarding"
         )
@@ -814,6 +822,12 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW + "#page=2",
             {source["url"] for source in fp3_ruling["sources"]},
         )
+        self.assertIn("31 entries involving 15 drivers",
+                      fp3_ruling["summary"])
+        self.assertTrue({
+            content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW + "#page=2",
+            content_abu_dhabi.FIA_FP3_TRACK_USE + "#page=2",
+        }.issubset({source["url"] for source in fp3_ruling["sources"]}))
         constructors = next(
             item for item in briefing["items"]
             if item["topic"] == "Constructors' standings"
@@ -842,6 +856,7 @@ class GPParityTests(unittest.TestCase):
             ),
             (content_abu_dhabi.FIA_FP2_CLASSIFICATION, [2]),
             (content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW, [2]),
+            (content_abu_dhabi.FIA_FP3_TRACK_USE, [2, 3]),
             (content_abu_dhabi.FIA_SUMMONS_GASLY, [1]),
             (content_abu_dhabi.FIA_SUMMONS_HULKENBERG, [1]),
             (content_abu_dhabi.FIA_SUMMONS_PIASTRI, [1]),
