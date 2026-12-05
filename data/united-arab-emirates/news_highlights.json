@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T15:50:00Z",
+  "reviewed_at": "2026-12-05T16:44:32Z",
   "expires_at": "2026-12-06T12:00:00Z",
   "through_session": "Qualifying",
   "feed_fingerprint": "1b49c3a3a1d795861dc2bb9687695f03528d4c6811a07ff9ef6da4d7d87a8d8a",
@@ -30,12 +30,16 @@
       ]
     },
     {
-      "topic": "Unsafe-release summons",
-      "title": "Verstappen and Bearman summoned over alleged unsafe release",
+      "topic": "Unsafe-release ruling",
+      "title": "Haas fined €5,000 after unsafe release in qualifying",
       "date": "2026-12-05",
-      "summary": "FIA Document 36 summons Max Verstappen (car 3) over an alleged unsafe release by car 87 at 18:43. Document 35 separately summons Oliver Bearman (car 87) in relation to the same alleged release. Both direct the driver and team representative to report to the stewards at 19:30 local. These are summons, not findings or penalties.",
-      "why_it_matters": "The hearing is scheduled for after qualifying; no outcome is asserted from the summons. Check the FIA listing for a later decision before describing any sanction.",
+      "summary": "FIA Document 39 resolves the unsafe-release summons: the stewards found car 87 was released into car 3's path and fined TGR Haas F1 Team €5,000. The fine is imposed on the competitor, not Bearman personally; the earlier summonses were not findings.",
+      "why_it_matters": "The hearing is resolved, but the decision does not state a driver grid penalty. Keep the team fine distinct from any starting-order change.",
       "sources": [
+        {
+          "label": "FIA Document 39 — unsafe-release decision, page 1",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_87_-_unsafe_release.pdf#page=1"
+        },
         {
           "label": "FIA Document 36 — Max Verstappen summons, page 1",
           "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_3_-_alleged_unsafe_release_by_car_87.pdf#page=1"
@@ -97,19 +101,19 @@
       ]
     },
     {
-      "topic": "FP3 stewarding",
-      "title": "Stewards issue separate FP3 double-yellow and track-use rulings",
+      "topic": "Qualifying stewarding",
+      "title": "Piastri receives no further action; stewards delete seven lap times",
       "date": "2026-12-05",
-      "summary": "FIA Document 33 lists four Free Practice 3 entries at Turn 16 for the separate double-yellow ruling: Gabriel Bortoleto twice (one marked PIT), Oliver Bearman and Nico Hulkenberg. Document 34 lists 31 entries involving 15 drivers for not using the track at Turns 1, 7, 9, 12 and 16. Both decisions order deletion of the listed lap times under Article 12.4.1.e; neither states a separate grid or race penalty.",
-      "why_it_matters": "These are two distinct FP3 rulings: Document 33 concerns double yellow at Turn 16, while Document 34 cites the track-use provisions. The Penalties page keeps each sortable row with its own complete source images.",
+      "summary": "FIA Document 40 says Oscar Piastri exceeded the 1:35.0 SC2–SC1 limit on lap 4 of Q1 but the stewards took no further action. Document 41 lists seven deleted lap-time entries at Turns 1, 2, 6 and 16 involving Lance Stroll, Rafael Camara twice, Kimi Antonelli, Nico Hulkenberg twice and Isack Hadjar.",
+      "why_it_matters": "The no-action ruling and lap deletions do not establish a separate grid penalty. The official Starting Grid remains unpublished; the Penalties page retains the source image with each sortable ruling.",
       "sources": [
         {
-          "label": "FIA Document 33 — FP3 double-yellow lap-time deletions, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times_-_double_yellow_flags.pdf#page=2"
+          "label": "FIA Document 40 — Qualifying SC2–SC1 ruling, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf#page=2"
         },
         {
-          "label": "FIA Document 34 — FP3 track-use lap-time deletions, pages 2–3",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf#page=2"
+          "label": "FIA Document 41 — Qualifying deleted lap times, page 2",
+          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf#page=2"
         },
         {
           "label": "FIA Abu Dhabi document listing",

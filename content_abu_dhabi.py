@@ -133,6 +133,18 @@ FIA_FP2_DELETED_LAPS = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf"
 )
+FIA_QUALIFYING_DELETED_LAPS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf"
+)
+FIA_QUALIFYING_SC2_SC1 = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf"
+)
+FIA_UNSAFE_RELEASE_DECISION = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_infringement_-_car_87_-_unsafe_release.pdf"
+)
 FIA_FP2_GASLY_DECISION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf"
@@ -1013,17 +1025,21 @@ individual exceptions for each named team; the FIA says no action should be
 taken. This is a curfew report, not a driver penalty.
 <a href="{FIA_CURFEW_PERIOD_3}#page=1" target="_blank" rel="noopener">
 Original FIA Document 30, page 1</a>.</div>
-<div class="callout accent"><strong>Unsafe-release summons — FIA Documents 35–36:</strong>
-Document 36 summons Max Verstappen (car 3) over an alleged unsafe release by
-car 87 at 18:43; Document 35 separately summons Oliver Bearman (car 87) in
-relation to the same alleged release. Both direct the driver and team
-representative to report to the stewards at 19:30 local. These are summons,
-not findings or penalties; check the FIA listing for any later decision.
-<a href="{FIA_SUMMONS_VERSTAPPEN}#page=1" target="_blank" rel="noopener">
-Document 36, page 1</a> ·
-<a href="{FIA_SUMMONS_BEARMAN}#page=1" target="_blank" rel="noopener">
-Document 35, page 1</a> ·
-<a href="{FIA_EVENT_LISTING}">FIA event listing</a>.</div>
+<div class="callout accent"><strong>Qualifying decisions — FIA Documents 39–41:</strong>
+Document 39 resolves the unsafe-release summons: the stewards found car 87 was
+released into car 3's path and fined TGR Haas F1 Team €5,000; this is a team
+fine, not a driver penalty. Document 40 records Oscar Piastri exceeding the
+1:35.0 SC2–SC1 limit on lap 4 of Q1, but takes no further action. Document 41
+lists seven deleted lap-time entries involving Lance Stroll, Rafael Camara
+(twice), Kimi Antonelli, Nico Hulkenberg (twice) and Isack Hadjar at Turns 1,
+2, 6 and 16. The deletion is not a separate grid or race penalty; each ruling
+keeps its own sortable source reader below.
+<a href="{FIA_UNSAFE_RELEASE_DECISION}#page=1" target="_blank" rel="noopener">
+Document 39, page 1</a> ·
+<a href="{FIA_QUALIFYING_SC2_SC1}#page=2" target="_blank" rel="noopener">
+Document 40, page 2</a> ·
+<a href="{FIA_QUALIFYING_DELETED_LAPS}#page=2" target="_blank" rel="noopener">
+Document 41, page 2</a>.</div>
 <div class="callout accent"><strong>FP1 pit-lane speeding — FIA Document 15:</strong>
 car 27 (Nico Hulkenberg) was recorded at 85.9 km/h against the event's 80 km/h
 limit, 5.9 km/h over. The stewards fined competitor Audi Revolut F1 Team €600;
@@ -1182,15 +1198,19 @@ elements or establish a grid penalty.
         f'21:07 local under Article B3.4.3a. This is a Parc Fermé procedure, not a '
         f'classification change or penalty. '
         f'<a href="{FIA_COVERS_ON_TIME}#page=1">FIA Document 38, page 1</a>.</div>'
-        f'<div class="callout accent"><strong>Unsafe-release summons — FIA Documents 35–36:</strong> '
-        f'Document 36 summons Max Verstappen (car 3) over an alleged unsafe release '
-        f'by car 87 at 18:43; Document 35 separately summons Oliver Bearman (car 87) '
-        f'in relation to the same alleged release. Both direct the driver and team '
-        f'representative to report to the stewards at 19:30 local. These are summons, '
-        f'not findings or penalties; check the FIA listing for any later decision. '
-        f'<a href="{FIA_SUMMONS_VERSTAPPEN}#page=1">Doc 36, page 1</a> · '
-        f'<a href="{FIA_SUMMONS_BEARMAN}#page=1">Doc 35, page 1</a> · '
-        f'<a href="{FIA_EVENT_LISTING}">FIA event listing</a>.</div>'
+        f'<div class="callout accent"><strong>Qualifying decisions — FIA Documents 39–41:</strong> '
+        f'Document 39 resolves the unsafe-release summons: the stewards found car 87 '
+        f'was released into car 3’s path and fined TGR Haas F1 Team €5,000; this is a '
+        f'team fine, not a driver penalty. Document 40 records Oscar Piastri exceeding '
+        f'the 1:35.0 SC2–SC1 limit on lap 4 of Q1, but takes no further action. '
+        f'Document 41 lists seven deleted lap-time entries involving Lance Stroll, '
+        f'Rafael Camara (twice), Kimi Antonelli, Nico Hulkenberg (twice) and Isack '
+        f'Hadjar at Turns 1, 2, 6 and 16. The deletions are not separate grid or race '
+        f'penalties; see each sortable source-linked ruling. '
+        f'<a href="{FIA_UNSAFE_RELEASE_DECISION}#page=1">Doc 39, page 1</a> · '
+        f'<a href="{FIA_QUALIFYING_SC2_SC1}#page=2">Doc 40, page 2</a> · '
+        f'<a href="{FIA_QUALIFYING_DELETED_LAPS}#page=2">Doc 41, page 2</a> · '
+        f'<a href="penalties.html">Penalties &amp; Stewards</a>.</div>'
         f'<div class="callout accent"><strong>FP3 double-yellow ruling — FIA Document 33:</strong> '
         f'four entries at Turn 16 cover Gabriel Bortoleto twice (one marked PIT), '
         f'Oliver Bearman and Nico Hulkenberg. The stewards ordered deletion of the '

@@ -211,25 +211,20 @@ class GPParityTests(unittest.TestCase):
                 content_abu_dhabi.HAAS_AUDI_P7_REPORT, pages[surface]["body"]
             )
 
-    def test_abu_dhabi_unsafe_release_summons_are_not_reported_as_findings(self):
+    def test_abu_dhabi_unsafe_release_summons_are_superseded_by_the_ruling(self):
         briefing = json.loads(
             (Path(__file__).parent / "data/united-arab-emirates/news_highlights.json").read_text()
         )
         item = next(
             item for item in briefing["items"]
-            if item["topic"] == "Unsafe-release summons"
+            if item["topic"] == "Unsafe-release ruling"
         )
-        self.assertIn("Max Verstappen (car 3)", item["summary"])
-        self.assertIn("Oliver Bearman (car 87)", item["summary"])
-        self.assertIn("19:30 local", item["summary"])
-        self.assertIn("summons, not findings or penalties", item["summary"])
-        self.assertEqual(
+        self.assertIn("resolves the unsafe-release summons", item["summary"])
+        self.assertIn("fined TGR Haas F1 Team €5,000", item["summary"])
+        self.assertIn("not Bearman personally", item["summary"])
+        self.assertIn(
+            content_abu_dhabi.FIA_UNSAFE_RELEASE_DECISION + "#page=1",
             {source["url"] for source in item["sources"]},
-            {
-                content_abu_dhabi.FIA_SUMMONS_VERSTAPPEN + "#page=1",
-                content_abu_dhabi.FIA_SUMMONS_BEARMAN + "#page=1",
-                content_abu_dhabi.FIA_EVENT_LISTING,
-            },
         )
 
         uae = next(
@@ -239,10 +234,12 @@ class GPParityTests(unittest.TestCase):
         uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         pages = content_abu_dhabi.build_pages(uae, self.env)
         for surface in ("penalties", "notes"):
-            self.assertIn("FIA Documents 35–36", pages[surface]["body"])
-            self.assertIn(content_abu_dhabi.FIA_SUMMONS_VERSTAPPEN, pages[surface]["body"])
-            self.assertIn(content_abu_dhabi.FIA_SUMMONS_BEARMAN, pages[surface]["body"])
-            self.assertIn("not findings or penalties", pages[surface]["body"])
+            self.assertIn("Qualifying decisions — FIA Documents 39–41",
+                          pages[surface]["body"])
+            self.assertIn(content_abu_dhabi.FIA_UNSAFE_RELEASE_DECISION,
+                          pages[surface]["body"])
+            self.assertIn("fined TGR Haas F1 Team €5,000", pages[surface]["body"])
+            self.assertIn("no further action", pages[surface]["body"])
 
     def test_abu_dhabi_friday_reliability_reports_new_racing_bulls_failures(self):
         uae = next(
@@ -842,16 +839,34 @@ class GPParityTests(unittest.TestCase):
         self.assertIn(content_abu_dhabi.FIA_FP3_TRACK_USE, notes)
         self.assertIn("four entries at Turn 16", notes)
         self.assertIn("31 entries involving 15 drivers", notes)
+        self.assertIn("Qualifying decisions — FIA Documents 39–41", notes)
+        self.assertIn("fined TGR Haas F1 Team €5,000", notes)
+        self.assertIn("1:35.0 SC2–SC1 limit on lap 4 of Q1", notes)
+        self.assertIn("seven deleted lap-time entries", notes)
+        self.assertIn(
+            content_abu_dhabi.FIA_QUALIFYING_DELETED_LAPS + "#page=2",
+            notes,
+        )
+        self.assertIn("Doc 41", pages["penalties"]["body"])
+        self.assertIn(
+            "../assets/fia-united-arab-emirates-9715d7ddb949-"
+            "92f5306ae3b35d82-p2.png",
+            pages["penalties"]["body"],
+        )
+        self.assertIn(
+            "Lance Stroll; Rafael Camara; Kimi Antonelli; "
+            "Nico Hulkenberg; Isack Hadjar",
+            pages["penalties"]["body"],
+        )
         unsafe_release = next(
             item for item in briefing["items"]
-            if item["topic"] == "Unsafe-release summons"
+            if item["topic"] == "Unsafe-release ruling"
         )
-        self.assertIn("FIA Document 36 summons Max Verstappen", unsafe_release["summary"])
-        self.assertIn("Document 35 separately summons Oliver Bearman",
+        self.assertIn("resolves the unsafe-release summons",
                       unsafe_release["summary"])
+        self.assertIn("€5,000", unsafe_release["summary"])
         self.assertTrue({
-            content_abu_dhabi.FIA_SUMMONS_VERSTAPPEN + "#page=1",
-            content_abu_dhabi.FIA_SUMMONS_BEARMAN + "#page=1",
+            content_abu_dhabi.FIA_UNSAFE_RELEASE_DECISION + "#page=1",
         }.issubset({source["url"] for source in unsafe_release["sources"]}))
         self.assertIn(content_abu_dhabi.FIA_FP2_GASLY_DECISION,
                       pages["penalties"]["body"])
@@ -866,20 +881,20 @@ class GPParityTests(unittest.TestCase):
                       {source["url"] for source in championship["sources"]})
         fp3_ruling = next(
             item for item in briefing["items"]
-            if item["topic"] == "FP3 stewarding"
+            if item["topic"] == "Qualifying stewarding"
         )
-        self.assertIn("four Free Practice 3 entries at Turn 16",
+        self.assertIn("1:35.0 SC2–SC1 limit on lap 4 of Q1",
                       fp3_ruling["summary"])
-        self.assertIn("Bortoleto twice", fp3_ruling["summary"])
+        self.assertIn("seven deleted lap-time entries", fp3_ruling["summary"])
         self.assertIn(
-            content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW + "#page=2",
+            content_abu_dhabi.FIA_QUALIFYING_SC2_SC1 + "#page=2",
             {source["url"] for source in fp3_ruling["sources"]},
         )
-        self.assertIn("31 entries involving 15 drivers",
+        self.assertIn("Rafael Camara twice",
                       fp3_ruling["summary"])
         self.assertTrue({
-            content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW + "#page=2",
-            content_abu_dhabi.FIA_FP3_TRACK_USE + "#page=2",
+            content_abu_dhabi.FIA_QUALIFYING_SC2_SC1 + "#page=2",
+            content_abu_dhabi.FIA_QUALIFYING_DELETED_LAPS + "#page=2",
         }.issubset({source["url"] for source in fp3_ruling["sources"]}))
         constructors = next(
             item for item in briefing["items"]
@@ -903,6 +918,9 @@ class GPParityTests(unittest.TestCase):
         for source, expected_pages in (
             (content_abu_dhabi.FIA_ENTRY_LIST, [2]),
             (content_abu_dhabi.FIA_SC2_SC1_LIMIT, [1]),
+            (content_abu_dhabi.FIA_UNSAFE_RELEASE_DECISION, [1]),
+            (content_abu_dhabi.FIA_QUALIFYING_SC2_SC1, [2]),
+            (content_abu_dhabi.FIA_QUALIFYING_DELETED_LAPS, [2]),
             (
                 content_abu_dhabi.FIA_CAR_PRESENTATION_SUBMISSIONS,
                 list(range(2, 16)),
@@ -1066,7 +1084,10 @@ class GPParityTests(unittest.TestCase):
                        content_abu_dhabi.FIA_CIRCUIT_MAP,
                        content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES,
                        content_abu_dhabi.FIA_SC2_SC1_LIMIT,
-                       content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION):
+                       content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION,
+                       content_abu_dhabi.FIA_UNSAFE_RELEASE_DECISION,
+                       content_abu_dhabi.FIA_QUALIFYING_SC2_SC1,
+                       content_abu_dhabi.FIA_QUALIFYING_DELETED_LAPS):
             self.assertRegex(review["fia_sha256"][source], r"^[0-9a-f]{64}$")
             self.assertTrue(any(doc["url"] == source for doc in media["documents"]))
         sc2_sc1_doc = next(
