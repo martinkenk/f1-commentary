@@ -1,15 +1,15 @@
 {
-  "reviewed_at": "2026-12-05T16:44:32Z",
+  "reviewed_at": "2026-12-05T18:14:00Z",
   "expires_at": "2026-12-06T12:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "1b49c3a3a1d795861dc2bb9687695f03528d4c6811a07ff9ef6da4d7d87a8d8a",
+  "feed_fingerprint": "ba415e281ee1ba81b3f805f986a52002ad18f4f832ad8be636689c387c08dde8",
   "items": [
     {
       "topic": "Qualifying classification",
-      "title": "Hadjar claims maiden pole ahead of Antonelli and Russell",
+      "title": "Hadjar takes maiden pole as Mercedes recover to the front row",
       "date": "2026-12-05",
-      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 37 page 2 and the official Qualifying table agree across all 22 entrants. Kimi Antonelli was second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164. This remains a provisional classification; the official Starting Grid is unpublished.",
-      "why_it_matters": "The provisional qualifying classification is now the latest completed session. Do not treat it as the final starting order while the official Starting Grid remains unpublished.",
+      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 37 page 2 and the official Qualifying table agree across all 22 entrants. Kimi Antonelli was second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164. The post-qualifying interviews report Mercedes’ recovery from a difficult Friday while testing different specifications ahead of 2027; Russell locked up after going purple in Sector 1, and Antonelli cited the roughly 10°C track-temperature drop from FP3. This remains a provisional classification; the official Starting Grid is unpublished.",
+      "why_it_matters": "The Mercedes recovery adds context to the final qualifying session, but practice-to-qualifying setup and track-condition changes do not establish race form. Do not treat the provisional classification as the final starting order while the official Starting Grid remains unpublished.",
       "sources": [
         {
           "label": "Formula1.com official Qualifying results",
@@ -18,6 +18,14 @@
         {
           "label": "Formula1.com official Qualifying report",
           "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q"
+        },
+        {
+          "label": "Formula1.com: Antonelli on Mercedes’ qualifying turnaround",
+          "url": "https://www.formula1.com/en/latest/article/im-really-happy-with-the-turnaround-antonelli-praises-mercedes-after-securing-front-row-start-in-abu-dhabi-qualifying.4Bu7oohEdnIKeUEOF1yXeC"
+        },
+        {
+          "label": "Formula1.com: Russell on Mercedes’ qualifying turnaround",
+          "url": "https://www.formula1.com/en/latest/article/theres-no-way-we-could-have-predicted-this-russell-hails-mercedes-for-abu-dhabi-turnaround-after-p3-in-qualifying.2PxwBIyLvRQ1NhaH9rAsdh"
         },
         {
           "label": "FIA Document 37, provisional Qualifying classification, page 2",
@@ -77,10 +85,10 @@
     },
     {
       "topic": "Constructors' standings",
-      "title": "Three Constructors' positions remain open after Qatar",
-      "date": "2026-12-04",
-      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values.",
-      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas.",
+      "title": "Constructor battles remain open as Piastri qualifies P5 and Norris P7",
+      "date": "2026-12-05",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values. McLaren's Oscar Piastri qualified P5 and Lando Norris P7; both told Formula1.com they lacked pace. Audi's Gabriel Bortoleto qualified P16 after a reported power-unit issue stopped him early in Q2; Nico Hulkenberg qualified P12, ahead of Haas's Oliver Bearman in P14. The final official Starting Grid remains unpublished.",
+      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas. McLaren's P5/P7 qualifying result and Bortoleto's Q2 issue add context, but the official Starting Grid remains unpublished.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams' standings",
@@ -95,29 +103,29 @@
           "url": "https://www.formula1.com/en/latest/article/they-surprised-me-hadjar-wary-of-mclarens-pace-in-abu-dhabi-as-red-bull-eye-p3-finish-in-standings.7Mj3vLDcAb4igz8sGHjG4U"
         },
         {
+          "label": "Formula1.com: Bortoleto on his Q2 power-unit issue and Audi's P7 fight, 5 December",
+          "url": "https://www.formula1.com/en/latest/article/its-very-frustrating-bortoleto-reacts-to-qualifying-issue-amid-audis-battle-with-haas-in-abu-dhabi.2LmPjIsk3kWuWYEd4x3IjN"
+        },
+        {
+          "label": "Formula1.com: Norris and Piastri rue McLaren's Qualifying pace, 5 December",
+          "url": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU"
+        },
+        {
           "label": "Formula1.com official Qatar race result (2026 P8/P10 points)",
           "url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result"
         }
       ]
     },
     {
-      "topic": "Qualifying stewarding",
-      "title": "Piastri receives no further action; stewards delete seven lap times",
+      "topic": "Race strategy",
+      "title": "Pirelli keeps one- and two-stop Abu Dhabi strategies in play",
       "date": "2026-12-05",
-      "summary": "FIA Document 40 says Oscar Piastri exceeded the 1:35.0 SC2–SC1 limit on lap 4 of Q1 but the stewards took no further action. Document 41 lists seven deleted lap-time entries at Turns 1, 2, 6 and 16 involving Lance Stroll, Rafael Camara twice, Kimi Antonelli, Nico Hulkenberg twice and Isack Hadjar.",
-      "why_it_matters": "The no-action ruling and lap deletions do not establish a separate grid penalty. The official Starting Grid remains unpublished; the Penalties page retains the source image with each sortable ruling.",
+      "summary": "In its post-qualifying report, Pirelli Motorsport Director Dario Marrafuschi says both one- and two-stop plans remain realistic. Soft and Medium appear most competitive, with a likely first stop on laps 23–29; Soft–Medium–Soft is a possible two-stop route. Pirelli estimates the undercut could be worth up to about 2.5 seconds, while a one-stop plan ending on Hard is theoretically about five seconds slower over the full distance.",
+      "why_it_matters": "The estimates make the first-stop window and undercut worth watching, but they are not a guaranteed race forecast; traffic and race conditions may change the plan.",
       "sources": [
         {
-          "label": "FIA Document 40 — Qualifying SC2–SC1 ruling, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf#page=2"
-        },
-        {
-          "label": "FIA Document 41 — Qualifying deleted lap times, page 2",
-          "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf#page=2"
-        },
-        {
-          "label": "FIA Abu Dhabi document listing",
-          "url": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072/event/Abu%20Dhabi%20Grand%20Prix"
+          "label": "Pirelli's official post-qualifying report, 5 December",
+          "url": "https://press.pirelli.com/hadjar-claims-maiden-yas-marina-pole-on-soft/"
         }
       ]
     }

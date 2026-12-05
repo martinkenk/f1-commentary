@@ -45,12 +45,13 @@
     "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf": "92f5306ae3b35d82e2a322d349ee538b7fa3d6888110a2a2ae633bd609377644"
   },
   "race_strategy": {
-    "reviewed_at": "2026-12-05T16:44:32Z",
+    "reviewed_at": "2026-12-05T18:05:00Z",
     "sources": [
       "https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/",
       "https://press.pirelli.com/norris-tops-friday-in-abu-dhabi-on-soft/",
+      "https://press.pirelli.com/hadjar-claims-maiden-yas-marina-pole-on-soft/",
       "https://www.formula1.com/en/latest/article/what-tyres-will-the-teams-and-drivers-have-for-the-2026-abu-dhabi-grand-prix.6WBwC0BfRpZdK4j7VFTna7"
     ],
-    "basis": "Rechecked Pirelli’s 1 December Abu Dhabi preview, its 5 December Friday report, and Formula1.com’s tyre-allocation article after qualifying. The Tyres page represents Pirelli’s expectation that cooler evening conditions could make C5 more attractive and its Friday assessment that C4/C5 combinations looked most attractive for either a one- or two-stop approach; Pirelli supplied no fixed race windows or numerical degradation. The checked public latest index yielded no post-qualifying strategy article, so this remains attributed pre-weekend/Friday guidance, not a new qualifying-adjusted forecast. Reopened the 1 December Pirelli preview, 5 December Friday report and official tyre-allocation article at 2026-12-05T16:44:32Z. The latest race_tyres discovery at 16:07Z parsed the public Formula1.com latest index and Coffee Corner feed with zero Abu Dhabi candidate articles; the full race-set chart and numerical inventory remain pending. No post-qualifying strategy update was found, so the page keeps the published C4/C5 one-/two-stop assessment explicitly attributed to Pirelli’s Friday report, not a qualifying-adjusted forecast."
+    "basis": "At 2026-12-05T18:05:00Z, reviewed Pirelli’s 5 December post-qualifying report and visually checked its full 1920×1080 Saturday infographic. Pirelli Motorsport Director Dario Marrafuschi says one- and two-stop plans remain realistic, the most competitive option currently appears to use Soft and Medium, and the likely first stop is laps 23–29; a possible two-stop route is Soft–Medium–Soft, the undercut may be worth up to about 2.5 seconds, and a one-stop ending on Hard is theoretically about five seconds slower. Represented these attributed estimates on Tyres, Notes and Overview without presenting them as guaranteed outcomes. The infographic is a Saturday report showing practice and qualifying times/compounds, not a RACE SETS chart or remaining-set table. Refreshed the public Formula1.com latest index and Coffee Corner RSS with zero Abu Dhabi race-set candidates; the Pirelli press newsroom and this report also expose no driver-by-driver remaining sets. The Tyres page continues to label the numeric inventory unavailable rather than infer counts. Existing race-set discovery status at 18:04:33Z remains not_found."
   }
 }

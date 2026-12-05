@@ -56,6 +56,9 @@ FRIDAY_TEAMS_ROUNDUP = (
 PIRELLI_FRIDAY_REPORT = (
     "https://press.pirelli.com/norris-tops-friday-in-abu-dhabi-on-soft/"
 )
+PIRELLI_QUALIFYING_REPORT = (
+    "https://press.pirelli.com/hadjar-claims-maiden-yas-marina-pole-on-soft/"
+)
 PIRELLI_FRIDAY_GRAPHIC = "pirelli-abu-dhabi-2026-friday-report.jpg"
 PIRELLI_FRIDAY_GRAPHIC_SOURCE = (
     "https://content.presspage.com/uploads/2363/"
@@ -433,8 +436,8 @@ track evolution was expected to reduce graining. The Soft offered the most grip,
 with degradation broadly in line with Medium and Hard. Pirelli considered the
 Medium viable, saw no clear advantage for the Hard, and said C4/C5 combinations
 currently looked most attractive for either a one- or two-stop approach. This
-is a qualitative Friday assessment; Pirelli did not publish numerical
-degradation rates or fixed race windows.</p>
+was a qualitative Friday assessment; see Pirelli's post-qualifying outlook
+below for its later first-stop window.</p>
 <p>Pirelli's Friday graphic records 2,651 km on C5 across 37 sets, 2,049 km on
 C4 across 29 sets, and 1,468 km on C3 across 21 sets. These are totals across
 practice sessions, not the drivers' remaining race inventory.</p>
@@ -442,6 +445,22 @@ practice sessions, not the drivers' remaining race inventory.</p>
 rel="noopener">Pirelli's official Friday report, 4 December 2026</a> ·
 <a href="{FRIDAY_TEAMS_ROUNDUP}" target="_blank" rel="noopener">
 Formula1.com Friday team report, 4 December 2026</a> (Simone Berra).</p>
+"""
+
+
+def _postqualifying_strategy():
+    return f"""
+<h2 class="sec">Pirelli's post-qualifying race outlook</h2>
+<p>Pirelli Motorsport Director Dario Marrafuschi says both one-stop and two-stop
+plans remain realistic. The most competitive option currently appears to use
+Soft and Medium tyres, with the first stop likely between laps 23 and 29. A
+two-stop alternative is Soft–Medium–Soft; Pirelli says an undercut could be
+worth up to about 2.5 seconds depending on traffic and the race. One-stop plans
+that finish on the Hard are theoretically about five seconds slower over the
+full distance. These are Pirelli's estimates, not a measured forecast; timing,
+traffic and race conditions can change the choice.</p>
+<p class="src">Source: <a href="{PIRELLI_QUALIFYING_REPORT}" target="_blank"
+rel="noopener">Pirelli's official post-qualifying report, 5 December 2026</a>.</p>
 """
 
 
@@ -732,6 +751,7 @@ later FIA parts-use or decision documents before drawing those conclusions.
         pages["tyres"]["body"] = pages["tyres"]["body"].replace(
             tyre_pending,
             _friday_tyre_wear_review()
+            + _postqualifying_strategy()
             + _friday_pirelli_graphic()
             + _fp2_long_run_analysis(),
             1,
@@ -972,6 +992,14 @@ The pre-session report does not verify what was run in practice.
         f'in its pre-weekend graphic; this is not a measured race value. '
         f'<a href="{PIRELLI_TYRE_ALLOCATION}">Formula1.com, 2 December</a> · '
         f'<a href="{PIRELLI_PREVIEW}">Pirelli preview, 1 December</a>.</div>'
+        f'<div class="callout accent"><strong>Pirelli post-qualifying race outlook:</strong> '
+        f'one- and two-stop plans both remain realistic; the first stop is likely '
+        f'on laps 23–29, with Soft–Medium–Soft as a two-stop option. Pirelli says '
+        f'the undercut could be worth about 2.5 seconds and a one-stop plan ending '
+        f'on Hard is theoretically around five seconds slower. These are estimates, '
+        f'not guaranteed race outcomes. '
+        f'<a href="{PIRELLI_QUALIFYING_REPORT}">Pirelli, 5 December</a> · '
+        f'<a href="tyres.html">Full Tyres &amp; Strategy context</a>.</div>'
         f'<div class="callout accent"><strong>Turn 9 tyre-side source conflict:</strong> '
         f'Pirelli’s 1 December preview says the right-hand tyres are most stressed; '
         f'Formula1.com’s 2 December article quotes the preview as saying left-hand. '

@@ -294,6 +294,11 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("Pirelli's 1 December preview says the right-hand tyres", tyres)
         self.assertIn("Formula1.com’s 2 December article", tyres)
         self.assertIn("The published sources conflict; the side is unresolved", tyres)
+        self.assertIn(content_abu_dhabi.PIRELLI_QUALIFYING_REPORT, tyres)
+        self.assertIn("first stop likely between laps 23 and 29", tyres)
+        self.assertIn("Soft–Medium–Soft", tyres)
+        self.assertIn("about 2.5 seconds", tyres)
+        self.assertIn("about five seconds slower", tyres)
         self.assertIn(content_abu_dhabi.PIRELLI_PREVIEW, tyres)
         self.assertIn(content_abu_dhabi.PIRELLI_TYRE_ALLOCATION, tyres)
         self.assertIn("2,651 km on C5 across 37 sets", tyres)
@@ -302,8 +307,18 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("not the drivers' remaining race inventory", tyres)
         notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
         self.assertIn("Turn 9 tyre-side source conflict", notes)
+        self.assertIn(content_abu_dhabi.PIRELLI_QUALIFYING_REPORT, notes)
+        self.assertIn("Pirelli post-qualifying race outlook", notes)
         self.assertIn("Pirelli’s 1 December preview says the right-hand tyres", notes)
         self.assertIn("Formula1.com’s 2 December article quotes the preview as saying left-hand", notes)
+        overview = content_abu_dhabi.build_pages(uae, self.env)["overview"]["body"]
+        self.assertIn(content_abu_dhabi.PIRELLI_QUALIFYING_REPORT, overview)
+        review = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/coverage_review.json")
+            .read_text()
+        )["race_strategy"]
+        self.assertIn(content_abu_dhabi.PIRELLI_QUALIFYING_REPORT, review["sources"])
+        self.assertIn("laps 23–29", review["basis"])
         self.assertIn(content_abu_dhabi.PIRELLI_FRIDAY_GRAPHIC_SOURCE, tyres)
         self.assertEqual(
             tyres.count(
@@ -879,26 +894,27 @@ class GPParityTests(unittest.TestCase):
                       championship["summary"])
         self.assertIn("https://www.formula1.com/en/results/2026/drivers",
                       {source["url"] for source in championship["sources"]})
-        fp3_ruling = next(
+        strategy = next(
             item for item in briefing["items"]
-            if item["topic"] == "Qualifying stewarding"
+            if item["topic"] == "Race strategy"
         )
-        self.assertIn("1:35.0 SC2–SC1 limit on lap 4 of Q1",
-                      fp3_ruling["summary"])
-        self.assertIn("seven deleted lap-time entries", fp3_ruling["summary"])
+        self.assertIn("laps 23–29", strategy["summary"])
+        self.assertIn("Soft–Medium–Soft", strategy["summary"])
         self.assertIn(
-            content_abu_dhabi.FIA_QUALIFYING_SC2_SC1 + "#page=2",
-            {source["url"] for source in fp3_ruling["sources"]},
+            content_abu_dhabi.PIRELLI_QUALIFYING_REPORT,
+            {source["url"] for source in strategy["sources"]},
         )
-        self.assertIn("Rafael Camara twice",
-                      fp3_ruling["summary"])
-        self.assertTrue({
-            content_abu_dhabi.FIA_QUALIFYING_SC2_SC1 + "#page=2",
-            content_abu_dhabi.FIA_QUALIFYING_DELETED_LAPS + "#page=2",
-        }.issubset({source["url"] for source in fp3_ruling["sources"]}))
         constructors = next(
             item for item in briefing["items"]
             if item["topic"] == "Constructors' standings"
+        )
+        self.assertIn("Oscar Piastri qualified P5 and Lando Norris P7",
+                      constructors["summary"])
+        self.assertIn(
+            "https://www.formula1.com/en/latest/article/"
+            "just-not-quick-enough-norris-and-piastri-rue-mclarens-"
+            "qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU",
+            {source["url"] for source in constructors["sources"]},
         )
         self.assertIn(
             "https://www.formula1.com/en/latest/article/"

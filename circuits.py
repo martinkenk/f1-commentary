@@ -674,7 +674,7 @@ CIRCUITS = {
             "Both 2026 titles are settled; use the live standings to identify the final positions still mathematically open.",
             '<a href="https://www.formula1.com/en/latest/article/haas-confirm-camara-will-drive-for-the-team-in-final-races-of-2026.2wYY9ymhyqr7rXcuK6S7bj">Haas confirmed Rafael Camara</a> for Abu Dhabi; FP1 rookie entries remain a separate question.',
             '<a href="https://press.pirelli.com/the-final-challenge-of-the-season-at-yas-marina/">Pirelli’s 1 December preview</a> confirms 25.0 psi minimum starting pressure and 26.0 psi expected running pressure on both axles, with -3.00° front / -2.00° rear end-of-stint camber limits; subject to change after FP2.',
-            "Falling temperatures make the second half of the race quicker; expect late strategy gambles.",
+            '<a href="https://press.pirelli.com/hadjar-claims-maiden-yas-marina-pole-on-soft/">Pirelli’s post-qualifying outlook</a> keeps one- and two-stop plans in play, with a likely first stop on laps 23–29; these are estimates, not a race prediction.',
         ],
     },
 }
