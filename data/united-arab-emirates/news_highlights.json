@@ -1,19 +1,23 @@
 {
-  "reviewed_at": "2026-12-05T15:30:07Z",
-  "expires_at": "2026-12-05T15:40:00Z",
+  "reviewed_at": "2026-12-05T15:50:00Z",
+  "expires_at": "2026-12-06T12:00:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "c7052599e35b115550d12758eab305eed02e245ae1d84d1ba9d3425dc8ca8355",
+  "feed_fingerprint": "1b49c3a3a1d795861dc2bb9687695f03528d4c6811a07ff9ef6da4d7d87a8d8a",
   "items": [
     {
       "topic": "Qualifying classification",
-      "title": "Hadjar takes provisional pole ahead of Antonelli and Russell",
+      "title": "Hadjar claims maiden pole ahead of Antonelli and Russell",
       "date": "2026-12-05",
-      "summary": "FIA Document 37 page 2 and Formula1.com's official Qualifying table agree across all 22 entrants. Isack Hadjar took provisional pole in 1:23.956, ahead of Kimi Antonelli (1:24.073) and George Russell (1:24.160); Max Verstappen was fourth in 1:24.164. Formula1.com has not published the Starting Grid.",
+      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 37 page 2 and the official Qualifying table agree across all 22 entrants. Kimi Antonelli was second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164. This remains a provisional classification; the official Starting Grid is unpublished.",
       "why_it_matters": "The provisional qualifying classification is now the latest completed session. Do not treat it as the final starting order while the official Starting Grid remains unpublished.",
       "sources": [
         {
           "label": "Formula1.com official Qualifying results",
           "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
+        },
+        {
+          "label": "Formula1.com official Qualifying report",
+          "url": "https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q"
         },
         {
           "label": "FIA Document 37, provisional Qualifying classification, page 2",

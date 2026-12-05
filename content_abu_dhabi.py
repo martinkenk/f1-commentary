@@ -81,6 +81,10 @@ FIA_QUALIFYING_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_provisional_qualifying_classification.pdf"
 )
+FIA_COVERS_ON_TIME = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_covers-on_time.pdf"
+)
 FIA_SUMMONS_GASLY = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_summons_-_car_10_-_alleged_impeding_of_car_27.pdf"
@@ -1173,6 +1177,11 @@ elements or establish a grid penalty.
         f'no starting order is inferred. '
         f'<a href="{QUALIFYING_RESULTS}">Formula1.com qualifying classification</a> · '
         f'<a href="{FIA_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 37, page 2</a>.</div>'
+        f'<div class="callout accent"><strong>Post-qualifying procedure — FIA Document 38:</strong> '
+        f'all cars used in Qualifying must be covered and ready for FIA seals by '
+        f'21:07 local under Article B3.4.3a. This is a Parc Fermé procedure, not a '
+        f'classification change or penalty. '
+        f'<a href="{FIA_COVERS_ON_TIME}#page=1">FIA Document 38, page 1</a>.</div>'
         f'<div class="callout accent"><strong>Unsafe-release summons — FIA Documents 35–36:</strong> '
         f'Document 36 summons Max Verstappen (car 3) over an alleged unsafe release '
         f'by car 87 at 18:43; Document 35 separately summons Oliver Bearman (car 87) '

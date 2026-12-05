@@ -836,6 +836,8 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("1:23.956", notes)
         self.assertIn("official Starting Grid remains unpublished", notes)
         self.assertIn(content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION, notes)
+        self.assertIn("ready for FIA seals by 21:07 local", notes)
+        self.assertIn(content_abu_dhabi.FIA_COVERS_ON_TIME, notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_DOUBLE_YELLOW, notes)
         self.assertIn(content_abu_dhabi.FIA_FP3_TRACK_USE, notes)
         self.assertIn("four entries at Turn 16", notes)
@@ -918,6 +920,7 @@ class GPParityTests(unittest.TestCase):
             (content_abu_dhabi.FIA_FP2_STROLL_DECISION, [1, 2]),
             (content_abu_dhabi.FIA_FP1_FP2_SCRUTINEERING, [1, 2, 3, 4]),
             (content_abu_dhabi.FIA_POST_QUALIFYING_PROCEDURE, [2, 3, 4]),
+            (content_abu_dhabi.FIA_COVERS_ON_TIME, [1]),
             (content_abu_dhabi.FIA_CURFEW_PERIOD_3, [1]),
             (content_abu_dhabi.FIA_RACE_DIRECTORS_NOTES_V2, [2, 3, 4, 5, 6, 7]),
         ):
