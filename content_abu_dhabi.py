@@ -59,6 +59,12 @@ PIRELLI_FRIDAY_REPORT = (
 PIRELLI_QUALIFYING_REPORT = (
     "https://press.pirelli.com/hadjar-claims-maiden-yas-marina-pole-on-soft/"
 )
+PIRELLI_QUALIFYING_GRAPHIC = "pirelli-abu-dhabi-2026-saturday-report.jpg"
+PIRELLI_QUALIFYING_GRAPHIC_SOURCE = (
+    "https://content.presspage.com/uploads/2363/"
+    "ca44b59c-f9e8-4699-8253-ab8fa73ed22b/1920_23-ae26-quali3-en.jpg"
+    "?10000"
+)
 PIRELLI_FRIDAY_GRAPHIC = "pirelli-abu-dhabi-2026-friday-report.jpg"
 PIRELLI_FRIDAY_GRAPHIC_SOURCE = (
     "https://content.presspage.com/uploads/2363/"
@@ -79,6 +85,9 @@ FIA_FP3_CLASSIFICATION = (
 )
 QUALIFYING_RESULTS = (
     "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
+)
+STARTING_GRID_RESULTS = (
+    "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/starting-grid"
 )
 FIA_QUALIFYING_CLASSIFICATION = (
     "https://www.fia.com/system/files/decision-document/"
@@ -461,6 +470,25 @@ full distance. These are Pirelli's estimates, not a measured forecast; timing,
 traffic and race conditions can change the choice.</p>
 <p class="src">Source: <a href="{PIRELLI_QUALIFYING_REPORT}" target="_blank"
 rel="noopener">Pirelli's official post-qualifying report, 5 December 2026</a>.</p>
+<figure class="circuit-fig">
+<img class="circuit-img tyre-preview-img"
+src="../assets/{PIRELLI_QUALIFYING_GRAPHIC}"
+alt="Full Pirelli Yas Marina Saturday Report for 2026: FP3 top-three times, best time by compound and the qualifying top ten with tyre compounds."
+loading="lazy" role="button" tabindex="0"
+onclick="zoomImg(this)"
+onkeydown="if(event.key==='Enter'||event.key===' '){{event.preventDefault();zoomImg(this)}}"
+title="Click to zoom / full screen">
+<figcaption>Complete, uncropped Pirelli Saturday Report infographic: FP3 top-three
+times, best time by compound and the qualifying top ten. It is not a remaining
+race-set inventory.
+<strong>Click to zoom / full screen.</strong>
+<a href="../assets/{PIRELLI_QUALIFYING_GRAPHIC}">Full-resolution image</a> ·
+<a href="{PIRELLI_QUALIFYING_GRAPHIC_SOURCE}" target="_blank" rel="noopener">
+Published original graphic</a> ·
+<a href="{PIRELLI_QUALIFYING_REPORT}" target="_blank" rel="noopener">
+Pirelli's 5 December report</a>. The graphic states rights free for media use.
+</figcaption>
+</figure>
 """
 
 
@@ -1217,8 +1245,10 @@ elements or establish a grid penalty.
         f'(provisional):</strong> Isack Hadjar took pole in 1:23.956, ahead of Kimi '
         f'Antonelli at +0.117s; George Russell was third at +0.204s and Max Verstappen '
         f'fourth at +0.208s. The provisional FIA and Formula1.com classifications '
-        f'agree across all 22 entrants. The official Starting Grid remains unpublished; '
-        f'no starting order is inferred. '
+        f'agree across all 22 entrants. The official Starting Grid is now published '
+        f'and confirms Hadjar, Antonelli, Russell and Verstappen in the first four '
+        f'places. See Results for all 22 official grid rows. '
+        f'<a href="{STARTING_GRID_RESULTS}">Formula1.com official Starting Grid</a> · '
         f'<a href="{QUALIFYING_RESULTS}">Formula1.com qualifying classification</a> · '
         f'<a href="{FIA_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 37, page 2</a>.</div>'
         f'<div class="callout accent"><strong>Post-qualifying procedure — FIA Document 38:</strong> '

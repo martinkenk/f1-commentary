@@ -333,6 +333,19 @@ class GPParityTests(unittest.TestCase):
             (Path(build.ROOT) / "assets_src"
              / content_abu_dhabi.PIRELLI_FRIDAY_GRAPHIC).is_file()
         )
+        self.assertIn(content_abu_dhabi.PIRELLI_QUALIFYING_GRAPHIC_SOURCE, tyres)
+        self.assertEqual(
+            tyres.count(
+                f'src="../assets/{content_abu_dhabi.PIRELLI_QUALIFYING_GRAPHIC}"'
+            ),
+            1,
+        )
+        self.assertIn("Complete, uncropped Pirelli Saturday Report infographic", tyres)
+        self.assertIn("It is not a remaining race-set inventory", tyres)
+        self.assertTrue(
+            (Path(build.ROOT) / "assets_src"
+             / content_abu_dhabi.PIRELLI_QUALIFYING_GRAPHIC).is_file()
+        )
         self.assertIn("low, consistent degradation", tyres)
         self.assertIn("C4/C5", tyres)
         self.assertIn("PaddockIntel's revised OpenF1-based sample", tyres)
@@ -835,6 +848,7 @@ class GPParityTests(unittest.TestCase):
         )
         qualifying_sources = {source["url"] for source in qualifying["sources"]}
         self.assertIn(content_abu_dhabi.QUALIFYING_RESULTS, qualifying_sources)
+        self.assertIn(content_abu_dhabi.STARTING_GRID_RESULTS, qualifying_sources)
         self.assertIn(
             content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION + "#page=2",
             qualifying_sources,
@@ -842,11 +856,13 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("1:23.956", qualifying["summary"])
         self.assertIn("1:24.073", qualifying["summary"])
         self.assertIn("provisional", qualifying["summary"])
+        self.assertIn("official Starting Grid now confirms", qualifying["summary"])
         self.assertNotIn("No results available", qualifying["summary"])
         notes = " ".join(pages["notes"]["body"].split())
         self.assertIn("Latest completed session — Qualifying (provisional)", notes)
         self.assertIn("1:23.956", notes)
-        self.assertIn("official Starting Grid remains unpublished", notes)
+        self.assertIn("official Starting Grid is now published", notes)
+        self.assertIn(content_abu_dhabi.STARTING_GRID_RESULTS, notes)
         self.assertIn(content_abu_dhabi.FIA_QUALIFYING_CLASSIFICATION, notes)
         self.assertIn("ready for FIA seals by 21:07 local", notes)
         self.assertIn(content_abu_dhabi.FIA_COVERS_ON_TIME, notes)

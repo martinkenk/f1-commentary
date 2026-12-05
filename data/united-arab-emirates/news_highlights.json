@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-05T18:14:00Z",
+  "reviewed_at": "2026-12-05T19:08:10Z",
   "expires_at": "2026-12-06T12:00:00Z",
   "through_session": "Qualifying",
   "feed_fingerprint": "ba415e281ee1ba81b3f805f986a52002ad18f4f832ad8be636689c387c08dde8",
@@ -8,8 +8,8 @@
       "topic": "Qualifying classification",
       "title": "Hadjar takes maiden pole as Mercedes recover to the front row",
       "date": "2026-12-05",
-      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 37 page 2 and the official Qualifying table agree across all 22 entrants. Kimi Antonelli was second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164. The post-qualifying interviews report Mercedes’ recovery from a difficult Friday while testing different specifications ahead of 2027; Russell locked up after going purple in Sector 1, and Antonelli cited the roughly 10°C track-temperature drop from FP3. This remains a provisional classification; the official Starting Grid is unpublished.",
-      "why_it_matters": "The Mercedes recovery adds context to the final qualifying session, but practice-to-qualifying setup and track-condition changes do not establish race form. Do not treat the provisional classification as the final starting order while the official Starting Grid remains unpublished.",
+      "summary": "Formula1.com’s official report confirms Isack Hadjar’s maiden pole in 1:23.956; FIA Document 37 page 2 provisional qualifying classification and the official Qualifying table agree across all 22 entrants. The official Starting Grid now confirms Hadjar first in 1:23.956, Kimi Antonelli second in 1:24.073, George Russell third in 1:24.160 and Max Verstappen fourth in 1:24.164; all 22 grid positions match the qualifying order. Post-qualifying interviews report Mercedes’ recovery from a difficult Friday while testing different specifications ahead of 2027; Russell locked up after going purple in Sector 1, and Antonelli cited the roughly 10°C track-temperature drop from FP3.",
+      "why_it_matters": "The published grid now settles the starting order, while the Mercedes recovery adds context to qualifying. Practice-to-qualifying setup and track-condition changes do not establish race form.",
       "sources": [
         {
           "label": "Formula1.com official Qualifying results",
@@ -87,8 +87,8 @@
       "topic": "Constructors' standings",
       "title": "Constructor battles remain open as Piastri qualifies P5 and Norris P7",
       "date": "2026-12-05",
-      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values. McLaren's Oscar Piastri qualified P5 and Lando Norris P7; both told Formula1.com they lacked pace. Audi's Gabriel Bortoleto qualified P16 after a reported power-unit issue stopped him early in Q2; Nico Hulkenberg qualified P12, ahead of Haas's Oliver Bearman in P14. The final official Starting Grid remains unpublished.",
-      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas. McLaren's P5/P7 qualifying result and Bortoleto's Q2 issue add context, but the official Starting Grid remains unpublished.",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values. McLaren's Oscar Piastri qualified P5 and Lando Norris P7; both told Formula1.com they lacked pace. Audi's Gabriel Bortoleto qualified P16 after a reported power-unit issue stopped him early in Q2; Nico Hulkenberg qualified P12, ahead of Haas's Oliver Bearman in P14.",
+      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas. McLaren's P5/P7 qualifying result and Bortoleto's Q2 issue add context.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams' standings",
