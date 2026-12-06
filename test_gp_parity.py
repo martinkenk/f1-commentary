@@ -267,7 +267,14 @@ class GPParityTests(unittest.TestCase):
         )
         uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
         live_notes = content_abu_dhabi.build_pages(uae, self.env)["notes"]["body"]
-        self.assertIn("Latest completed session — Qualifying (provisional)", live_notes)
+        self.assertIn(
+            "Latest completed session — Qualifying (final classification)",
+            live_notes,
+        )
+        self.assertNotIn(
+            "Latest completed session — Qualifying (provisional)",
+            live_notes,
+        )
         self.assertNotIn("Session-by-session commentary notes: awaiting", live_notes)
 
         uae["status"] = "future"
@@ -811,7 +818,7 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("fourth of four permitted individual exceptions",
                       pages["notes"]["body"])
         self.assertIn("see the full table on Tyres &amp; Strategy", pages["notes"]["body"])
-        self.assertIn("Latest completed session — Qualifying (provisional)",
+        self.assertIn("Latest completed session — Qualifying (final classification)",
                       pages["notes"]["body"])
         self.assertIn("1:23.956", pages["notes"]["body"])
         self.assertIn("FP2 reliability watch", pages["teams"]["body"])
@@ -884,7 +891,10 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("official Starting Grid now confirms", qualifying["summary"])
         self.assertNotIn("No results available", qualifying["summary"])
         notes = " ".join(pages["notes"]["body"].split())
-        self.assertIn("Latest completed session — Qualifying (provisional)", notes)
+        self.assertIn(
+            "Latest completed session — Qualifying (final classification)",
+            notes,
+        )
         self.assertIn("1:23.956", notes)
         self.assertIn("official Starting Grid is now published", notes)
         self.assertIn(content_abu_dhabi.STARTING_GRID_RESULTS, notes)

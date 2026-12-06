@@ -1266,7 +1266,7 @@ elements or establish a grid penalty.
     ) + pages["teams"]["body"]
     pages["notes"]["body"] = (
         f'<div class="callout accent"><strong>Latest completed session — Qualifying '
-        f'(provisional):</strong> Isack Hadjar took pole in 1:23.956, ahead of Kimi '
+        f'(final classification):</strong> Isack Hadjar took pole in 1:23.956, ahead of Kimi '
         f'Antonelli at +0.117s; George Russell was third at +0.204s and Max Verstappen '
         f'fourth at +0.208s. FIA Document 43 and Formula1.com agree across all 22 '
         f'Qualifying rows. The official Starting Grid is now published; Document 44’s '
