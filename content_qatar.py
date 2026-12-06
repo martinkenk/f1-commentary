@@ -1639,7 +1639,7 @@ neither championship is still open.
     pages["rookies"]["body"] += alonso_fp2
     pages["teams"]["body"] += alonso_fp2
     pages["reliability"] = dict(
-        kicker="Practice 2",
+        kicker="POST-RACE",
         title="Reliability & Pit Stops",
         sub="Session incidents are separated from race retirements and confirmed failures.",
         body=hamilton_fp2 + f1lib.auto_reliability(ctx),

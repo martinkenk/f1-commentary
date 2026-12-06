@@ -2159,8 +2159,10 @@ class GPParityTests(unittest.TestCase):
     def test_qatar_fp2_power_loss_is_cause_limited_on_reliability_page(self):
         ctx = next(ctx for ctx in build.season_gps() if ctx["dir"] == "qatar")
         ctx.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
-        reliability = content_qatar.build_pages(ctx, self.env)["reliability"]["body"]
+        page = content_qatar.build_pages(ctx, self.env)["reliability"]
 
+        self.assertEqual(page["kicker"], "POST-RACE")
+        reliability = page["body"]
         self.assertIn("FP2 incident (cause unconfirmed)", reliability)
         self.assertIn("does not establish a cause", reliability)
         self.assertIn("do not label this a confirmed power-unit failure", reliability)
