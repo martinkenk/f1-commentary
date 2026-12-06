@@ -233,6 +233,14 @@ FIA_TIMETABLE = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_timetable_v2.pdf"
 )
+FIA_POST_RACE_PROCEDURE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_post-race_procedure.pdf"
+)
+FIA_PRE_RACE_PROCEDURE = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_pre-race_procedure.pdf"
+)
 FIA_POWER_UNIT_INFORMATION = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_power_unit_information_v2.pdf"
@@ -582,6 +590,25 @@ target="_blank" rel="noopener">Saturday, page 4</a> ·
 """
 
 
+def _fia_race_procedures_summary():
+    return f"""
+<h2 class="sec">Race-day procedures — FIA Media Delegate</h2>
+<p>The pre-race notice says drivers move to the National Anthem position at
+16:40 local and must be there by 16:42; the anthem is scheduled for 16:44,
+ahead of the 17:00 Grand Prix start. This supplements, but does not change,
+the published session timetable.
+<a href="{FIA_PRE_RACE_PROCEDURE}#page=2">Pre-race procedure, page 2</a> ·
+<a href="{FIA_PRE_RACE_PROCEDURE}#page=3">grid diagram, page 3</a>.</p>
+<p>The post-race notice requires the top three and, if outside that group, the
+2026 World Champion to remain on track and proceed directly to the Grid for
+the celebration opportunity. Kimi Antonelli is the champion; the notice also
+sets out weighing, Parc Fermé and interview routing.
+<a href="{FIA_POST_RACE_PROCEDURE}#page=2">Post-race procedure, page 2</a> ·
+<a href="{FIA_POST_RACE_PROCEDURE}#page=3">Parc Fermé diagram, page 3</a> ·
+<a href="{FIA_POST_RACE_PROCEDURE}#page=4">podium diagram, page 4</a>.</p>
+"""
+
+
 def _fia_car_display_summary():
     return f"""
 <h2 class="sec">FIA car-display procedure — Document 6</h2>
@@ -812,6 +839,7 @@ later FIA parts-use or decision documents before drawing those conclusions.
     pages["schedule"]["body"] = (
         _fia_visa_summary()
         + _fia_timetable_summary()
+        + _fia_race_procedures_summary()
         + _fia_car_display_summary()
         + _fia_fp3_test_summary()
         + f'<p><strong>Post-season test, Tuesday 8 December:</strong> Cadillac '
@@ -1282,6 +1310,15 @@ elements or establish a grid penalty.
         f'21:07 local under Article B3.4.3a. This is a Parc Fermé procedure, not a '
         f'classification change or penalty. '
         f'<a href="{FIA_COVERS_ON_TIME}#page=1">FIA Document 38, page 1</a>.</div>'
+        f'<div class="callout accent"><strong>Race-day procedures — FIA Media Delegate:</strong> '
+        f'drivers must be in the National Anthem position by 16:42 local, two minutes '
+        f'before the 16:44 anthem. After the race, the top three and, if outside that '
+        f'group, 2026 champion Kimi Antonelli are to remain on track and go directly '
+        f'to the Grid. The notices also specify post-race weighing, Parc Fermé and '
+        f'interview routing. '
+        f'<a href="{FIA_PRE_RACE_PROCEDURE}#page=2">Pre-race procedure, page 2</a> · '
+        f'<a href="{FIA_POST_RACE_PROCEDURE}#page=2">Post-race procedure, page 2</a> · '
+        f'<a href="schedule.html">Schedule and FIA diagrams</a>.</div>'
         f'<div class="callout accent"><strong>Qualifying decisions — FIA Documents 39–41:</strong> '
         f'Document 39 resolves the unsafe-release summons: the stewards found car 87 '
         f'was released into car 3’s path and fined TGR Haas F1 Team €5,000; this is a '

@@ -787,6 +787,25 @@ class GPParityTests(unittest.TestCase):
             content_abu_dhabi.FIA_TIMETABLE + "#page=5",
         ):
             self.assertIn(detail, schedule)
+        for detail in (
+            "drivers move to the National Anthem position at 16:40 local",
+            "must be there by 16:42",
+            "anthem is scheduled for 16:44",
+            "2026 World Champion",
+            content_abu_dhabi.FIA_PRE_RACE_PROCEDURE + "#page=2",
+            content_abu_dhabi.FIA_PRE_RACE_PROCEDURE + "#page=3",
+            content_abu_dhabi.FIA_POST_RACE_PROCEDURE + "#page=2",
+            content_abu_dhabi.FIA_POST_RACE_PROCEDURE + "#page=3",
+            content_abu_dhabi.FIA_POST_RACE_PROCEDURE + "#page=4",
+        ):
+            self.assertIn(detail, schedule)
+        for detail in (
+            "Race-day procedures — FIA Media Delegate",
+            "2026 champion Kimi Antonelli",
+            content_abu_dhabi.FIA_PRE_RACE_PROCEDURE + "#page=2",
+            content_abu_dhabi.FIA_POST_RACE_PROCEDURE + "#page=2",
+        ):
+            self.assertIn(detail, pages["notes"]["body"])
         self.assertIn("Friday FP1 substitutions", pages["rookies"]["body"])
         self.assertIn(content_abu_dhabi.STROLL_FP1_ARTICLE, pages["rookies"]["body"])
         for page in ("rookies", "teams", "notes"):
