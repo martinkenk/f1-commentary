@@ -1,8 +1,8 @@
 {
-  "reviewed_at": "2026-12-06T10:35:36Z",
-  "expires_at": "2026-12-06T11:20:00Z",
+  "reviewed_at": "2026-12-06T11:53:51Z",
+  "expires_at": "2026-12-06T12:45:00Z",
   "through_session": "Qualifying",
-  "feed_fingerprint": "09f2bdc814c2bbec740b27f1f2cba3c53f7fde2b5a7b8b5211f31fcc76535b6f",
+  "feed_fingerprint": "68026cbf33a2efb4cf523626fe6cf993365a809519f53634a2a1d2723ef4155a",
   "items": [
     {
       "topic": "Qualifying classification",
@@ -101,10 +101,10 @@
     },
     {
       "topic": "Constructors' standings",
-      "title": "Constructor battles remain open as Piastri qualifies P5 and Norris P7",
-      "date": "2026-12-05",
-      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values. McLaren's Oscar Piastri qualified P5 and Lando Norris P7; both told Formula1.com they lacked pace. Audi's Gabriel Bortoleto qualified P16 after a reported power-unit issue stopped him early in Q2; Nico Hulkenberg qualified P12, ahead of Haas's Oliver Bearman in P14.",
-      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas. McLaren's P5/P7 qualifying result and Bortoleto's Q2 issue add context.",
+      "title": "Abu Dhabi qualifying shapes open constructor battles",
+      "date": "2026-12-06",
+      "summary": "The official Teams' table has Red Bull and McLaren tied on 456 points for third, with Red Bull ahead on race wins. Isack Hadjar said McLaren's Friday pace surprised him, while Red Bull's technical director said the team is watching the close points battle. Racing Bulls (116) and Alpine (87) remain in the fight for fifth. After Friday's technical problems, Racing Bulls bounced back: Lindblad and Lawson both reached Q3 and qualified ninth and tenth. Haas (31) lead Audi (29) for seventh; there is no Sprint and up to 43 team points are available. Haas hold the P7 tie-break through Bearman’s China P5. With a two-point gap, an Audi P8 (4 points) and Haas P10 (1 point) would put Audi ahead by one; a points tie keeps Haas ahead. Formula1.com's preview says Haas must be outside the top ten, but P10 is sufficient under these points values. McLaren's Oscar Piastri qualified P5 and Lando Norris P7; both told Formula1.com they lacked pace. Audi's Gabriel Bortoleto qualified P16 after a reported power-unit issue stopped him early in Q2; Nico Hulkenberg qualified P12, ahead of Haas's Oliver Bearman in P14.",
+      "why_it_matters": "Third and fifth remain mathematically open; Audi can take seventh with P8 if Haas finish tenth or lower, while a points tie favors Haas. Racing Bulls' P9/P10 recovery is a useful start to an unresolved P5 fight; McLaren's P5/P7 qualifying result and Bortoleto's Q2 issue add context.",
       "sources": [
         {
           "label": "Formula1.com official 2026 Teams' standings",
@@ -125,6 +125,14 @@
         {
           "label": "Formula1.com: Norris and Piastri rue McLaren's Qualifying pace, 5 December",
           "url": "https://www.formula1.com/en/latest/article/just-not-quick-enough-norris-and-piastri-rue-mclarens-qualifying-performance-in-abu-dhabi.EPR3O1Qiv8gD9bXBmcjeU"
+        },
+        {
+          "label": "Formula1.com: Racing Bulls rebound to reach Q3, 6 December",
+          "url": "https://www.formula1.com/en/latest/article/how-racing-bulls-bounced-back-from-a-challenging-friday-to-reach-q3-in-abu-dhabi.UJbX5NTrAlbGCzYhvQoMH"
+        },
+        {
+          "label": "Formula1.com official Abu Dhabi Qualifying classification",
+          "url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying"
         },
         {
           "label": "Formula1.com official Qatar race result (2026 P8/P10 points)",

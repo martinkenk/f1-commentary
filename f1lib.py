@@ -854,8 +854,17 @@ def render_race_tyres(ctx):
     if status.get("error"):
         message = html.escape(status["error"])
         if snapshot:
+            restricted = any(
+                attempt.get("state") == "access_restricted"
+                for attempt in status.get("attempts", [])
+            )
+            summary = (
+                "Source access restricted &mdash; published chart available below"
+                if restricted else
+                "Source discovery notices &mdash; published chart available below"
+            )
             out.append('<details class="callout watch" style="overflow-wrap:anywhere">'
-                       '<summary>Source discovery notices &mdash; published chart available below</summary>'
+                       f'<summary>{summary}</summary>'
                        f'<p>{message}</p></details>')
         else:
             out.append('<div class="callout watch" style="overflow-wrap:anywhere">'

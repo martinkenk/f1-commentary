@@ -846,6 +846,18 @@ class GPParityTests(unittest.TestCase):
             " ".join(pages["teams"]["body"].split()),
         )
         self.assertIn("second driving reprimand", pages["teams"]["body"])
+        self.assertIn(
+            content_abu_dhabi.RACING_BULLS_QUALIFYING_REPORT,
+            pages["teams"]["body"],
+        )
+        self.assertIn(
+            "Lindblad qualified ninth and Lawson tenth",
+            " ".join(pages["teams"]["body"].split()),
+        )
+        self.assertIn(
+            content_abu_dhabi.RACING_BULLS_QUALIFYING_REPORT,
+            pages["notes"]["body"],
+        )
         self.assertIn("88 entries", pages["penalties"]["body"])
         self.assertIn("four entries through a double-waved-yellow sector",
                       pages["penalties"]["body"])

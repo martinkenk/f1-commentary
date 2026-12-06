@@ -48,6 +48,11 @@ RACING_BULLS_FRIDAY_REPORT = (
     "permane-explains-racing-bulls-issues-on-toughest-friday-of-the-year-by-far-"
     "in-abu-dhabi.6sVgsj4oVi3hHCOrJI1Nzd"
 )
+RACING_BULLS_QUALIFYING_REPORT = (
+    "https://www.formula1.com/en/latest/article/"
+    "how-racing-bulls-bounced-back-from-a-challenging-friday-to-reach-q3-in-"
+    "abu-dhabi.UJbX5NTrAlbGCzYhvQoMH"
+)
 FRIDAY_TEAMS_ROUNDUP = (
     "https://www.formula1.com/en/latest/article/"
     "what-the-teams-said-friday-in-abu-dhabi-2026."
@@ -1281,14 +1286,19 @@ Hulkenberg at Turn 4. These are stewarding outcomes, not grid penalties.
         "accent",
     ) + pages["teams"]["body"]
     pages["teams"]["body"] = card(
-        "Racing Bulls' difficult Friday",
+        "Racing Bulls recover after Friday reliability issues",
         f"""<p>Team Principal Alan Permane said the team changed Liam Lawson's
 power unit after FP1 so he could run in FP2. A gearbox change for Arvid Lindblad
 was followed by another gearbox problem; Permane also reported a rare rear
 suspension-part failure. Lindblad managed seven laps in FP2. These are
 team-reported faults; the report does not identify Lawson's replaced PU
 elements or establish a grid penalty.
-<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a>.</p>""",
+<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a>.</p>
+<p>Both drivers then reached Q3: Lindblad qualified ninth and Lawson tenth,
+ahead of the two Alpines. Formula1.com reports this as a recovery after the
+Friday problems; the P5 fight with Alpine remains open.
+<a href="{RACING_BULLS_QUALIFYING_REPORT}">Formula1.com report, 6 December</a> ·
+<a href="{QUALIFYING_RESULTS}">official Qualifying classification</a>.</p>""",
         "bi-wrench",
         "accent",
     ) + pages["teams"]["body"]
@@ -1380,12 +1390,16 @@ elements or establish a grid penalty.
         f'is not a parts allocation or penalty. '
         f'<a href="{FIA_FP3_QUALIFYING_SCRUTINEERING}#page=1">Original report, all six pages</a> · '
         f'<a href="powerunit.html">Full technical context</a>.</div>'
-        f'<div class="callout accent"><strong>Racing Bulls Friday reliability:</strong> '
+        f'<div class="callout accent"><strong>Racing Bulls recover after Friday reliability issues:</strong> '
         f'Permane reported a Lawson power-unit change after FP1, a gearbox problem '
         f'and a separate rear-suspension-part failure affecting Lindblad; he managed '
         f'seven FP2 laps. The team report does not identify the replaced PU elements '
-        f'or establish a penalty. '
-        f'<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a>.</div>'
+        f'or establish a penalty. On Saturday, both reached Q3, with Lindblad ninth '
+        f'and Lawson tenth; Formula1.com reports this as a recovery after the Friday '
+        f'problems. '
+        f'<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a> · '
+        f'<a href="{RACING_BULLS_QUALIFYING_REPORT}">Formula1.com, 6 December</a> · '
+        f'<a href="{QUALIFYING_RESULTS}">official Qualifying classification</a>.</div>'
         f'<div class="callout accent"><strong>Pre-session FP1 plans:</strong> Aston Martin '
         f'announced Vandoorne in Stroll\'s car and Crawford in Alonso\'s; Stroll said '
         f'he expected to be fit after his Qatar back issue. The Race reported Fred '

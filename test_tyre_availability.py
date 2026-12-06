@@ -69,13 +69,33 @@ class PublishedRaceTyreTests(unittest.TestCase):
         (self.data / "spain/race_tyres_verified.json").write_text(
             json.dumps(self.verified if verified is None else verified), encoding="utf-8")
 
-    def render(self, snapshot=None, state="available", error=""):
+    def render(self, snapshot=None, state="available", error="", attempts=None):
         with patch("race_tyres.context", return_value={
             "snapshot": self.snapshot if snapshot is None else snapshot,
-            "status": {"state": state, "error": error, "checked_at": "2026-09-17T11:00:00Z"},
+            "status": {
+                "state": state, "error": error,
+                "attempts": [] if attempts is None else attempts,
+                "checked_at": "2026-09-17T11:00:00Z",
+            },
         }), patch.object(f1lib, "DATA_DIR", str(self.data)), \
                 patch.object(f1lib, "_load_pace", side_effect=AssertionError("Not a timing inventory")):
             return f1lib.render_race_tyres(self.ctx)
+
+    def test_access_restriction_is_visible_when_published_chart_is_available(self):
+        error = (
+            "https://www.formula1.com/example: "
+            "Published article is access-restricted; no login or protected API attempted"
+        )
+        body = self.render(
+            error=error,
+            attempts=[{"state": "access_restricted", "url": "https://www.formula1.com/example"}],
+        )
+
+        self.assertIn(
+            "<summary>Source access restricted &mdash; published chart available below</summary>",
+            body,
+        )
+        self.assertIn(error, body)
 
     def test_verified_table_and_full_source_chart_without_timing(self):
         self.save()
