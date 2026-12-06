@@ -2,31 +2,31 @@
   "calendar": {
     "outcome": "success",
     "gp": "",
-    "checked_at": "2026-12-06T10:43:59.593919+00:00"
+    "checked_at": "2026-12-06T11:05:27.723460+00:00"
   },
   "enrichment": {
     "outcome": "success",
     "gp": "",
-    "checked_at": "2026-12-06T10:43:59.593919+00:00"
+    "checked_at": "2026-12-06T11:05:27.723460+00:00"
   },
   "fia_media": {
     "outcome": "success",
     "gp": "",
-    "checked_at": "2026-12-06T10:43:59.593919+00:00"
+    "checked_at": "2026-12-06T11:05:27.723460+00:00"
   },
   "race_tyres": {
-    "outcome": "success",
+    "outcome": "failure",
     "gp": "",
-    "checked_at": "2026-12-06T10:43:59.593919+00:00"
+    "checked_at": "2026-12-06T11:05:27.723460+00:00"
   },
   "session_results": {
     "outcome": "success",
     "gp": "",
-    "checked_at": "2026-12-06T10:43:59.593919+00:00"
+    "checked_at": "2026-12-06T11:05:27.723460+00:00"
   },
   "standings": {
     "outcome": "success",
     "gp": "",
-    "checked_at": "2026-12-06T10:43:59.593919+00:00"
+    "checked_at": "2026-12-06T11:05:27.723460+00:00"
   }
 }
