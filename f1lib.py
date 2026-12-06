@@ -859,6 +859,8 @@ def render_race_tyres(ctx):
                 for attempt in status.get("attempts", [])
             )
             summary = (
+                "Source refresh incomplete &mdash; published chart available below"
+                if status.get("state") == "error" else
                 "Source access restricted &mdash; published chart available below"
                 if restricted else
                 "Source discovery notices &mdash; published chart available below"

@@ -97,6 +97,30 @@ class PublishedRaceTyreTests(unittest.TestCase):
         )
         self.assertIn(error, body)
 
+    def test_collection_error_is_not_hidden_by_an_access_restriction(self):
+        error = (
+            "https://coffeecornermotorsport.com/feed/: invalid XML; "
+            "https://www.formula1.com/example: access restricted"
+        )
+        body = self.render(
+            state="error",
+            error=error,
+            attempts=[
+                {"state": "error", "url": "https://coffeecornermotorsport.com/feed/"},
+                {"state": "access_restricted", "url": "https://www.formula1.com/example"},
+            ],
+        )
+
+        self.assertIn(
+            "<summary>Source refresh incomplete &mdash; published chart available below</summary>",
+            body,
+        )
+        self.assertNotIn(
+            "<summary>Source access restricted &mdash; published chart available below</summary>",
+            body,
+        )
+        self.assertIn(error, body)
+
     def test_verified_table_and_full_source_chart_without_timing(self):
         self.save()
         body = self.render()

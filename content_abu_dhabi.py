@@ -186,6 +186,10 @@ FIA_PROVISIONAL_STARTING_GRID = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_provisional_starting_grid.pdf"
 )
+FIA_FINAL_STARTING_GRID = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_final_starting_grid.pdf"
+)
 MERCEDES_TEST_REPORT = (
     "https://www.the-race.com/formula-1/"
     "mercedes-to-debut-macarena-wing-in-abu-dhabi-as-part-of-2027-experiment/"
@@ -257,6 +261,10 @@ FIA_POWER_UNIT_INFORMATION_PREVIOUS = (
 FIA_PU_ELEMENTS_USED = (
     "https://www.fia.com/system/files/decision-document/"
     "2026_abu_dhabi_grand_prix_-_pu_elements_used_per_driver_up_to_now.pdf"
+)
+FIA_PARC_FERME_PARTS = (
+    "https://www.fia.com/system/files/decision-document/"
+    "2026_abu_dhabi_grand_prix_-_parts_and_parameters_been_replaced_and_or_changed_during_parc_ferme.pdf"
 )
 FIA_CURFEW = (
     "https://www.fia.com/system/files/decision-document/"
@@ -820,11 +828,16 @@ rel="noopener">Original FIA Document 42, all six pages</a>.</p>
     pages["powerunit"]["body"] += f"""
 <h2 class="sec">Team-reported Friday power-unit change</h2>
 <p>Racing Bulls Team Principal Alan Permane said Liam Lawson's power unit was
-changed after FP1 so he could run in FP2. The report does not identify which
-regulated PU elements were replaced or establish a sporting penalty; check any
-later FIA parts-use or decision documents before drawing those conclusions.
+changed after FP1 so he could run in FP2. The team report does not identify
+which regulated PU elements were changed for Lawson. FIA Document 47 later
+lists previously used ICE, TC and EXH for Arvid Lindblad's car 41, with
+associated parameter changes; it separately lists a T-tray bracket for
+Lawson's car 30. That Parc Fermé report does not resolve the Friday PU change
+or state a sporting penalty. Do not assign car 41's elements to Lawson or infer
+a new element allocation from Document 47.
 <a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a> ·
-<a href="{FIA_PU_ELEMENTS_USED}#page=2">FIA Document 10, page 2</a>.</p>
+<a href="{FIA_PU_ELEMENTS_USED}#page=2">FIA Document 10, page 2</a> ·
+<a href="{FIA_PARC_FERME_PARTS}#page=1">FIA Document 47, page 1</a>.</p>
 """
     if ctx.get("status") == "live":
         tyre_pending = content_generic.pending(
@@ -985,6 +998,34 @@ Original FIA Document 6, page 2</a> ·
         issued="4 December 2026",
         diagram_pages=UPGRADE_DIAGRAM_PAGES,
     )
+    pages["upgrades"]["body"] += f"""
+<h2 class="sec">Parc Fermé parts report — FIA Document 47</h2>
+<p>Issued 6 December 2026 at 15:50 local, this Technical Delegate's report lists
+parts and parameters changed during Parc Fermé on 5–6 December. Its final note
+says the listed replacements were approved after written team requests under
+Article B3.5.4 of the 2026 Formula One Sporting Regulations. These are approved
+parts changes, not car-presentation upgrade declarations or performance claims.</p>
+<div class="table-wrap"><table class="data compact">
+<thead><tr><th>Team</th><th>Car</th><th>Parts and parameters listed</th></tr></thead>
+<tbody>
+<tr><td>Red Bull Racing</td><td>03</td><td>Headrest</td></tr>
+<tr><td>Ferrari</td><td>16</td><td>Exhaust pressure sensor; RHS engine loom</td></tr>
+<tr><td>Atlassian Williams Mercedes</td><td>55</td><td>Floor</td></tr>
+<tr><td>Racing Bulls RB Ford</td><td>41</td><td>ICE, TC and EXH (previously used); associated PU-element parameter changes</td></tr>
+<tr><td>Racing Bulls RB Ford</td><td>30</td><td>T-tray bracket</td></tr>
+<tr><td>Aston Martin Aramco Honda</td><td>18</td><td>ES and CE (previously used); associated parameter changes</td></tr>
+<tr><td>Aston Martin Aramco Honda</td><td>14</td><td>Forward chassis puck</td></tr>
+<tr><td>Audi</td><td>05</td><td>Gearbox cassette, gearbox oil heat exchanger, hydraulic pump, MOOG valve and input shaft; associated parameter changes</td></tr>
+<tr><td>Cadillac Ferrari</td><td>77</td><td>Hydraulic charge port QD</td></tr>
+</tbody></table></div>
+<p>For the power-unit entries, car 41 is Arvid Lindblad and car 18 is Lance
+Stroll; the listed components are explicitly marked previously used. This
+report does not identify which regulated elements were changed in Lawson's
+separate Friday power-unit change, and does not state a sporting penalty. Do
+not infer a new element allocation or grid penalty from this document.
+<a href="{FIA_PARC_FERME_PARTS}#page=1">Original FIA Document 47, page 1</a> ·
+<a href="{FIA_PARC_FERME_PARTS}#page=2">page 2</a>.</p>
+"""
     pages["upgrades"]["body"] += f"""
 <h2 class="sec">Mercedes practice-only development test</h2>
 <p>The Race's pre-session report said Mercedes planned to test an experimental
@@ -1291,9 +1332,11 @@ Hulkenberg at Turn 4. These are stewarding outcomes, not grid penalties.
 power unit after FP1 so he could run in FP2. A gearbox change for Arvid Lindblad
 was followed by another gearbox problem; Permane also reported a rare rear
 suspension-part failure. Lindblad managed seven laps in FP2. These are
-team-reported faults; the report does not identify Lawson's replaced PU
-elements or establish a grid penalty.
-<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a>.</p>
+team-reported faults; the Friday report does not identify the PU elements
+changed for Lawson. FIA Document 47 separately lists previously used ICE, TC
+and EXH for Lindblad's car 41, not Lawson's car 30, and does not state a grid
+penalty. <a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a> ·
+<a href="{FIA_PARC_FERME_PARTS}#page=1">FIA Document 47, page 1</a>.</p>
 <p>Both drivers then reached Q3: Lindblad qualified ninth and Lawson tenth,
 ahead of the two Alpines. Formula1.com reports this as a recovery after the
 Friday problems; the P5 fight with Alpine remains open.
@@ -1307,14 +1350,16 @@ Friday problems; the P5 fight with Alpine remains open.
         f'(final classification):</strong> Isack Hadjar took pole in 1:23.956, ahead of Kimi '
         f'Antonelli at +0.117s; George Russell was third at +0.204s and Max Verstappen '
         f'fourth at +0.208s. FIA Document 43 and Formula1.com agree across all 22 '
-        f'Qualifying rows. The official Starting Grid is now published; Document 44’s '
-        f'provisional grid matches the Formula1.com grid across all 22 places, with '
-        f'no change from the Qualifying order. See Results for the complete official grid. '
+        f'Qualifying rows. The official Starting Grid is now published; FIA Document 44’s '
+        f'provisional and Document 48’s final grids match Formula1.com across all 22 places. '
+        f'Document 48 confirms no change from the Qualifying order. See Results for the '
+        f'complete official grid. '
         f'<a href="{STARTING_GRID_RESULTS}">Formula1.com official Starting Grid</a> · '
         f'<a href="{QUALIFYING_RESULTS}">Formula1.com qualifying classification</a> · '
         f'<a href="{FIA_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 37, page 2</a> · '
         f'<a href="{FIA_FINAL_QUALIFYING_CLASSIFICATION}#page=2">FIA Document 43, page 2</a> · '
-        f'<a href="{FIA_PROVISIONAL_STARTING_GRID}#page=2">FIA Document 44, page 2</a>.</div>'
+        f'<a href="{FIA_PROVISIONAL_STARTING_GRID}#page=2">FIA Document 44, page 2</a> · '
+        f'<a href="{FIA_FINAL_STARTING_GRID}#page=2">FIA Document 48, page 2</a>.</div>'
         f'<div class="callout accent"><strong>Post-qualifying procedure — FIA Document 38:</strong> '
         f'all cars used in Qualifying must be covered and ready for FIA seals by '
         f'21:07 local under Article B3.4.3a. This is a Parc Fermé procedure, not a '
@@ -1394,7 +1439,10 @@ Friday problems; the P5 fight with Alpine remains open.
         f'Permane reported a Lawson power-unit change after FP1, a gearbox problem '
         f'and a separate rear-suspension-part failure affecting Lindblad; he managed '
         f'seven FP2 laps. The team report does not identify the replaced PU elements '
-        f'or establish a penalty. On Saturday, both reached Q3, with Lindblad ninth '
+        f'for Lawson. FIA Document 47 separately lists previously used ICE, TC and '
+        f"EXH for Lindblad's car 41, plus a T-tray bracket for Lawson's car 30; the "
+        f"report does not resolve Lawson's Friday change or state a sporting penalty. "
+        f'On Saturday, both reached Q3, with Lindblad ninth '
         f'and Lawson tenth; Formula1.com reports this as a recovery after the Friday '
         f'problems. '
         f'<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com, 4 December</a> · '
@@ -1429,10 +1477,12 @@ Friday problems; the P5 fight with Alpine remains open.
 changed after FP1. The team also changed Arvid Lindblad's gearbox before FP2,
 then encountered another gearbox problem and a separate rear-suspension-part
 failure; Lindblad managed seven laps in FP2. These are team-reported faults.
-The report does not identify the replaced PU elements or establish a sporting
-penalty; check later FIA parts-use and decision documents before drawing those
-conclusions.
-<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a>.</p>
+The Friday report does not identify the PU elements changed for Lawson. FIA
+Document 47 separately lists previously used ICE, TC and EXH for Lindblad's
+car 41, plus a T-tray bracket for Lawson's car 30; the Parc Fermé report does
+not resolve Lawson's earlier change or state a sporting penalty.
+<a href="{RACING_BULLS_FRIDAY_REPORT}">Formula1.com report, 4 December</a> ·
+<a href="{FIA_PARC_FERME_PARTS}#page=1">FIA Document 47, page 1</a>.</p>
 """
     pages["reliability"] = {
         "kicker": "Reliability & Pits",

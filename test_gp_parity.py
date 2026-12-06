@@ -256,8 +256,74 @@ class GPParityTests(unittest.TestCase):
         self.assertIn("seven laps in FP2", pages["reliability"]["body"])
         self.assertIn("No official Race classification", pages["reliability"]["body"])
         self.assertIn(
-            "regulated PU elements were replaced",
+            "which regulated PU elements were changed for Lawson",
             pages["powerunit"]["body"],
+        )
+
+    def test_abu_dhabi_parc_ferme_parts_report_is_summarized_and_hash_bound(self):
+        uae = next(
+            ctx for ctx in build.season_gps()
+            if ctx["dir"] == "united-arab-emirates"
+        )
+        uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(uae, self.env)
+        upgrades = " ".join(pages["upgrades"]["body"].split())
+        powerunit = " ".join(pages["powerunit"]["body"].split())
+        notes = " ".join(pages["notes"]["body"].split())
+
+        self.assertIn("Parc Fermé parts report — FIA Document 47", upgrades)
+        self.assertIn(content_abu_dhabi.FIA_PARC_FERME_PARTS + "#page=1", upgrades)
+        self.assertIn("ICE, TC and EXH (previously used)", upgrades)
+        self.assertIn("T-tray bracket", upgrades)
+        self.assertIn("Do not assign car 41's elements to Lawson", powerunit)
+        self.assertIn("does not resolve Lawson's Friday change", notes)
+
+        media = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/fia_media.json").read_text()
+        )
+        document = next(
+            item for item in media["documents"]
+            if item["url"] == content_abu_dhabi.FIA_PARC_FERME_PARTS
+        )
+        review = json.loads(
+            (Path(__file__).parent / "data/united-arab-emirates/coverage_review.json").read_text()
+        )
+        self.assertEqual(
+            review["fia_sha256"][content_abu_dhabi.FIA_PARC_FERME_PARTS],
+            document["sha256"],
+        )
+        self.assertIn("FIA Document 47", review["basis"])
+
+    def test_abu_dhabi_final_grid_is_hash_bound_and_matches_qualifying_order(self):
+        uae = next(
+            ctx for ctx in build.season_gps()
+            if ctx["dir"] == "united-arab-emirates"
+        )
+        uae.update(status="live", results=[], extra={}, weather={}, weather_ok=False)
+        pages = content_abu_dhabi.build_pages(uae, self.env)
+        notes = " ".join(pages["notes"]["body"].split())
+        self.assertIn("Document 48’s final grids match Formula1.com", notes)
+        self.assertIn(content_abu_dhabi.FIA_FINAL_STARTING_GRID + "#page=2", notes)
+
+        base = Path(__file__).parent / "data/united-arab-emirates"
+        media = json.loads((base / "fia_media.json").read_text())
+        document = next(
+            item for item in media["documents"]
+            if item["url"] == content_abu_dhabi.FIA_FINAL_STARTING_GRID
+        )
+        review = json.loads((base / "coverage_review.json").read_text())
+        self.assertEqual(
+            review["fia_sha256"][content_abu_dhabi.FIA_FINAL_STARTING_GRID],
+            document["sha256"],
+        )
+
+        results = json.loads((base / "session_results.json").read_text())
+        grid = next(item for item in results["sessions"] if item["label"] == "Starting Grid")
+        qualifying = next(item for item in results["sessions"] if item["label"] == "Qualifying")
+        self.assertEqual(len(grid["rows"]), 22)
+        self.assertEqual(
+            [row[1] for row in grid["rows"]],
+            [row[1] for row in qualifying["rows"]],
         )
 
     def test_abu_dhabi_live_notes_replace_generic_pending_placeholder(self):
